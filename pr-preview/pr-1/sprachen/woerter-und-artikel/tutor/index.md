@@ -57,12 +57,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Manche Wörter sehen in vielen Sprachen **ähnlich** aus. Oft stammen sie von einem gemeinsamen alten Wort.
 Vergleiche immer die Buchstaben und den Klang. Ähnlich heißt aber noch nicht, dass die Bedeutung gleich ist.
 
-Wörter nebeneinander:
-- Deutsch | Englisch | Französisch | Spanisch | Italienisch | Türkisch
-- die Nacht | the night | la nuit | la noche | la notte | gece
-- die Milch | the milk | le lait | la leche | il latte | süt
-- die Sonne | the sun | le soleil | el sol | il sole | güneş
-- das Buch | the book | le livre | el libro | il libro | kitap
+Wörter nebeneinander: Deutsch, Englisch, Französisch:
+- Deutsch | Englisch | Französisch
+- die Nacht | the night | la nuit
+- die Milch | the milk | le lait
+- die Sonne | the sun | le soleil
+- das Buch | the book | le livre
+
+Dieselben Wörter: Spanisch, Italienisch, Türkisch:
+- Spanisch | Italienisch | Türkisch
+- la noche | la notte | gece
+- la leche | il latte | süt
+- el sol | il sole | güneş
+- el libro | il libro | kitap
 
 Auch andere Sprachen gehören dazu. Polnisch heißt Nacht „noc“ und Milch „mleko“. Russisch schreibt mit
 anderen Buchstaben: „ночь“ (gesprochen etwa „notsch“) heißt Nacht.
@@ -70,13 +77,13 @@ anderen Buchstaben: „ночь“ (gesprochen etwa „notsch“) heißt Nacht.
 - **Genus**: Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel.
 
 Welcher Artikel zeigt welches Genus?:
-- Sprache | männlich | weiblich | sächlich
-- Deutsch | der | die | das
-- Französisch | le | la | gibt es nicht
-- Spanisch | el | la | gibt es nicht
-- Italienisch | il | la | gibt es nicht
-- Englisch | the | the | the
-- Türkisch | kein Genus | kein Genus | kein Genus
+- Sprache | Artikel und Genus
+- Deutsch | der = männlich, die = weiblich, das = sächlich
+- Französisch | le = männlich, la = weiblich
+- Spanisch | el = männlich, la = weiblich
+- Italienisch | il = männlich, la = weiblich
+- Englisch | the für alle
+- Türkisch | kein Genus
 
 **Beispiel: Beispiel**
 

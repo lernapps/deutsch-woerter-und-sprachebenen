@@ -61,10 +61,10 @@ Zuletzt hast du Merkmale gefunden. Jetzt liest du eine getippte Nachricht:
 **Medium** heißt: auf welchem Weg eine Äußerung ankommt, laut oder auf Papier. Der **Bau** ist, wie der Satz gemacht ist. Beides geht meist zusammen, aber nicht immer.
 
 Zwei Fragen an jede Äußerung:
-- Äußerung | Medium | Bau
-- Sprachnachricht: „Äh, ich komm gleich, ne?“ | laut | gesprochen
-- Nachricht im Handy: „komm gleich, äh, ne?“ | Schrift | gesprochen
-- Bericht, vorgelesen: „Der Zug fällt aus.“ | laut | geschrieben
+- Äußerung | Medium, Bau
+- Sprachnachricht: „Äh, ich komm gleich, ne?“ | laut, gesprochen
+- Nachricht im Handy: „komm gleich, äh, ne?“ | Schrift, gesprochen
+- Bericht, vorgelesen: „Der Zug fällt aus.“ | laut, geschrieben
 
 **Merke: Merke**
 

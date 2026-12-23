@@ -67,10 +67,10 @@ Zuletzt hast du gesprochen und geschrieben verglichen. Jetzt geht es darum, wie 
 - **Bildungssprache**: Standardsprache, die besonders dicht und genau ist. Du findest sie in Schulbüchern und Sachtexten.
 
 Woran erkennst du die Ebene?:
-- Ebene | Merkmale | Beispiel
-- Alltagssprache | locker, Umgangssprache | Das Wasser wird ja mega heiß!
-- Standardsprache | richtig gebaut, schlicht | Das Wasser wird schnell heiß.
-- Bildungssprache | Fachwörter, Nomen statt Verben | Die Temperatur des Wassers steigt.
+- Ebene | Merkmale und Beispiel
+- Alltagssprache | locker: „Das Wasser wird ja mega heiß!“
+- Standardsprache | schlicht: „Das Wasser wird schnell heiß.“
+- Bildungssprache | dicht: „Die Temperatur des Wassers steigt.“
 
 Die fünf Stufen auf dem Regler:
 - Stufe | So sieht es aus
