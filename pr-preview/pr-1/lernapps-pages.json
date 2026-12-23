@@ -4,6 +4,20 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "sprachen/woerter-und-artikel/",
+      "title": "Wörter und Artikel im Vergleich",
+      "competencies": [
+        "sprachen-vergleichen"
+      ]
+    },
+    {
+      "path": "sprachen/saetze-und-freunde/",
+      "title": "Sätze und falsche Freunde",
+      "competencies": [
+        "sprachen-vergleichen"
+      ]
+    },
+    {
       "path": "muendlich/merkmale/",
       "title": "Wie man redet, wie man schreibt",
       "competencies": [
