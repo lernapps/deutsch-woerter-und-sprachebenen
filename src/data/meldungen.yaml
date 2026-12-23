@@ -4,10 +4,10 @@
     id: netz.auftrag.verbinden.wortfeld,
     text: "Welche Wörter gehören zum Wortfeld „{kern}“? Tipp ein Wort an und wähl unten. Passt es nicht, wähl „passt nicht“.",
   }
-- { id: netz.auftrag.verbinden.synonym, text: "Synonym, Gegenwort oder keins davon? Ordne jedes Wort „{kern}“ zu." }
+- { id: netz.auftrag.verbinden.synonym, text: "Was ist jedes Wort für „{kern}“: Synonym, Gegenwort oder keins davon?" }
 - {
     id: netz.auftrag.verbinden.oberbegriff,
-    text: "Oberbegriff, Unterbegriff oder keins davon? Ordne jedes Wort „{kern}“ zu.",
+    text: "Was ist jedes Wort für „{kern}“: Oberbegriff, Unterbegriff oder keins davon?",
   }
 - {
     id: netz.auftrag.bedeutung,

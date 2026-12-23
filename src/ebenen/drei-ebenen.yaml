@@ -38,7 +38,7 @@ blocks:
     blocks:
       - type: definition
         term: "Alltagssprache"
-        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache wie „kriegen“ oder „mega“."
+        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „kriegen“ oder „mega“."
       - type: definition
         term: "Standardsprache"
         explanation: "Sie folgt den Regeln der Grammatik und Rechtschreibung. Überall wird sie verstanden."
@@ -52,6 +52,15 @@ blocks:
           - ["Alltagssprache", "locker, Umgangssprache", "Das Wasser wird ja mega heiß!"]
           - ["Standardsprache", "richtig gebaut, schlicht", "Das Wasser wird schnell heiß."]
           - ["Bildungssprache", "Fachwörter, Nomen statt Verben", "Die Temperatur des Wassers steigt."]
+      - type: table
+        caption: "Die fünf Stufen auf dem Regler"
+        header: ["Stufe", "So sieht es aus"]
+        rows:
+          - ["1", "viel Umgangssprache auf einmal"]
+          - ["2", "ein Rest davon, etwa „echt“"]
+          - ["3 Standard", "schlichte Wörter"]
+          - ["4", "gehobene, genaue Wörter"]
+          - ["5", "Fachwörter, Nomen statt Verben"]
       - type: text
         text: "Nomen statt Verben heißt: Aus „wir essen“ wird „der Verzehr“. Das steht oft in Sachtexten."
       - type: note
@@ -118,14 +127,14 @@ blocks:
     blocks:
       - type: open-task
         id: in-standard
-        task: "Bring diesen Satz in Standardsprache: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“"
+        task: "Bring diesen Satz in Standardsprache, mit „weil“ oder „da“: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“"
         points:
           - text: "Kein „ey“, „voll“ und „Zeug“."
             source: /ebenen/drei-ebenen/#erklaerung
           - text: "„in die Hose gegangen“ ist durch „misslungen“ oder „nicht gelungen“ ersetzt."
             source: /ebenen/drei-ebenen/#erklaerung
           - text: "Ganze Sätze mit einem Satzgefüge mit „weil“ oder „da“."
-            kind: form
+            source: /ebenen/drei-ebenen/#erklaerung
         solution: |
           „Das Experiment ist misslungen, weil wir die Stoffe nicht genau abgemessen haben.“
 

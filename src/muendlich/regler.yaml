@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: section
     id: einstieg
-    title: "Getippt und trotzdem geredet"
+    title: "Eine Nachricht im Handy"
     blocks:
       - type: text
         text: |
@@ -38,7 +38,7 @@ blocks:
         title: "Merke"
         blocks:
           - type: text
-            text: "Der Regler fragt nur nach dem Bau. Dazwischen liegen Stufen: Ein Satz kann ein Merkmal von jeder Seite haben."
+            text: "Auf dem Regler, den Stufen von 1 bis 5, zählt nur der Bau. Dazwischen liegen Stufen: Ein Satz kann ein Merkmal von jeder Seite haben."
   - type: section
     id: uebung
     title: "Übung"
@@ -92,7 +92,7 @@ blocks:
     blocks:
       - type: open-task
         id: zwei-fassungen
-        task: "Du hast dein Sportzeug vergessen. Schreib die Nachricht zweimal: einmal so, wie du sie deiner Freundin zurufst, und einmal so, wie du sie deiner Lehrerin schreibst."
+        task: "Du hast dein Sportzeug vergessen. Schreib die Nachricht zweimal: einmal so, wie du sie deiner Freundin zurufst, und einmal so, wie du sie deiner Lehrerin schreibst, mit einer Begründung mit „weil“."
         points:
           - text: "Die erste Fassung hat mindestens zwei Merkmale der gesprochenen Sprache."
             source: /muendlich/merkmale/#erklaerung
@@ -101,7 +101,7 @@ blocks:
           - text: "In der zweiten steht ein Satzgefüge mit „weil“ oder „da“."
             source: /muendlich/merkmale/#erklaerung
           - text: "Beide sagen dasselbe: Sportzeug vergessen."
-            kind: form
+            source: /muendlich/merkmale/#erklaerung
         solution: |
           Zuruf: „Äh, du, ich hab mein Sportzeug, mein Zeug, vergessen, ne!“
 

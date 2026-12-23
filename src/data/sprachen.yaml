@@ -104,9 +104,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "die Sonne", "ziel": ["die"] },
-        { "sprache": "Französisch", "code": "fr", "worte": "le soleil", "glosse": "Artikel: Sonne" },
-        { "sprache": "Spanisch", "code": "es", "worte": "el sol", "glosse": "Artikel: Sonne" },
-        { "sprache": "Italienisch", "code": "it", "worte": "il sole", "glosse": "Artikel: Sonne" },
+        { "sprache": "Französisch", "code": "fr", "worte": "le soleil", "glosse": "Artikel Sonne" },
+        { "sprache": "Spanisch", "code": "es", "worte": "el sol", "glosse": "Artikel Sonne" },
+        { "sprache": "Italienisch", "code": "it", "worte": "il sole", "glosse": "Artikel Sonne" },
       ],
     "grund": "„le“, „el“ und „il“ sind hier männliche Artikel. Weiblich ist nur „die“.",
   }
@@ -118,9 +118,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "der Mond" },
-        { "sprache": "Französisch", "code": "fr", "worte": "la lune", "glosse": "Artikel: Mond", "ziel": ["la"] },
-        { "sprache": "Spanisch", "code": "es", "worte": "la luna", "glosse": "Artikel: Mond", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "la luna", "glosse": "Artikel: Mond", "ziel": ["la"] },
+        { "sprache": "Französisch", "code": "fr", "worte": "la lune", "glosse": "Artikel Mond", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la luna", "glosse": "Artikel Mond", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "la luna", "glosse": "Artikel Mond", "ziel": ["la"] },
       ],
     "grund": "„la“ ist der weibliche Artikel. „der“ ist männlich.",
   }
@@ -132,9 +132,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "die Milch", "ziel": ["die"] },
-        { "sprache": "Französisch", "code": "fr", "worte": "le lait", "glosse": "Artikel: Milch" },
-        { "sprache": "Spanisch", "code": "es", "worte": "la leche", "glosse": "Artikel: Milch", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "il latte", "glosse": "Artikel: Milch" },
+        { "sprache": "Französisch", "code": "fr", "worte": "le lait", "glosse": "Artikel Milch" },
+        { "sprache": "Spanisch", "code": "es", "worte": "la leche", "glosse": "Artikel Milch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il latte", "glosse": "Artikel Milch" },
       ],
     "grund": "„la“ und „die“ sind weibliche Artikel, „le“ und „il“ männliche.",
   }
@@ -146,9 +146,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "der Tisch" },
-        { "sprache": "Französisch", "code": "fr", "worte": "la table", "glosse": "Artikel: Tisch", "ziel": ["la"] },
-        { "sprache": "Spanisch", "code": "es", "worte": "la mesa", "glosse": "Artikel: Tisch", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "il tavolo", "glosse": "Artikel: Tisch" },
+        { "sprache": "Französisch", "code": "fr", "worte": "la table", "glosse": "Artikel Tisch", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la mesa", "glosse": "Artikel Tisch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il tavolo", "glosse": "Artikel Tisch" },
       ],
     "grund": "„la“ ist weiblich, „der“ und „il“ sind männlich.",
   }
@@ -213,7 +213,7 @@
     "id": "milch-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch.", "ziel": ["trinke"] },
@@ -221,14 +221,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Every day I drink milk.",
-          "glosse": "jeden Tag ich ? Milch",
+          "glosse": "jeden Tag ich … Milch",
           "ziel": ["drink"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Her gün süt içerim.",
-          "glosse": "jeden Tag Milch ?",
+          "glosse": "jeden Tag Milch …",
           "ziel": ["içerim"],
         },
       ],
@@ -238,7 +238,7 @@
     "id": "ball-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Gestern spielte ich Fußball.", "ziel": ["spielte"] },
@@ -246,14 +246,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Yesterday I played football.",
-          "glosse": "gestern ich ? Fußball",
+          "glosse": "gestern ich … Fußball",
           "ziel": ["played"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Dün futbol oynadım.",
-          "glosse": "gestern Fußball ?",
+          "glosse": "gestern Fußball …",
           "ziel": ["oynadım"],
         },
       ],
@@ -263,7 +263,7 @@
     "id": "buch-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Am Abend liest Oma ein Buch.", "ziel": ["liest"] },
@@ -271,14 +271,14 @@
           "sprache": "Italienisch",
           "code": "it",
           "worte": "La sera la nonna legge un libro.",
-          "glosse": "der Abend die Oma ? ein Buch",
+          "glosse": "der Abend die Oma … ein Buch",
           "ziel": ["legge"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Akşam büyükannem kitap okur.",
-          "glosse": "abends meine-Oma Buch ?",
+          "glosse": "abends meine-Oma Buch …",
           "ziel": ["okur"],
         },
       ],
@@ -306,7 +306,7 @@
         "Deutsch: Verb am Ende. Englisch: Verb an zweiter Stelle. Türkisch: Verb am Anfang.",
         "In allen drei Sätzen steht das Verb an derselben Stelle wie im Deutschen.",
       ],
-    "grund": "Zähle im Deutschen die Satzglieder: „Jeden Tag“ ist das erste, „trinke“ kommt gleich danach.",
+    "grund": "Zähle im Deutschen die Teile des Satzes: „Jeden Tag“ ist das erste, „trinke“ kommt gleich danach.",
   }
 - {
     "id": "ball-p",

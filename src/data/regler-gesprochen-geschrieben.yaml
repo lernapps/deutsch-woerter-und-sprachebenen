@@ -86,8 +86,8 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 3
-  text: "Die Katze sitzt halt da oben auf dem Schrank."
-  zuLinks: "das Füllwort „halt“ und „da oben“, das wie beim Reden auf etwas zeigt"
+  text: "Die Katze sitzt halt auf dem Schrank."
+  zuLinks: "das Füllwort „halt“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 4

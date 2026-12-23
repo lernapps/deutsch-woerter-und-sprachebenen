@@ -30,6 +30,18 @@ blocks:
     id: erklaerung
     title: "Vier Verbindungen"
     blocks:
+      - type: definition
+        term: "Synonym"
+        explanation: "Ein Wort, das fast dasselbe bedeutet."
+      - type: definition
+        term: "Gegenwort"
+        explanation: "Ein Wort, das das Gegenteil bedeutet."
+      - type: definition
+        term: "Oberbegriff"
+        explanation: "Ein Sammelname für mehrere Arten, zum Beispiel „Tier“."
+      - type: definition
+        term: "Unterbegriff"
+        explanation: "Eine Art davon, zum Beispiel „Dackel“."
       - type: table
         caption: "Wie Wörter zusammenhängen"
         header: ["Verbindung", "Probe", "Beispiel"]

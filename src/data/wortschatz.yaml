@@ -353,3 +353,61 @@
       ],
     "bedeutungen": [{ "id": "obst", "name": "Frucht" }, { "id": "licht", "name": "Glühbirne" }],
   }
+- {
+    "id": "artikel",
+    "kern": { "wort": "Artikel", "art": "nomen" },
+    "nachbarn": [],
+    "saetze":
+      [
+        {
+          "satz": "Im Park stehen zwei neue ___ zum Sitzen.",
+          "passt": ["Bänke"],
+          "falsch":
+            [
+              { "wort": "Banken", "grund": "„Banken“ sind Häuser für Geld." },
+              { "wort": "Bank", "grund": "Vor dem Wort steht „zwei“, du brauchst die Mehrzahl." },
+              { "wort": "Bänken", "grund": "So sagt man nur nach Wörtern wie „auf den Bänken“." },
+            ],
+        },
+        {
+          "satz": "In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann.",
+          "passt": ["Banken"],
+          "falsch":
+            [
+              { "wort": "Bänke", "grund": "„Bänke“ sind zum Sitzen." },
+              { "wort": "Bank", "grund": "Vor dem Wort steht „zwei“, du brauchst die Mehrzahl." },
+              { "wort": "Bänken", "grund": "„Bänken“ gehört zur Sitzbank." },
+            ],
+        },
+        {
+          "satz": "___ Kiefer im Garten ist höher als das Haus.",
+          "passt": ["Die"],
+          "falsch":
+            [
+              { "wort": "Der", "grund": "„der Kiefer“ ist der Knochen im Mund. Ein Knochen wächst nicht im Garten." },
+              { "wort": "Das", "grund": "„Kiefer“ ist nie sächlich." },
+              { "wort": "Den", "grund": "Am Satzanfang steht hier das Subjekt, nicht „den“." },
+            ],
+        },
+        {
+          "satz": "___ Kiefer tut mir beim Kauen weh.",
+          "passt": ["Der"],
+          "falsch":
+            [
+              { "wort": "Die", "grund": "„die Kiefer“ ist der Baum." },
+              { "wort": "Das", "grund": "„Kiefer“ ist nie sächlich." },
+              { "wort": "Den", "grund": "Wer tut weh? Dafür passt „den“ nicht." },
+            ],
+        },
+        {
+          "satz": "Im Wald stehen viele hohe ___ mit langen Nadeln.",
+          "passt": ["Kiefern"],
+          "falsch":
+            [
+              { "wort": "Kiefer", "grund": "„die Kiefer“ ohne -n ist die Mehrzahl vom Knochen." },
+              { "wort": "Kiefers", "grund": "So bildet man die Mehrzahl hier nicht." },
+              { "wort": "Kiefernen", "grund": "So bildet man die Mehrzahl hier nicht." },
+            ],
+        },
+      ],
+  }

@@ -105,17 +105,18 @@ blocks:
             info: "„die Kiefer“ und „Nadeln“ zeigen den Nadelbaum."
         explanation: "Artikel und Nachbarwort passen zusammen."
       - type: vue-component
-        id: netz
+        id: form-einsetzen
         component: Wortnetz
         props:
-          modus: bedeutung
+          modus: einsetzen
           verbindungen: [keine]
+          auswahl: [artikel]
           arten: { data: verbindungsarten }
           netze: { data: wortschatz }
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["keine", "keine", "sitzen", "sitzen", "geld", "geld"]
+            - answer: ["Bänke"]
               seed: 1
           rejected:
             - answer: []

@@ -33,11 +33,11 @@ blocks:
         header: ["Sprache", "Satz", "Wo steht das Verb?"]
         rows:
           - ["Deutsch", "Gestern **spielte** ich Fußball.", "an zweiter Stelle"]
-          - ["Englisch", "Yesterday I **played** football.", "nach dem Subjekt „I“"]
+          - ["Englisch", "Yesterday I **played** football.", "nach „I“ (wer etwas tut)"]
           - ["Türkisch", "Dün futbol **oynadım**.", "am Ende"]
       - type: text
         text: |
-          Im Deutschen darf etwas anderes als das Subjekt vorn stehen. Dann folgt trotzdem das Verb, und erst danach
+          Das **Subjekt** sagt, wer etwas tut, hier „ich“. Im Deutschen darf auch etwas anderes vorn stehen. Dann folgt trotzdem das Verb, und erst danach
           kommt „ich“. Im Türkischen steckt „ich“ im Verb: „oynadım“ heißt „ich spielte“.
       - type: definition
         term: "Falscher Freund"
@@ -95,7 +95,7 @@ blocks:
       - type: ordering
         id: satz-bauen-de
         text: "Bau den deutschen Satz. Fang mit „Am Montag“ an."
-        items: ["Am Montag", "kauft", "mein Vater", "frisches Brot."]
+        items: ["Am Montag", "kauft", "mein Vater", "frisches Brot"]
         explanation: "Das Verb „kauft“ steht an zweiter Stelle, danach kommt das Subjekt."
       - type: single-choice
         id: tuerkisch-satz
@@ -103,7 +103,7 @@ blocks:
         options:
           - text: Ayşe Brot kauft.
             correct: false
-            info: So steht es im Türkischen. Im deutschen Aussagesatz steht das Verb an zweiter Stelle.
+            info: So steht es im Türkischen. In einem deutschen Satz, der etwas mitteilt (Aussagesatz), steht das Verb an zweiter Stelle.
           - text: Ayşe kauft Brot.
             correct: true
             info: "Richtig: Das Verb rückt an die zweite Stelle."
@@ -117,7 +117,7 @@ blocks:
     blocks:
       - type: open-task
         id: meine-sprache
-        task: "Wie heißt das Wort in einer Sprache, die du kennst? Nimm „Nacht“, „Milch“ oder ein eigenes Wort. Schreib auch einen kurzen Satz mit dem Wort in dieser Sprache und darunter Wort für Wort auf Deutsch. Du kennst keine andere Sprache? Dann nimm Englisch oder eine Sprache von dieser Seite."
+        task: "Wie heißt das Wort in einer Sprache, die du kennst? Nimm „Nacht“, „Milch“ oder ein eigenes Wort. Schreib auch einen kurzen Satz mit dem Wort in dieser Sprache, darunter Wort für Wort auf Deutsch, und sag, wo das Verb steht. Du kennst keine andere Sprache? Dann nimm Englisch oder eine Sprache von dieser Seite."
         points:
           - text: "Du hast das Wort und den Namen der Sprache genannt."
             source: /sprachen/saetze-und-freunde/#erklaerung

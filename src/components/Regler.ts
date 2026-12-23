@@ -349,7 +349,8 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
 }
 
 export function unanswered(props: ReglerProps, _lang?: string): string {
-  return meldung(props, props.modus === "fassung" ? "waehle" : "unvollstaendig");
+  const id = props.modus === "fassung" ? "waehle" : props.modus === "reihe" ? "unbewegt" : "unvollstaendig";
+  return meldung(props, id);
 }
 
 /** Die Frage über der Übung. */

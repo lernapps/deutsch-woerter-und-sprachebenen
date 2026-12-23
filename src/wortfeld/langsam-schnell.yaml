@@ -94,6 +94,7 @@ blocks:
         props:
           modus: einsetzen
           verbindungen: [wortfeld]
+          auswahl: [fortbewegung, sprechen, sehen]
           arten: { data: verbindungsarten }
           netze: { data: wortschatz }
           texte: { data: meldungen }

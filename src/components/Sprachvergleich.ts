@@ -125,7 +125,10 @@ export function describe(task: Task, _props: SprachvergleichProps, _lang: string
     const z = aufgabe.zeilen[i ?? 0];
     return z ? `${z.sprache}: ${ohneZeichen(worte(z)[k ?? 0] ?? "")}` : a;
   });
-  return { task: `${aufgabe.frage}\n\n${zeilen}${optionen}`, solution: `${loesung.join(", ")}. ${aufgabe.grund}` };
+  return {
+    task: `${aufgabe.frage}\n\n${zeilen}${optionen}`,
+    solution: `${loesung.join(", ").replace(/\.$/, "")}. ${aufgabe.grund}`,
+  };
 }
 
 export const about = {

@@ -16,7 +16,7 @@
 - id: oberbegriff
   name: Oberbegriff
   muster: doppelt
-  probe: "„{wort}“ ist kein Oberbegriff. Probe: Ist jedes Ding, das „{kern}“ heißt, auch ein „{wort}“?"
+  probe: "„{wort}“ ist kein Oberbegriff. Probe: Stimmt „{kern}“ ist eine Art von „{wort}“?"
 - id: unterbegriff
   name: Unterbegriff
   muster: gepunktet
@@ -28,4 +28,4 @@
 - id: keine
   name: passt nicht
   muster: durchgestrichen
-  probe: "„{wort}“ hat mit „{kern}“ zu tun. Überleg noch einmal genau, wie."
+  probe: "„{wort}“ passt doch dazu. Setz „{wort}“ und „{kern}“ in einen Satz und überleg, wie sie zusammenhängen."

@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Wie man redet, wie man schreibt"
-description: "Die Merkmale gesprochener und geschriebener Sprache erkennen und Äußerungen auf den Regler schieben."
+description: "Die Merkmale gesprochener und geschriebener Sprache erkennen und Äußerungen auf Stufen von 1 bis 5 einordnen."
 competencies: ["muendlich-und-schriftlich"]
 scope: |
   Gesprochene und geschriebene Sprache unterscheiden sich im Bau der Sätze. Gesprochen heißt: Füllwörter wie „äh“ und
@@ -41,7 +41,7 @@ blocks:
         text: |
           Wie klingt ein Satz? Das siehst du an **Merkmalen**: Dingen, die du im Satz zeigen kannst. Eine **Äußerung** ist, was jemand sagt oder schreibt.
 
-          Füllwörter sind Wörter ohne Information wie „äh“, „halt“ und „also“. Ein Anhängsel ist ein Zusatz wie „ne?“. Ein **Satzgefüge** hat einen Hauptsatz und einen Nebensatz. Im Nebensatz steht das Verb am Ende: „Er bleibt hier, weil es **regnet**.“
+          Füllwörter sind Wörter ohne Information wie „äh“, „halt“ und „also“. Ein Anhängsel ist ein Zusatz wie „ne?“. Ein **Satzgefüge** hat einen Hauptsatz (er kann allein stehen) und einen Nebensatz. Im Nebensatz steht das Verb am Ende: „Er bleibt hier, weil es **regnet**.“
       - type: definition
         term: "Gesprochene Sprache"
         explanation: "So redet man: Man baut den Satz, während man spricht."
@@ -144,7 +144,7 @@ blocks:
           - text: "Ein Satzgefüge mit „weil“ oder „da“, das Verb steht im Nebensatz am Ende."
             source: /muendlich/merkmale/#erklaerung
           - text: "Ganze Sätze mit Punkt."
-            kind: form
+            source: /muendlich/merkmale/#erklaerung
         solution: |
           „Der Hamster lief weg, weil der Käfig offen stand.“
 

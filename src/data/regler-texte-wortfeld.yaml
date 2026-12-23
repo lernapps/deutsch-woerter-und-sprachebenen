@@ -41,3 +41,5 @@
   text: "Wähl zuerst eine Fassung."
 - id: "mehrere"
   text: "{anzahl} Wörter stehen noch nicht richtig. Eines davon:"
+- id: "unbewegt"
+  text: "Verschieb zuerst mit den Pfeilen ↑ und ↓. Stimmt die Reihenfolge schon, schieb ein Wort hin und wieder zurück."

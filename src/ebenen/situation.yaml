@@ -96,7 +96,7 @@ blocks:
           - text: "Die dritte nutzt ein genaues Wort oder ein Nomen statt eines Verbs."
             source: /ebenen/drei-ebenen/#erklaerung
           - text: "Alle drei sagen dasselbe."
-            kind: form
+            source: /ebenen/drei-ebenen/#erklaerung
         solution: |
           Freund: „Mein Rad ist voll im Eimer!“
 

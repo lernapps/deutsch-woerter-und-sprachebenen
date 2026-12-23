@@ -28,6 +28,9 @@ blocks:
     id: erklaerung
     title: "Zwei Arten fester Wendungen"
     blocks:
+      - type: definition
+        term: "Sprichwort"
+        explanation: "Ein ganzer, fester Satz mit einem Rat oder einer Erfahrung."
       - type: table
         caption: "So unterscheidest du sie"
         header: ["Merkmal", "Redewendung", "Sprichwort"]
@@ -43,7 +46,7 @@ blocks:
         title: "Beispiel"
         blocks:
           - type: text
-            text: "Paul übt jeden Tag Jonglieren und klappt es endlich. Oma sagt: „Übung macht den Meister.“"
+            text: "Paul übt jeden Tag Jonglieren und es klappt endlich. Oma sagt: „Übung macht den Meister.“"
       - type: note
         title: "Merke"
         blocks:
@@ -107,19 +110,6 @@ blocks:
             correct: false
             info: "Es geht nicht um etwas Neues."
         explanation: "Das Sprichwort muss zur Lage passen."
-      - type: generated
-        id: situation
-        given:
-          r: { pick: 1, from: { data: redewendung-situationen } }
-        task: { text: "{{r.wendung}} Welche Redewendung passt?" }
-        answer: { value: "r.richtig", compare: { choice: "[r.a, r.b, r.c, r.d]" } }
-        mistakes:
-          - { value: "r.f1", message: "{{r.w1}}" }
-          - { value: "r.f2", message: "{{r.w2}}" }
-          - { value: "r.f3", message: "{{r.w3}}" }
-        examples:
-          accepted: ["r.richtig"]
-          rejected: ["r.f1"]
   - type: section
     id: offen
     title: "Jetzt du"

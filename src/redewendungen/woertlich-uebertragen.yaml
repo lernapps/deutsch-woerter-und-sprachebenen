@@ -37,7 +37,7 @@ blocks:
     blocks:
       - type: definition
         term: "Redewendung"
-        explanation: "Eine feste Wortgruppe mit übertragener Bedeutung: Man versteht sie nicht Wort für Wort."
+        explanation: "Eine feste Wortgruppe mit übertragener Bedeutung: Man meint etwas anderes, als die Wörter sagen."
       - type: table
         caption: "Wörtlich und übertragen"
         header: ["Redewendung", "wörtlich (das Bild)", "übertragen (gemeint)"]
