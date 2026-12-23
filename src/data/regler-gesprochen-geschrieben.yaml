@@ -11,14 +11,14 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "kaenguru"
   stufe: 3
-  text: "Das Känguru kommt heute etwas später."
-  zuLinks: "ein kurzer, einfacher Satz"
-  zuRechts: "ein ganzer Satz ohne Füllwörter"
+  text: "Das Känguru kommt heute halt etwas später."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
 - botschaft: "kaenguru"
   stufe: 4
   text: "Das Känguru wird heute später ankommen, weil es noch bei der Post wartet."
   zuLinks: "-"
-  zuRechts: "ein Satzgefüge mit „weil“ und „wird … ankommen“"
+  zuRechts: "ein Satzgefüge mit „weil“, das Verb im Nebensatz steht am Ende"
 - botschaft: "kaenguru"
   stufe: 5
   text: "Da das Känguru noch am Schalter der Post warten muss, wird es voraussichtlich erst am Nachmittag eintreffen."
@@ -36,9 +36,9 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "bus"
   stufe: 3
-  text: "Der Bus fällt heute leider aus."
-  zuLinks: "ein kurzer, einfacher Satz"
-  zuRechts: "ein ganzer Satz ohne Füllwörter"
+  text: "Der Bus fällt heut leider aus."
+  zuLinks: "„heut“ ist verkürzt"
+  zuRechts: "ein ganzer Satz"
 - botschaft: "bus"
   stufe: 4
   text: "Der Bus fällt heute aus, weil die Hauptstraße gesperrt ist."
@@ -62,43 +62,43 @@
 - botschaft: "rad"
   stufe: 3
   text: "Mein Fahrrad hat einen Platten."
-  zuLinks: "die Alltagswendung „einen Platten haben“"
+  zuLinks: "„einen Platten haben“ sagt man so beim Reden"
   zuRechts: "ein ganzer Satz ohne Füllwörter"
 - botschaft: "rad"
   stufe: 4
-  text: "An meinem Fahrrad ist der Hinterreifen platt, deshalb komme ich zu Fuß."
+  text: "Weil an meinem Fahrrad der Hinterreifen platt ist, komme ich zu Fuß."
   zuLinks: "-"
-  zuRechts: "zwei Hauptsätze, mit „deshalb“ verbunden, und das genaue Wort „Hinterreifen“"
+  zuRechts: "ein Satzgefüge mit „Weil“ und das genaue Wort „Hinterreifen“"
 - botschaft: "rad"
   stufe: 5
   text: "Da der Hinterreifen meines Fahrrads beschädigt ist, werde ich den Weg ausnahmsweise zu Fuß zurücklegen."
   zuLinks: "-"
-  zuRechts: "ein Satzgefüge mit „Da“ und gewählte Wörter wie „zurücklegen“"
+  zuRechts: "ein Satzgefüge mit „Da“ und feine Wörter wie „zurücklegen“"
 - botschaft: "katze"
   stufe: 1
-  text: "Guck mal! Da, die Katze, die sitzt, die sitzt aufm Schrank!"
-  zuLinks: "der Ausruf, die Wiederholung und „aufm“"
+  text: "Guck mal! Da, die Katze, die sitzt, die sitzt auf’m Schrank!"
+  zuLinks: "der Ausruf, die Wiederholung und „auf’m“"
   zuRechts: "-"
 - botschaft: "katze"
   stufe: 2
-  text: "Guck mal, die Katze sitzt aufm Schrank."
-  zuLinks: "„Guck mal“ und das verschliffene „aufm“"
+  text: "Guck mal, die Katze sitzt auf’m Schrank."
+  zuLinks: "„Guck mal“ und das zusammengezogene „auf’m“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 3
-  text: "Die Katze sitzt auf dem Schrank."
-  zuLinks: "ein sehr kurzer Satz"
-  zuRechts: "ein ganzer Satz mit „auf dem“"
+  text: "Die Katze sitzt da oben auf dem Schrank."
+  zuLinks: "„da oben“ zeigt wie beim Reden auf etwas"
+  zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 4
-  text: "Die Katze sitzt auf dem Schrank und beobachtet von dort den Wellensittich."
+  text: "Die Katze sitzt auf dem Schrank, weil sie von dort den Wellensittich beobachten will."
   zuLinks: "-"
-  zuRechts: "ein längerer Satz mit zwei Verben"
+  zuRechts: "ein Satzgefüge mit „weil“"
 - botschaft: "katze"
   stufe: 5
   text: "Vom Schrank aus, den sie mit einem einzigen Sprung erreicht hat, beobachtet die Katze aufmerksam den Wellensittich."
   zuLinks: "-"
-  zuRechts: "ein Relativsatz mitten im Satz und genaue Wörter wie „aufmerksam“"
+  zuRechts: "ein Nebensatz mit „den“ mitten im Satz und genaue Wörter wie „aufmerksam“"
 - botschaft: "ausflug"
   stufe: 1
   text: "Ausflug? Nee, äh, der ist, der ist abgesagt, wegen Regen und so."
@@ -112,7 +112,7 @@
 - botschaft: "ausflug"
   stufe: 3
   text: "Der Ausflug ist abgesagt, es regnet zu stark."
-  zuLinks: "zwei kurze Sätze nur mit Komma aneinandergehängt"
+  zuLinks: "zwei Hauptsätze ohne Verbindungswort"
   zuRechts: "ganze Sätze ohne Füllwörter"
 - botschaft: "ausflug"
   stufe: 4
@@ -121,9 +121,9 @@
   zuRechts: "ein Satzgefüge mit „weil“"
 - botschaft: "ausflug"
   stufe: 5
-  text: "Aufgrund der angekündigten starken Regenfälle sieht sich die Klassenleitung gezwungen, den Ausflug zu verschieben."
+  text: "Aufgrund der angekündigten starken Regenfälle sieht sich die Klassenleitung gezwungen, den Ausflug abzusagen."
   zuLinks: "-"
-  zuRechts: "„Aufgrund der …“, gewählte Wörter und ein Nebensatz mit „zu“"
+  zuRechts: "„Aufgrund der …“, feine Wörter und eine Gruppe mit „zu“"
 - botschaft: "pudding"
   stufe: 1
   text: "Öh, der Pudding, der wackelt, wackelt voll komisch, siehste?"
@@ -136,9 +136,9 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "pudding"
   stufe: 3
-  text: "Der Pudding wackelt seltsam."
-  zuLinks: "ein sehr kurzer Satz"
-  zuRechts: "ein ganzer Satz ohne Füllwörter"
+  text: "Der Pudding wackelt ganz komisch."
+  zuLinks: "„ganz komisch“ ist locker gesagt"
+  zuRechts: "ein ganzer Satz"
 - botschaft: "pudding"
   stufe: 4
   text: "Der Pudding wackelt seltsam, obwohl niemand den Tisch berührt."

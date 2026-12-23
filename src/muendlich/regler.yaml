@@ -3,7 +3,7 @@ title: "Stufen dazwischen"
 description: "Fassungen von gesprochen nach geschrieben ordnen und erklären, warum Getipptes wie geredet klingen kann."
 competencies: ["muendlich-und-schriftlich"]
 scope: |
-  Zwischen „gesprochen“ und „geschrieben“ liegen Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
+  Zwischen „gesprochen“ und „geschrieben“ liegen fünf Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
   Beispiel „glaub ich“ in einem ganzen Satz. Entscheidend ist der Bau, nicht das Medium: Eine Nachricht im Handy kann
   wie gesprochen klingen, ein vorgelesener Bericht klingt geschrieben.
 blocks:
@@ -45,18 +45,18 @@ blocks:
     blocks:
       - type: single-choice
         id: dazwischen
-        text: "Welche Äußerung liegt in der Mitte des Reglers?"
+        text: "Welche Äußerung liegt auf Stufe 3, also in der Mitte?"
         options:
+          - text: "„Wir wandern heute halt nicht.“"
+            correct: true
+            info: "Richtig: ein ganzer Satz mit genau einem Zeichen vom Reden, dem „halt“."
           - text: "„Da es regnet, wird die Wanderung auf den nächsten Sonntag verschoben.“"
             correct: false
-            info: "Satzgefüge mit „Da“ und genaue Wörter: das zieht ganz zu „geschrieben“."
+            info: "Satzgefüge mit „Da“ und feine Wörter: Das ist Stufe 5."
           - text: "„Also, das, das Wandern, äh, nee, heut nich!“"
             correct: false
-            info: "Füllwörter, Wiederholung, „nich“: das zieht ganz zu „gesprochen“."
-          - text: "„Wir wandern heute nicht, glaub ich.“"
-            correct: true
-            info: "Richtig: ein ganzer Satz (geschrieben) mit „glaub ich“ am Ende (gesprochen)."
-        explanation: "In der Mitte stehen Merkmale von beiden Seiten nebeneinander."
+            info: "Füllwörter, Wiederholung, „nich“: Das ist Stufe 1."
+        explanation: "In der Mitte steht ein ganzer Satz, an dem man noch ein kleines Zeichen vom Reden hört."
       - type: vue-component
         id: regler-reihe
         component: Regler

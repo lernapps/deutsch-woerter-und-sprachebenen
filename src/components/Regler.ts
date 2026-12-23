@@ -302,7 +302,11 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
   }
   const i = daneben(task, werte);
   const f = task.items[i];
-  if (f) return zug(props, task.paar, f, (werte[i] ?? 0) > f.stufe);
+  if (f) {
+    const hinweis = zug(props, task.paar, f, (werte[i] ?? 0) > f.stufe);
+    const anzahl = task.items.filter((x, k) => !(Math.abs((werte[k] ?? 0) - x.stufe) <= TOLERANZ)).length;
+    return anzahl > 1 ? `${meldung(props, "mehrere", { anzahl })} ${hinweis}` : hinweis;
+  }
   const paarweise = verdreht(task, werte);
   if (!paarweise) return undefined;
   const [a, b] = [task.items[paarweise[0]], task.items[paarweise[1]]];
@@ -311,7 +315,7 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
 }
 
 export function unanswered(props: ReglerProps, _lang?: string): string {
-  return meldung(props, "unvollstaendig");
+  return meldung(props, props.modus === "fassung" ? "waehle" : "unvollstaendig");
 }
 
 /** Die Frage über der Übung. */
