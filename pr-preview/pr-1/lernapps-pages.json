@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "muendlich/merkmale/",
+      "title": "Wie man redet, wie man schreibt",
+      "competencies": [
+        "muendlich-und-schriftlich"
+      ]
+    }
+  ]
+}
