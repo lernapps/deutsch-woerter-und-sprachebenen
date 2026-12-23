@@ -20,7 +20,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { auswahl: ["0:1", "1:2", "2:2"] }
+            - answer: { "auswahl": ["0:1", "1:2", "2:2"] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -71,7 +71,7 @@ blocks:
           accepted:
             - answer:
                 {
-                  auswahl:
+                  "auswahl":
                     [
                       "Nach „Gestern“ folgt im Deutschen sofort das Verb, im Englischen erst „I“; im Türkischen steht es am Ende.",
                     ],
@@ -88,7 +88,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { auswahl: ["Das Mädchen ist sehr mutig."] }
+            - answer: { "auswahl": ["Mein Onkel ist Koch."] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -97,11 +97,20 @@ blocks:
         text: "Bau den deutschen Satz. Fang mit „Am Montag“ an."
         items: ["Am Montag", "kauft", "mein Vater", "frisches Brot."]
         explanation: "Das Verb „kauft“ steht an zweiter Stelle, danach kommt das Subjekt."
-      - type: true-false
-        id: tuerkisch-verb
-        text: "Im türkischen Satz „Dün futbol oynadım.“ steht das Verb am Ende."
-        answer: true
-        explanation: "„oynadım“ (ich spielte) ist das letzte Wort."
+      - type: single-choice
+        id: tuerkisch-satz
+        text: Türkisch „Ayşe ekmek alır.“ heißt Wort für Wort „Ayşe Brot kauft“. Wie stehen die Wörter im deutschen Satz?
+        options:
+          - text: Ayşe Brot kauft.
+            correct: false
+            info: So steht es im Türkischen. Im deutschen Aussagesatz steht das Verb an zweiter Stelle.
+          - text: Ayşe kauft Brot.
+            correct: true
+            info: "Richtig: Das Verb rückt an die zweite Stelle."
+          - text: Kauft Ayşe Brot.
+            correct: false
+            info: Mit dem Verb ganz vorn klingt es wie eine Frage.
+        explanation: Jede Sprache hat ihre eigene Stellung des Verbs.
   - type: section
     id: offen
     title: "Jetzt du"

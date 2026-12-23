@@ -20,7 +20,7 @@
     stufe: 4,
     text: "eilen",
     zuLinks: "-",
-    zuRechts: "es heißt, sich zu beeilen, aber nicht so schnell wie man nur kann",
+    zuRechts: "es heißt, sich zu beeilen, aber nicht so schnell, wie man nur kann",
   }
 - { botschaft: gehen, stufe: 5, text: "rennen", zuLinks: "-", zuRechts: "es heißt, so schnell zu laufen, wie man kann" }
 - {

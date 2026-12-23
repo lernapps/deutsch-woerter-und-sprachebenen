@@ -92,7 +92,7 @@ blocks:
           anzahl: 4
         examples:
           accepted:
-            - answer: { werte: [5, 1, 4, 2] }
+            - answer: { "werte": [5, 1, 4, 2] }
               seed: 1
           rejected:
             - answer: { werte: [3, 3, 3, 3] }
@@ -108,7 +108,7 @@ blocks:
           anzahl: 4
         examples:
           accepted:
-            - answer: { werte: [0, 2, 3, 1] }
+            - answer: { "werte": [0, 2, 3, 1] }
               seed: 1
           rejected:
             - answer: { werte: [0, 0, 1, 2] }

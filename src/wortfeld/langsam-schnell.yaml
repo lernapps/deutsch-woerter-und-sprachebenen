@@ -103,21 +103,6 @@ blocks:
               seed: 1
           rejected:
             - answer: []
-      - type: vue-component
-        id: einsetzen-mehr
-        component: Wortnetz
-        props:
-          modus: einsetzen
-          verbindungen: [wortfeld]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["kriecht"]
-              seed: 1
-          rejected:
-            - answer: []
   - type: section
     id: offen
     title: "Jetzt du"

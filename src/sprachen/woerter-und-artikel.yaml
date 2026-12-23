@@ -6,7 +6,7 @@ scope: |
   Wörter verschiedener Sprachen können ähnlich aussehen, zum Beispiel „Nacht“, „night“, „nuit“, „notte“ und „noche“.
   Viele Sprachen geben Nomen ein Geschlecht und zeigen es am Artikel: „der, die, das“, französisch „le, la“,
   spanisch „el, la“, italienisch „il, la“. Das Geschlecht desselben Dings kann von Sprache zu Sprache anders sein.
-  Englisch hat nur „the“, Türkisch hat keinen Artikel für das Geschlecht.
+  Englisch hat nur „the“, Türkisch hat keinen bestimmten Artikel und kein Genus.
 blocks:
   - type: section
     id: einstieg
@@ -21,7 +21,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { auswahl: ["2:0", "4:0"] }
+            - answer: { "auswahl": ["2:0", "4:0"] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -57,7 +57,7 @@ blocks:
           - ["Spanisch", "el", "la", "gibt es nicht"]
           - ["Italienisch", "il", "la", "gibt es nicht"]
           - ["Englisch", "the", "the", "the"]
-          - ["Türkisch", "kein Artikel", "kein Artikel", "kein Artikel"]
+          - ["Türkisch", "kein Genus", "kein Genus", "kein Genus"]
       - type: example
         title: "Beispiel"
         blocks:
@@ -81,7 +81,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { auswahl: ["1:0", "3:0"] }
+            - answer: { "auswahl": ["1:0", "3:0"] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -94,7 +94,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { auswahl: ["0:0", "2:0"] }
+            - answer: { "auswahl": ["0:0", "2:0"] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -108,7 +108,7 @@ blocks:
         examples:
           accepted:
             - answer:
-                { auswahl: ["„das“ im Deutschen sagt nichts darüber, welchen Artikel eine andere Sprache nimmt."] }
+                { "auswahl": ["„das“ im Deutschen sagt nichts darüber, welchen Artikel eine andere Sprache nimmt."] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }

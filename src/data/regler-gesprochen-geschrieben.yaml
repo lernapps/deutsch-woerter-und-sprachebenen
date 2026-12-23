@@ -61,9 +61,9 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "rad"
   stufe: 3
-  text: "Mein Fahrrad hat einen Platten."
-  zuLinks: "„einen Platten haben“ sagt man so beim Reden"
-  zuRechts: "ein ganzer Satz ohne Füllwörter"
+  text: "Mein Fahrrad hat halt einen Platten."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
 - botschaft: "rad"
   stufe: 4
   text: "Weil an meinem Fahrrad der Hinterreifen platt ist, komme ich zu Fuß."
@@ -86,8 +86,8 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 3
-  text: "Die Katze sitzt da oben auf dem Schrank."
-  zuLinks: "„da oben“ zeigt wie beim Reden auf etwas"
+  text: "Die Katze sitzt halt da oben auf dem Schrank."
+  zuLinks: "das Füllwort „halt“ und „da oben“, das wie beim Reden auf etwas zeigt"
   zuRechts: "ein ganzer Satz"
 - botschaft: "katze"
   stufe: 4
@@ -111,9 +111,9 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "ausflug"
   stufe: 3
-  text: "Der Ausflug ist abgesagt, es regnet zu stark."
-  zuLinks: "zwei Hauptsätze ohne Verbindungswort"
-  zuRechts: "ganze Sätze ohne Füllwörter"
+  text: "Der Ausflug ist halt abgesagt, es regnet zu stark."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ganze Sätze"
 - botschaft: "ausflug"
   stufe: 4
   text: "Der Ausflug findet nicht statt, weil für den ganzen Tag starker Regen angesagt ist."
@@ -136,8 +136,8 @@
   zuRechts: "ein ganzer Satz"
 - botschaft: "pudding"
   stufe: 3
-  text: "Der Pudding wackelt ganz komisch."
-  zuLinks: "„ganz komisch“ ist locker gesagt"
+  text: "Der Pudding wackelt irgendwie komisch."
+  zuLinks: "das ungenaue „irgendwie“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "pudding"
   stufe: 4

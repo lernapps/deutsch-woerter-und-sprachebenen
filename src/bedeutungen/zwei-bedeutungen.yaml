@@ -18,9 +18,9 @@ blocks:
         id: einstieg-bank
         text: "Warum versteht Tim Oma falsch?"
         options:
-          - text: "Oma hat zu leise gesprochen."
+          - text: "Tim hat „sitzen“ mit „setzen“ verwechselt."
             correct: false
-            info: "Tim hat jedes Wort gehört."
+            info: "„sitzen“ hat er richtig verstanden, gefragt hat er nach der Bank."
           - text: "„Bank“ kann eine Sitzbank oder ein Geldinstitut sein."
             correct: true
             info: "Richtig. Tim denkt an die falsche Bank."
@@ -68,21 +68,6 @@ blocks:
     blocks:
       - type: vue-component
         id: netz
-        component: Wortnetz
-        props:
-          modus: bedeutung
-          verbindungen: [keine]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["keine", "keine", "sitzen", "sitzen", "geld", "geld"]
-              seed: 1
-          rejected:
-            - answer: []
-      - type: vue-component
-        id: netz-mehr
         component: Wortnetz
         props:
           modus: bedeutung

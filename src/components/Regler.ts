@@ -44,6 +44,8 @@ export interface Fassung {
 export interface Situation {
   text: string;
   stufe: number;
+  /** Die passenden Botschaften, durch Leerzeichen getrennt; ohne Angabe alle. */
+  botschaften?: string;
 }
 
 export interface Meldung {
@@ -164,6 +166,7 @@ function fassung(props: ReglerProps, next: () => number): Pick<Task, "items" | "
   const situation = props.situationen?.length ? eines(props.situationen, next) : undefined;
   const ziel = situation?.stufe ?? eines(props.ziele ?? [1, 3, STUFEN], next);
   const passend = botschaften(props.fassungen).filter((b) => {
+    if (situation?.botschaften && !situation.botschaften.split(" ").includes(b)) return false;
     const gruppe = props.fassungen.filter((f) => f.botschaft === b);
     return (
       gruppe.some((f) => f.stufe === ziel) && gruppe.filter((f) => Math.abs(f.stufe - ziel) > TOLERANZ).length >= 2

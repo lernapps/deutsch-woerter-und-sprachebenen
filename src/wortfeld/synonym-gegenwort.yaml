@@ -71,21 +71,6 @@ blocks:
               seed: 1
           rejected:
             - answer: []
-      - type: vue-component
-        id: synonym-mehr
-        component: Wortnetz
-        props:
-          modus: verbinden
-          verbindungen: [synonym, gegenwort, keine]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
-              seed: 1
-          rejected:
-            - answer: []
       - type: matching
         id: paare
         text: "Wie hängen die Wörter zusammen?"
@@ -96,9 +81,9 @@ blocks:
             right: "Synonyme"
           - left: "Obst zu Apfel"
             right: "Oberbegriff zu Unterbegriff"
-          - left: "Rad zu Fahrrad"
+          - left: "Lenker zu Fahrrad"
             right: "Teil zum Ganzen"
-        explanation: "Das Rad ist ein Teil, keine Art von Fahrrad."
+        explanation: "Der Lenker ist ein Teil, keine Art von Fahrrad."
       - type: single-choice
         id: ersatz
         text: "Welches Wort kann in „Sie ist froh.“ an die Stelle von „froh“ treten, ohne den Sinn zu ändern?"

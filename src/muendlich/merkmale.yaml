@@ -109,27 +109,10 @@ blocks:
           anzahl: 4
         examples:
           accepted:
-            - answer: { werte: [5, 1, 4, 2] }
+            - answer: { "werte": [5, 1, 4, 2] }
               seed: 1
           rejected:
             - answer: { werte: [3, 3, 3, 3] }
-      - type: vue-component
-        id: regler-fassung
-        component: Regler
-        props:
-          modus: fassung
-          polpaar: gesprochen-geschrieben
-          polpaare: { data: regler-polpaare }
-          fassungen: { data: regler-gesprochen-geschrieben }
-          texte: { data: regler-texte }
-          ziele: [2, 4]
-        examples:
-          accepted:
-            - answer: { werte: [1] }
-              seed: 1
-          rejected:
-            - answer: { werte: [0] }
-              seed: 1
       - type: vue-component
         id: regler-fassung-genau
         component: Regler
@@ -142,7 +125,7 @@ blocks:
           nah: true
         examples:
           accepted:
-            - answer: { werte: [2] }
+            - answer: { "werte": [2] }
               seed: 1
           rejected:
             - answer: { werte: [-1] }

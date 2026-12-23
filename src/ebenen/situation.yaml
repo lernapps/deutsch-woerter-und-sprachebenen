@@ -58,7 +58,7 @@ blocks:
           texte: { data: regler-texte }
         examples:
           accepted:
-            - answer: { werte: [1] }
+            - answer: { "werte": [1] }
               seed: 1
           rejected:
             - answer: { werte: [-1] }

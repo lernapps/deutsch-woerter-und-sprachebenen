@@ -50,9 +50,9 @@ blocks:
           - text: "„Wir wandern heute halt nicht.“"
             correct: true
             info: "Richtig: ein ganzer Satz mit genau einem Zeichen vom Reden, dem „halt“."
-          - text: "„Da es regnet, wird die Wanderung auf den nächsten Sonntag verschoben.“"
+          - text: "„Wegen des Regens erfolgt eine Verschiebung der Wanderung auf den nächsten Sonntag.“"
             correct: false
-            info: "Satzgefüge mit „Da“ und feine Wörter: Das ist Stufe 5."
+            info: "Nomen statt Verb („Verschiebung“ statt „verschieben“): Das ist Stufe 5."
           - text: "„Also, das, das Wandern, äh, nee, heut nich!“"
             correct: false
             info: "Füllwörter, Wiederholung, „nich“: Das ist Stufe 1."
@@ -69,7 +69,7 @@ blocks:
           anzahl: 4
         examples:
           accepted:
-            - answer: { werte: [0, 2, 3, 1] }
+            - answer: { "werte": [0, 2, 3, 1] }
               seed: 1
           rejected:
             - answer: { werte: [0, 0, 1, 2] }

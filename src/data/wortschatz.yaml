@@ -221,7 +221,7 @@
       [
         { "wort": "anfangen", "art": "verb", "verbindungen": ["synonym"] },
         { "wort": "starten", "art": "verb", "verbindungen": ["synonym"] },
-        { "wort": "eröffnen", "art": "verb", "verbindungen": ["synonym"] },
+        { "wort": "einsetzen", "art": "verb", "verbindungen": ["synonym"] },
         { "wort": "enden", "art": "verb", "verbindungen": ["gegenwort"] },
         { "wort": "aufhören", "art": "verb", "verbindungen": ["gegenwort"] },
         { "wort": "beenden", "art": "verb", "verbindungen": ["gegenwort"] },
@@ -282,7 +282,7 @@
         { "wort": "Zweirad", "art": "nomen", "verbindungen": ["oberbegriff"] },
         { "wort": "Rennrad", "art": "nomen", "verbindungen": ["unterbegriff"] },
         { "wort": "Tandem", "art": "nomen", "verbindungen": ["unterbegriff"] },
-        { "wort": "Dreirad", "art": "nomen", "verbindungen": ["unterbegriff"] },
+        { "wort": "Mountainbike", "art": "nomen", "verbindungen": ["unterbegriff"] },
         { "wort": "Klapprad", "art": "nomen", "verbindungen": ["unterbegriff"] },
         { "wort": "Lenker", "art": "nomen", "verbindungen": [], "hinweis": "ist ein Teil vom Fahrrad" },
         { "wort": "Helm", "art": "nomen", "verbindungen": [], "hinweis": "trägt man beim Radfahren" },

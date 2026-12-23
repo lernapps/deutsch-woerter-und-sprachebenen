@@ -60,21 +60,6 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
-      - type: vue-component
-        id: netz-mehr
-        component: Wortnetz
-        props:
-          modus: verbinden
-          verbindungen: [wortfeld, keine]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["keine", "keine", "wortfeld", "wortfeld", "wortfeld", "wortfeld"]
-              seed: 1
-          rejected:
-            - answer: []
       - type: multiple-choice
         id: sagen-feld
         text: "Welche Wörter gehören zum Wortfeld „sprechen“?"
@@ -94,18 +79,18 @@ blocks:
         explanation: "Gleiche Wortart und eine Art zu sprechen: murmeln, flüstern."
       - type: single-choice
         id: fremdes-wort
-        text: "Welches Wort passt nicht zum Wortfeld „sehen“?"
+        text: "Welches Wort passt nicht zum Wortfeld „gehen“?"
         options:
-          - text: "starren"
+          - text: humpeln
             correct: false
-            info: "Starren ist langes Schauen."
-          - text: "horchen"
+            info: Humpeln ist eine Art zu gehen, wenn ein Bein wehtut.
+          - text: sich verspäten
             correct: true
-            info: "Horchen tut man mit den Ohren."
-          - text: "spähen"
+            info: Es sagt, wann jemand kommt, nicht wie er geht.
+          - text: trippeln
             correct: false
-            info: "Spähen ist heimliches, suchendes Schauen."
-        explanation: "Nur horchen ist keine Art zu sehen."
+            info: Trippeln ist Gehen mit kleinen, schnellen Schritten.
+        explanation: "Nur „sich verspäten“ ist keine Art zu gehen."
   - type: section
     id: offen
     title: "Jetzt du"
@@ -121,4 +106,4 @@ blocks:
           - text: "Du erklärst bei zwei Wörtern, was sie unterscheidet, zum Beispiel laut oder leise, schnell oder langsam."
             source: /wortfeld/wortfeld/#erklaerung
         solution: |
-          lachen: kichern, grinsen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.
+          lachen: kichern, glucksen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.

@@ -97,9 +97,9 @@ blocks:
           - text: "ein Knochen"
             correct: false
             info: "Ein Knochen hat keine Nadeln, und er heißt „der Kiefer“."
-          - text: "ein Schloss"
+          - text: "mehrere Knochen im Mund"
             correct: false
-            info: "Hier geht es um das Wort „Kiefer“."
+            info: "Bei mehreren hieße es „Die Kiefer verlieren“."
           - text: "ein Baum"
             correct: true
             info: "„die Kiefer“ und „Nadeln“ zeigen den Nadelbaum."

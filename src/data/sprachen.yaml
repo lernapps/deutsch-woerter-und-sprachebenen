@@ -32,27 +32,43 @@
       ],
     "grund": "Vergleiche die Buchstaben: Welche Wörter haben m und l wie „Milch“?",
   }
-- {
-    "id": "haus",
-    "gruppe": "aehnlich",
-    "modus": "markieren",
-    "frage": "Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.",
-    "zeilen":
-      [
-        { "sprache": "Deutsch", "code": "de", "worte": "Haus", "fest": "ja" },
-        { "sprache": "Italienisch", "code": "it", "worte": "casa" },
-        { "sprache": "Englisch", "code": "en", "worte": "house", "ziel": ["house"] },
-        { "sprache": "Polnisch", "code": "pl", "worte": "dom" },
-        { "sprache": "Französisch", "code": "fr", "worte": "maison" },
-        { "sprache": "Türkisch", "code": "tr", "worte": "ev" },
-      ],
-    "grund": "Vergleiche die Buchstaben: Welches Wort beginnt mit H und hat auch „ou“ oder „au“ und s?",
-  }
+- id: wasser
+  gruppe: aehnlich
+  modus: markieren
+  frage: Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.
+  zeilen:
+    - sprache: Deutsch
+      code: de
+      worte: Wasser
+      fest: ja
+    - sprache: Französisch
+      code: fr
+      worte: eau
+    - sprache: Englisch
+      code: en
+      worte: water
+      ziel:
+        - water
+    - sprache: Italienisch
+      code: it
+      worte: acqua
+    - sprache: Polnisch
+      code: pl
+      worte: woda
+      ziel:
+        - woda
+    - sprache: Spanisch
+      code: es
+      worte: agua
+    - sprache: Türkisch
+      code: tr
+      worte: su
+  grund: "Vergleiche die Buchstaben: Welche Wörter beginnen mit w wie „Wasser“?"
 - {
     "id": "lait",
     "gruppe": "aehnlich-andere",
     "modus": "markieren",
-    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter sehen dem französischen Wort ähnlich? Tippe alle an.",
+    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter beginnen mit demselben Buchstaben wie das französische Wort? Tippe alle an.",
     "zeilen":
       [
         { "sprache": "Französisch", "code": "fr", "worte": "lait", "fest": "ja" },
@@ -68,7 +84,7 @@
     "id": "pain",
     "gruppe": "aehnlich-andere",
     "modus": "markieren",
-    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter sehen dem französischen Wort ähnlich? Tippe alle an.",
+    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter beginnen mit demselben Buchstaben wie das französische Wort? Tippe alle an.",
     "zeilen":
       [
         { "sprache": "Französisch", "code": "fr", "worte": "pain", "fest": "ja" },
@@ -78,7 +94,7 @@
         { "sprache": "Türkisch", "code": "tr", "worte": "ekmek" },
         { "sprache": "Polnisch", "code": "pl", "worte": "chleb" },
       ],
-    "grund": "Vergleiche mit „pain“: Welche Wörter beginnen mit pa?",
+    "grund": "Vergleiche mit „pain“: Welche Wörter beginnen mit p?",
   }
 - {
     "id": "sonne",
@@ -88,11 +104,11 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "die Sonne", "ziel": ["die"] },
-        { "sprache": "Französisch", "code": "fr", "worte": "le soleil", "glosse": "der/die Sonne" },
-        { "sprache": "Spanisch", "code": "es", "worte": "el sol", "glosse": "der/die Sonne" },
-        { "sprache": "Italienisch", "code": "it", "worte": "il sole", "glosse": "der/die Sonne" },
+        { "sprache": "Französisch", "code": "fr", "worte": "le soleil", "glosse": "Artikel: Sonne" },
+        { "sprache": "Spanisch", "code": "es", "worte": "el sol", "glosse": "Artikel: Sonne" },
+        { "sprache": "Italienisch", "code": "it", "worte": "il sole", "glosse": "Artikel: Sonne" },
       ],
-    "grund": "„le“, „el“ und „il“ sind männliche Artikel. Weiblich ist hier nur „die“.",
+    "grund": "„le“, „el“ und „il“ sind hier männliche Artikel. Weiblich ist nur „die“.",
   }
 - {
     "id": "mond",
@@ -102,9 +118,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "der Mond" },
-        { "sprache": "Französisch", "code": "fr", "worte": "la lune", "glosse": "der/die Mond", "ziel": ["la"] },
-        { "sprache": "Spanisch", "code": "es", "worte": "la luna", "glosse": "der/die Mond", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "la luna", "glosse": "der/die Mond", "ziel": ["la"] },
+        { "sprache": "Französisch", "code": "fr", "worte": "la lune", "glosse": "Artikel: Mond", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la luna", "glosse": "Artikel: Mond", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "la luna", "glosse": "Artikel: Mond", "ziel": ["la"] },
       ],
     "grund": "„la“ ist der weibliche Artikel. „der“ ist männlich.",
   }
@@ -116,9 +132,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "die Milch", "ziel": ["die"] },
-        { "sprache": "Französisch", "code": "fr", "worte": "le lait", "glosse": "der/die Milch" },
-        { "sprache": "Spanisch", "code": "es", "worte": "la leche", "glosse": "der/die Milch", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "il latte", "glosse": "der/die Milch" },
+        { "sprache": "Französisch", "code": "fr", "worte": "le lait", "glosse": "Artikel: Milch" },
+        { "sprache": "Spanisch", "code": "es", "worte": "la leche", "glosse": "Artikel: Milch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il latte", "glosse": "Artikel: Milch" },
       ],
     "grund": "„la“ und „die“ sind weibliche Artikel, „le“ und „il“ männliche.",
   }
@@ -130,9 +146,9 @@
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "der Tisch" },
-        { "sprache": "Französisch", "code": "fr", "worte": "la table", "glosse": "der/die Tisch", "ziel": ["la"] },
-        { "sprache": "Spanisch", "code": "es", "worte": "la mesa", "glosse": "der/die Tisch", "ziel": ["la"] },
-        { "sprache": "Italienisch", "code": "it", "worte": "il tavolo", "glosse": "der/die Tisch" },
+        { "sprache": "Französisch", "code": "fr", "worte": "la table", "glosse": "Artikel: Tisch", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la mesa", "glosse": "Artikel: Tisch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il tavolo", "glosse": "Artikel: Tisch" },
       ],
     "grund": "„la“ ist weiblich, „der“ und „il“ sind männlich.",
   }
@@ -151,7 +167,7 @@
       [
         "Das Geschlecht kann von Sprache zu Sprache anders sein, und Türkisch hat hier gar keinen Artikel.",
         "Jedes Nomen hat in allen Sprachen dasselbe Geschlecht wie im Deutschen.",
-        "Alle drei Sprachen brauchen vor dem Nomen einen männlichen Artikel.",
+        "Französisch gibt dem Mond dasselbe Geschlecht wie das Deutsche, nur das Wort ist anders.",
       ],
     "grund": "„der“ ist männlich, „la“ ist weiblich, und vor „ay“ steht kein Artikel.",
   }
@@ -170,7 +186,7 @@
       [
         "„das“ im Deutschen sagt nichts darüber, welchen Artikel eine andere Sprache nimmt.",
         "Spanisch und Türkisch haben wie das Deutsche den Artikel „das“.",
-        "Jede Sprache braucht vor jedem Nomen genau einen Artikel.",
+        "Weil das Buch im Deutschen sächlich ist, ist es auch im Spanischen sächlich.",
       ],
     "grund": "Spanisch nimmt den männlichen Artikel „el“, Türkisch braucht keinen.",
   }
@@ -189,7 +205,7 @@
       [
         "Deutsch und Italienisch geben der Sonne verschiedene Geschlechter; Englisch nimmt „the“ für alle.",
         "Die Sonne ist in jeder Sprache weiblich, nur die Wörter sind verschieden.",
-        "Englisch „the“ und italienisch „il“ sind beide weibliche Artikel.",
+        "Deutsch und Italienisch geben jedem Ding dasselbe Geschlecht, Englisch nicht.",
       ],
     "grund": "„die“ ist weiblich, „il“ ist männlich, „the“ zeigt kein Geschlecht.",
   }
@@ -205,14 +221,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Every day I drink milk.",
-          "glosse": "jeden Tag ich trinke Milch",
+          "glosse": "jeden Tag ich ? Milch",
           "ziel": ["drink"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Her gün süt içerim.",
-          "glosse": "jeden Tag Milch trinke-ich",
+          "glosse": "jeden Tag Milch ?",
           "ziel": ["içerim"],
         },
       ],
@@ -230,14 +246,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Yesterday I played football.",
-          "glosse": "gestern ich spielte Fußball",
+          "glosse": "gestern ich ? Fußball",
           "ziel": ["played"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Dün futbol oynadım.",
-          "glosse": "gestern Fußball spielte-ich",
+          "glosse": "gestern Fußball ?",
           "ziel": ["oynadım"],
         },
       ],
@@ -255,14 +271,14 @@
           "sprache": "Italienisch",
           "code": "it",
           "worte": "La sera la nonna legge un libro.",
-          "glosse": "der Abend die Oma liest ein Buch",
+          "glosse": "der Abend die Oma ? ein Buch",
           "ziel": ["legge"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Akşam büyükannem kitap okur.",
-          "glosse": "abends meine-Oma Buch liest",
+          "glosse": "abends meine-Oma Buch ?",
           "ziel": ["okur"],
         },
       ],
@@ -390,3 +406,29 @@
     "wahl": ["Bitte öffne deine Landkarte.", "Bitte öffne deine Mappe.", "Bitte öffne deine Mütze."],
     "grund": "„map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.",
   }
+- id: also
+  gruppe: freunde
+  modus: waehlen
+  frage: Ein Satz auf Englisch. Was bedeutet er?
+  zeilen:
+    - sprache: Englisch
+      code: en
+      worte: I also like milk.
+  wahl:
+    - Ich mag auch Milch.
+    - Also, ich mag Milch.
+    - Ich mag nur Milch.
+  grund: „also“ sieht aus wie „also“, heißt aber „auch“.
+- id: handy
+  gruppe: freunde
+  modus: waehlen
+  frage: Ein Satz auf Englisch. Was bedeutet er?
+  zeilen:
+    - sprache: Englisch
+      code: en
+      worte: This bag is very handy.
+  wahl:
+    - Diese Tasche ist sehr praktisch.
+    - Diese Tasche ist für das Handy.
+    - Diese Tasche ist sehr klein.
+  grund: „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
