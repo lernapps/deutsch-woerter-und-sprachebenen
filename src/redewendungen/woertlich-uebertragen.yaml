@@ -47,6 +47,7 @@ blocks:
           - ["den Faden verlieren", "ein Garn verlegen", "nicht mehr weiterwissen"]
       - type: text
         text: |
+          Wie „Bank“ zwei Bedeutungen hat, so kann man eine Wortgruppe wörtlich und übertragen verstehen.
           Kennst du eine Redewendung nicht, hilft dir oft die **Situation**: Was passiert gerade? Was passt dazu?
           Die Wörter einer Redewendung sind **fest**. Man sagt „die Daumen drücken“, nicht „die Finger pressen“.
       - type: example

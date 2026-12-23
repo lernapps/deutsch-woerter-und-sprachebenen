@@ -3,8 +3,8 @@
 - {
     botschaft: gehen,
     stufe: 1,
-    text: "schleichen",
-    zuLinks: "es heißt, leise und ganz vorsichtig zu gehen",
+    text: "sich schleppen",
+    zuLinks: "es heißt, mühsam und ganz langsam voranzukommen",
     zuRechts: "-",
   }
 - {
@@ -23,13 +23,7 @@
     zuRechts: "es heißt, sich zu beeilen, aber nicht so schnell, wie man nur kann",
   }
 - { botschaft: gehen, stufe: 5, text: "rennen", zuLinks: "-", zuRechts: "es heißt, so schnell zu laufen, wie man kann" }
-- {
-    botschaft: fahren,
-    stufe: 1,
-    text: "kriechen",
-    zuLinks: "es heißt bei Autos: fast gar nicht vorankommen",
-    zuRechts: "-",
-  }
+- { botschaft: fahren, stufe: 1, text: "zockeln", zuLinks: "es heißt, langsam dahinzufahren", zuRechts: "-" }
 - {
     botschaft: fahren,
     stufe: 2,
@@ -38,13 +32,6 @@
     zuRechts: "-",
   }
 - { botschaft: fahren, stufe: 3, text: "fahren", zuLinks: "-", zuRechts: "-" }
-- {
-    botschaft: fahren,
-    stufe: 4,
-    text: "brausen",
-    zuLinks: "-",
-    zuRechts: "es heißt, schnell und mit lautem Geräusch zu fahren",
-  }
 - {
     botschaft: fahren,
     stufe: 5,

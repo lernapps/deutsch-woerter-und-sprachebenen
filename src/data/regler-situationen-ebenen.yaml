@@ -8,10 +8,10 @@
 - text: "Es steht in einem Sachbuch über Naturwissenschaften."
   stufe: 5
   botschaften: "wasser pflanze eis"
-- text: "Du sagst es im Unterricht, damit dich alle verstehen."
+- text: "Du erklärst es einem Kind, das noch nicht lesen kann."
   stufe: 3
   botschaften: "wasser pflanze sieg eis"
-- text: "Du schickst es deinem Bruder als Sprachnachricht."
+- text: "Du schickst es deinem besten Freund als Sprachnachricht."
   stufe: 1
 - text: "Es steht in einem Fachtext für Erwachsene."
   stufe: 5

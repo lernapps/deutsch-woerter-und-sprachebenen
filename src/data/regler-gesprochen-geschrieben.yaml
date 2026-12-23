@@ -6,8 +6,8 @@
   zuRechts: "-"
 - botschaft: "kaenguru"
   stufe: 2
-  text: "Das Känguru kommt später, glaub ich."
-  zuLinks: "„glaub ich“ ist hinten angehängt und verkürzt"
+  text: "Du, das Känguru kommt später, glaub ich."
+  zuLinks: "die Anrede „Du,“ und das angehängte, verkürzte „glaub ich“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "kaenguru"
   stufe: 3
@@ -149,3 +149,18 @@
   text: "Obwohl niemand den Tisch oder die Schüssel berührt, gerät der Pudding in eine merkwürdige, gleichmäßige Bewegung."
   zuLinks: "-"
   zuRechts: "ein langer Satz mit „Obwohl“ und das Nomen „Bewegung“ statt „sich bewegen“"
+- botschaft: kaenguru
+  stufe: 5
+  text: Die Ankunft des Kängurus verzögert sich.
+  zuLinks: "-"
+  zuRechts: die Nomen „Ankunft“ statt „ankommen“
+- botschaft: bus
+  stufe: 5
+  text: Die Linie 7 entfällt wegen einer Sperrung.
+  zuLinks: "-"
+  zuRechts: das Nomen „Sperrung“ und das Amtswort „entfällt“
+- botschaft: rad
+  stufe: 5
+  text: Mein Fahrrad weist eine Reifenbeschädigung auf.
+  zuLinks: "-"
+  zuRechts: das Nomen „Reifenbeschädigung“ und „weist auf“

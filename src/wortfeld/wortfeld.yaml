@@ -11,21 +11,20 @@ blocks:
     id: einstieg
     title: "Wer gehört dazu?"
     blocks:
-      - type: vue-component
-        id: netz
-        component: Wortnetz
-        props:
-          modus: verbinden
-          verbindungen: [wortfeld, keine]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["wortfeld", "wortfeld", "wortfeld", "keine", "keine", "keine"]
-              seed: 1
-          rejected:
-            - answer: []
+      - type: single-choice
+        id: einstieg-feld
+        text: "„gehen, rennen, Schuh, schleichen“: Welches Wort tanzt aus der Reihe?"
+        options:
+          - text: rennen
+            correct: false
+            info: Rennen ist eine Art, sich zu bewegen.
+          - text: Schuh
+            correct: true
+            info: Schuhe gehören zum Thema, sind aber keine Art der Bewegung.
+          - text: schleichen
+            correct: false
+            info: Schleichen ist eine leise Art zu gehen.
+        explanation: Gleiches Thema reicht nicht.
   - type: section
     id: erklaerung
     title: "Das Wortfeld"
@@ -60,6 +59,21 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [wortfeld, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["wortfeld", "wortfeld", "wortfeld", "keine", "keine", "keine"]
+              seed: 1
+          rejected:
+            - answer: []
       - type: multiple-choice
         id: sagen-feld
         text: "Welche Wörter gehören zum Wortfeld „sprechen“?"

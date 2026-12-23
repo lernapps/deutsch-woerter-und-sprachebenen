@@ -11,21 +11,20 @@ blocks:
     id: einstieg
     title: "Gleich oder gegen?"
     blocks:
-      - type: vue-component
-        id: synonym
-        component: Wortnetz
-        props:
-          modus: verbinden
-          verbindungen: [synonym, gegenwort, keine]
-          arten: { data: verbindungsarten }
-          netze: { data: wortschatz }
-          texte: { data: meldungen }
-        examples:
-          accepted:
-            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
-              seed: 1
-          rejected:
-            - answer: []
+      - type: single-choice
+        id: einstieg-tausch
+        text: „Der Hund ist groß.“ Welches Wort kehrt den Sinn um?
+        options:
+          - text: riesig
+            correct: false
+            info: Riesig heißt sehr groß, der Sinn bleibt ähnlich.
+          - text: braun
+            correct: false
+            info: Braun sagt etwas über die Farbe.
+          - text: klein
+            correct: true
+            info: Das Gegenteil von groß.
+        explanation: Wörter können ähnlich, gegenteilig oder ohne Verbindung sein.
   - type: section
     id: erklaerung
     title: "Vier Verbindungen"
@@ -68,6 +67,21 @@ blocks:
     id: uebung
     title: "Übung"
     blocks:
+      - type: vue-component
+        id: synonym
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [synonym, gegenwort, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
+              seed: 1
+          rejected:
+            - answer: []
       - type: vue-component
         id: ober
         component: Wortnetz
@@ -116,7 +130,7 @@ blocks:
     blocks:
       - type: open-task
         id: wortstern
-        task: "Such dir ein Nomen oder Adjektiv und schreib auf: ein Synonym oder einen Oberbegriff dazu, ein Gegenwort oder einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst."
+        task: "Such dir ein Nomen oder Adjektiv und schreib auf: bei einem Adjektiv ein Synonym und ein Gegenwort, bei einem Nomen einen Oberbegriff und einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst."
         points:
           - text: "Jede Verbindung hast du mit ihrem Namen genannt."
             source: /wortfeld/synonym-gegenwort/#erklaerung

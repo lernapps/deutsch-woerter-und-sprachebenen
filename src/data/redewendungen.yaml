@@ -28,18 +28,18 @@
     "w3": "Zustimmen heißt: recht geben. Hier hofft man, dass etwas gelingt.",
   }
 - {
-    "wendung": "ins Fettnäpfchen treten",
-    "richtig": "etwas Unpassendes sagen oder tun und damit jemanden verärgern",
-    "a": "sich die Schuhe schmutzig machen",
-    "b": "auf dem Boden ausrutschen",
-    "c": "etwas Unpassendes sagen oder tun und damit jemanden verärgern",
-    "d": "beim Essen kleckern",
-    "f1": "sich die Schuhe schmutzig machen",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "auf dem Boden ausrutschen",
-    "w2": "So wörtlich ist es nicht gemeint.",
-    "f3": "beim Essen kleckern",
-    "w3": "Mit Essen hat es nichts zu tun.",
+    wendung: ins Fettnäpfchen treten,
+    richtig: etwas Unpassendes sagen und jemanden verärgern,
+    a: sich beim Essen mit Fett die Schuhe verschmutzen,
+    b: bei jemandem heimlich etwas vom Teller naschen,
+    c: etwas Unpassendes sagen und jemanden verärgern,
+    d: einen Streit zwischen zwei Freunden schlichten und beenden,
+    f1: sich beim Essen mit Fett die Schuhe verschmutzen,
+    w1: So wörtlich ist es nicht gemeint.,
+    f2: bei jemandem heimlich etwas vom Teller naschen,
+    w2: Mit Essen hat es nichts zu tun.,
+    f3: einen Streit zwischen zwei Freunden schlichten und beenden,
+    w3: "Es ist das Gegenteil: Man macht etwas, das Ärger bringt.",
   }
 - {
     "wendung": "auf dem Schlauch stehen",
@@ -111,3 +111,39 @@
     "f3": "die Geduld verlieren",
     "w3": "Geduld ist nicht gemeint, sondern der Zusammenhang beim Reden.",
   }
+- wendung: die Nase voll haben
+  richtig: von etwas genug haben
+  a: einen starken Schnupfen bekommen haben
+  b: von etwas genug haben
+  c: ganz genau Bescheid wissen
+  d: sehr neugierig auf etwas sein
+  f1: einen starken Schnupfen bekommen haben
+  w1: So wörtlich ist es nicht gemeint.
+  f2: ganz genau Bescheid wissen
+  w2: Mit Wissen hat es nichts zu tun, sondern mit Ärger oder Überdruss.
+  f3: sehr neugierig auf etwas sein
+  w3: "Es ist das Gegenteil: Man will davon nichts mehr."
+- wendung: jemanden auf den Arm nehmen
+  richtig: jemandem zum Spaß etwas Falsches weismachen
+  a: jemanden hochheben und tragen
+  b: jemanden liebevoll trösten
+  c: jemandem bei der Arbeit helfen
+  d: jemandem zum Spaß etwas Falsches weismachen
+  f1: jemanden hochheben und tragen
+  w1: So wörtlich ist es nicht gemeint.
+  f2: jemanden liebevoll trösten
+  w2: Trösten ist nicht gemeint. Man führt jemanden an der Nase herum.
+  f3: jemandem bei der Arbeit helfen
+  w3: Es geht nicht um Hilfe, sondern um einen Scherz.
+- wendung: Hals über Kopf
+  richtig: sehr eilig, ohne lange zu überlegen
+  a: sehr eilig, ohne lange zu überlegen
+  b: beim Turnen auf dem Kopf stehend
+  c: ganz langsam und nach gründlichem Plan
+  d: mit Schmerzen im Nacken
+  f1: beim Turnen auf dem Kopf stehend
+  w1: So wörtlich ist es nicht gemeint.
+  f2: ganz langsam und nach gründlichem Plan
+  w2: "Es ist das Gegenteil: Es geht überstürzt."
+  f3: mit Schmerzen im Nacken
+  w3: Mit Schmerzen hat es nichts zu tun.

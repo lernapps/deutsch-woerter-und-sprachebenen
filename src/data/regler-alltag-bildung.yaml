@@ -124,3 +124,23 @@
   text: "Durch die starke Sonneneinstrahlung kam es zum Schmelzen des Speiseeises."
   zuLinks: "-"
   zuRechts: "die Nomen „Sonneneinstrahlung“ und „Schmelzen“ und das Fachwort „Speiseeis“"
+- botschaft: wasser
+  stufe: 5
+  text: Die Wassertemperatur steigt.
+  zuLinks: "-"
+  zuRechts: das Fachwort „Wassertemperatur“
+- botschaft: pflanze
+  stufe: 5
+  text: Pflanzen benötigen Wasserzufuhr.
+  zuLinks: "-"
+  zuRechts: das Nomen „Wasserzufuhr“
+- botschaft: wasser
+  stufe: 3
+  text: Das Wasser in dem kleinen Topf wird jetzt ziemlich schnell heiß.
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: pflanze
+  stufe: 3
+  text: Die Blume auf der Fensterbank braucht heute noch etwas Wasser.
+  zuLinks: "-"
+  zuRechts: "-"

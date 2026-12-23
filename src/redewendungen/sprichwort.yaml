@@ -69,19 +69,37 @@ blocks:
         examples:
           accepted: ["r.richtig"]
           rejected: ["r.f1"]
-      - type: matching
-        id: sortieren
-        text: "Was ist es?"
-        pairs:
-          - left: "Lügen haben kurze Beine."
-            right: "Sprichwort mit Warnung"
-          - left: "auf dem Schlauch stehen"
-            right: "Redewendung: nicht verstehen"
-          - left: "Aller Anfang ist schwer."
-            right: "Sprichwort, das Mut macht"
-          - left: "Schwein haben"
-            right: "Redewendung: Glück haben"
-        explanation: "Ganze Sätze mit Lehre sind Sprichwörter."
+      - type: multiple-choice
+        id: welche-sprichwoerter
+        text: Welche davon sind Sprichwörter?
+        options:
+          - text: „Wer anderen eine Grube gräbt, fällt selbst hinein.“
+            correct: true
+            info: Ein ganzer Satz mit einer Lehre.
+          - text: „jemandem eine Grube graben“
+            correct: false
+            info: "Das ist nur ein Baustein: „Er grub ihr eine Grube.“"
+          - text: „Morgenstund hat Gold im Mund.“
+            correct: true
+            info: Ein fester Satz mit einem Rat.
+          - text: „den Faden verlieren“
+            correct: false
+            info: "Man passt es an: „Ich verlor den Faden.“"
+        explanation: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
+      - type: single-choice
+        id: gestern-probe
+        text: "Mach die Probe mit „gestern“: Welcher Satz geht?"
+        options:
+          - text: „Gestern machte Übung den Meister.“
+            correct: false
+            info: Ein Sprichwort bleibt, wie es ist.
+          - text: „Gestern hatte ich Schwein.“
+            correct: true
+            info: "„Schwein haben“ passt sich an: eine Redewendung."
+          - text: „Gestern hatten Lügen kurze Beine.“
+            correct: false
+            info: Auch dieses Sprichwort ändert man nicht.
+        explanation: Nur die Redewendung lässt sich in die Vergangenheit setzen.
       - type: single-choice
         id: trost
         text: "Nina lernt Flöte, und es klingt noch schief. Welches Sprichwort tröstet?"

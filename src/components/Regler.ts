@@ -323,7 +323,11 @@ export function reason(task: Task, answer: Answer, props: ReglerProps, _lang?: s
     const gewaehlt = task.items[werte[0] ?? -1];
     if (!gewaehlt || check(task, answer)) return undefined;
     const zuWeitLinks = gewaehlt.stufe < (task.ziel ?? 0);
-    return `${zug(props, task.paar, gewaehlt, zuWeitLinks)} ${meldung(props, "gesucht-anders")}`;
+    // Nachbarstufen: die Meldung nennt, woran man die beiden unterscheidet.
+    if (props.nah && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) === 1)
+      return meldung(props, `nah-${Math.min(gewaehlt.stufe, task.ziel ?? 0)}`);
+    const wer = task.situation ? `${meldung(props, "wer", { situation: task.situation })} ` : "";
+    return `${wer}${zug(props, task.paar, gewaehlt, zuWeitLinks)} ${meldung(props, "gesucht-anders")}`;
   }
   if (werte.length !== task.items.length) return meldung(props, "unvollstaendig");
   if (task.modus === "reihe") {
@@ -355,7 +359,7 @@ export function unanswered(props: ReglerProps, _lang?: string): string {
 
 /** Die Frage über der Übung. */
 export function frage(task: Task, props: ReglerProps): string {
-  const werte = { links: task.paar.links, rechts: task.paar.rechts };
+  const werte = { links: task.paar.links, rechts: task.paar.rechts, feld: task.items[0]?.botschaft ?? "" };
   if (task.modus === "reihe") return meldung(props, "frage-reihe", werte);
   if (task.modus === "einordnen") return meldung(props, "frage-einordnen", werte);
   if (task.situation) return meldung(props, "frage-situation", { situation: task.situation });

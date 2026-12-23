@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 7 }
+failedChecks: { checks-pass: 10 }
 ---
 
 # Plan: deutsch-woerter-und-sprachebenen, first version

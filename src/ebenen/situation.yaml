@@ -3,8 +3,8 @@ title: "Welche Fassung passt wohin?"
 description: "Zu einer Situation die passende Ebene erkennen: Pausenhof, Brief an die Schulleitung, Sachbuch."
 competencies: ["standard-und-bildungssprache"]
 scope: |
-  Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und im
-  Unterricht Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
+  Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und für
+  kleine Kinder Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
 blocks:
   - type: section
     id: einstieg
@@ -35,7 +35,7 @@ blocks:
         header: ["Situation", "passt"]
         rows:
           - ["Pausenhof, unter Freunden", "Alltagssprache"]
-          - ["Brief an die Schulleitung, Unterricht", "Standardsprache"]
+          - ["Brief an die Schulleitung, Erklärung für ein kleines Kind", "Standardsprache"]
           - ["Sachbuch, Fachtext", "Bildungssprache"]
       - type: note
         title: "Merke"
@@ -58,7 +58,7 @@ blocks:
           texte: { data: regler-texte }
         examples:
           accepted:
-            - answer: { "werte": [1] }
+            - answer: { "werte": [2] }
               seed: 1
           rejected:
             - answer: { werte: [-1] }

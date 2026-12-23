@@ -135,7 +135,7 @@
         { "wort": "spähen", "art": "verb", "verbindungen": ["wortfeld"] },
         { "wort": "glotzen", "art": "verb", "verbindungen": ["wortfeld"] },
         { "wort": "gucken", "art": "verb", "verbindungen": ["wortfeld"] },
-        { "wort": "blinzeln", "art": "verb", "verbindungen": ["wortfeld"] },
+        { "wort": "mustern", "art": "verb", "verbindungen": ["wortfeld"] },
         { "wort": "horchen", "art": "verb", "verbindungen": [], "hinweis": "das tut man mit den Ohren" },
         { "wort": "riechen", "art": "verb", "verbindungen": [], "hinweis": "das tut man mit der Nase" },
         { "wort": "tasten", "art": "verb", "verbindungen": [], "hinweis": "das tut man mit den Händen" },
@@ -220,7 +220,7 @@
       [
         { "wort": "anfangen", "art": "verb", "verbindungen": ["synonym"] },
         { "wort": "starten", "art": "verb", "verbindungen": ["synonym"] },
-        { "wort": "einsetzen", "art": "verb", "verbindungen": ["synonym"] },
+        { "wort": "loslegen", "art": "verb", "verbindungen": ["synonym"] },
         { "wort": "enden", "art": "verb", "verbindungen": ["gegenwort"] },
         { "wort": "aufhören", "art": "verb", "verbindungen": ["gegenwort"] },
         { "wort": "beenden", "art": "verb", "verbindungen": ["gegenwort"] },
@@ -404,9 +404,39 @@
           "passt": ["Kiefern"],
           "falsch":
             [
-              { "wort": "Kiefer", "grund": "„die Kiefer“ ohne -n ist die Mehrzahl vom Knochen." },
-              { "wort": "Kiefers", "grund": "So bildet man die Mehrzahl hier nicht." },
-              { "wort": "Kiefernen", "grund": "So bildet man die Mehrzahl hier nicht." },
+              { wort: Kiefer, grund: „die Kiefer“ ohne -n ist die Mehrzahl vom Knochen. },
+              { wort: Bänke, grund: Bänke haben keine Nadeln. },
+              { wort: Banken, grund: Banken sind Häuser für Geld. },
+            ],
+        },
+        {
+          satz: ___ Leiter lehnt an der Hauswand.,
+          passt: [Die],
+          falsch:
+            [
+              { wort: Der, grund: "„der Leiter“ ist ein Mensch, der etwas leitet." },
+              { wort: Das, grund: „Leiter“ als Gerät ist nicht sächlich. },
+              { wort: Den, grund: "Am Satzanfang steht hier, wer oder was lehnt." },
+            ],
+        },
+        {
+          satz: ___ Leiter der Schwimmgruppe begrüßt uns.,
+          passt: [Der],
+          falsch:
+            [
+              { wort: Die, grund: "„die Leiter“ ist das Gerät zum Klettern, ein Gerät begrüßt niemanden." },
+              { wort: Das, grund: „Leiter“ ist hier nicht sächlich. },
+              { wort: Den, grund: "Gefragt ist, wer begrüßt: dafür passt „den“ nicht." },
+            ],
+        },
+        {
+          satz: Im Werkzeugkasten liegen Schrauben und die passenden ___.,
+          passt: [Muttern],
+          falsch:
+            [
+              { wort: Mütter, grund: „Mütter“ sind Frauen mit Kindern. },
+              { wort: Mutter, grund: Gesucht ist die Mehrzahl. },
+              { wort: Müttern, grund: „Müttern“ gehört zu den Frauen mit Kindern. },
             ],
         },
       ],

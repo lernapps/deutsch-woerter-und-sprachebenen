@@ -42,6 +42,8 @@ blocks:
           - ["**die** Kiefer", "Nadelbaum", "die Kiefern"]
           - ["die Bank", "Sitzbank", "die **Bänke**"]
           - ["die Bank", "Geldinstitut", "die **Banken**"]
+          - ["**die** Leiter / **der** Leiter", "zum Klettern / Person, die leitet", "die Leitern / die Leiter"]
+          - ["die Mutter", "Frau mit Kind / Teil zur Schraube", "die **Mütter** / die **Muttern**"]
       - type: text
         text: |
           Bei „Schloss“ ist der Artikel gleich (**das** Schloss) und die Mehrzahl auch (die Schlösser). Dann hilft nur
@@ -126,13 +128,13 @@ blocks:
     blocks:
       - type: open-task
         id: zwei-saetze
-        task: "Wähl ein mehrdeutiges Wort (Bank, Schloss, Maus, Birne oder ein eigenes). Schreib zwei Sätze: In jedem soll nur eine Bedeutung passen. Schreib dazu, welches Wort das verrät."
+        task: "Wähl „Kiefer“, „Bank“, „Leiter“ oder „Mutter“. Schreib zwei Sätze, in denen der Artikel oder die Mehrzahl die Bedeutung zeigt, und schreib die verräterische Form dazu."
         points:
-          - text: "In beiden Sätzen steht dasselbe Wort."
-            source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Die Sätze meinen verschiedene Bedeutungen."
-            source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Zu jedem Satz nennst du ein Nachbarwort, das die Bedeutung verrät."
-            source: /bedeutungen/zwei-bedeutungen/#erklaerung
+          - text: Beide Sätze nutzen dasselbe Wort in verschiedener Bedeutung.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
+          - text: In jedem Satz steht ein Artikel oder eine Mehrzahlform, die nur zu dieser Bedeutung passt.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
+          - text: Du hast die Form zu jedem Satz genannt.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
         solution: |
-          „Die Birne an meinem Baum ist saftig.“ (saftig) „Die Birne in der Lampe ist kaputt.“ (Lampe)
+          „Im Park stehen zwei Bänke.“ (die Bänke: Sitzbank) „Beide Banken haben heute zu.“ (die Banken: Geldinstitut)

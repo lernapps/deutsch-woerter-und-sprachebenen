@@ -42,3 +42,9 @@
   text: "{anzahl} Äußerungen stehen noch nicht richtig. Eine davon:"
 - id: "unbewegt"
   text: "Verschieb zuerst mit den Pfeilen ↑ und ↓. Stimmt die Reihenfolge schon, schieb eine Äußerung hin und wieder zurück."
+- id: wer
+  text: Wer hört oder liest das? {situation}
+- id: nah-2
+  text: "Zähl die Zeichen vom Reden: Zwei sind Stufe 2, eines ist Stufe 3."
+- id: nah-4
+  text: "Schau auf Nomen und Fachwörter: Stufe 5 nennt Vorgänge mit Nomen oder Fachwörtern, Stufe 4 erzählt mit Verben."

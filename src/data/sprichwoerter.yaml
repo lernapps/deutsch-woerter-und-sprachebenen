@@ -55,3 +55,51 @@
     "f3": "Wer anfängt, hat schon gewonnen.",
     "w3": "Vom Gewinnen ist nicht die Rede.",
   }
+- wendung: Ohne Fleiß kein Preis.
+  richtig: Wer etwas erreichen will, muss sich anstrengen.
+  a: Wer etwas erreichen will, muss sich anstrengen.
+  b: Fleißige Leute bezahlen im Laden weniger.
+  c: Einen Preis bekommt man auch durch bloßes Warten.
+  d: Wer zu viel arbeitet, verliert am Ende alles.
+  f1: Fleißige Leute bezahlen im Laden weniger.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Einen Preis bekommt man auch durch bloßes Warten.
+  w2: Es ist das Gegenteil.
+  f3: Wer zu viel arbeitet, verliert am Ende alles.
+  w3: Vom Verlieren ist nicht die Rede.
+- wendung: Wer anderen eine Grube gräbt, fällt selbst hinein.
+  richtig: Wer anderen schaden will, schadet oft sich selbst.
+  a: Beim Graben im Garten soll man vorsichtig sein.
+  b: Wer anderen schaden will, schadet oft sich selbst.
+  c: Wer anderen hilft, bekommt auch selbst Hilfe.
+  d: Gemeinsam schafft man jede schwere Arbeit.
+  f1: Beim Graben im Garten soll man vorsichtig sein.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Wer anderen hilft, bekommt auch selbst Hilfe.
+  w2: Es geht um Schaden, nicht um Hilfe.
+  f3: Gemeinsam schafft man jede schwere Arbeit.
+  w3: Vom Zusammenarbeiten ist nicht die Rede.
+- wendung: Der Apfel fällt nicht weit vom Stamm.
+  richtig: Kinder sind ihren Eltern oft ähnlich.
+  a: Reifes Obst soll man rasch aufsammeln.
+  b: Kinder sollen nie weit von zu Hause weggehen.
+  c: Kinder sind ihren Eltern oft ähnlich.
+  d: Jeder macht einmal einen kleinen Fehler.
+  f1: Reifes Obst soll man rasch aufsammeln.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Kinder sollen nie weit von zu Hause weggehen.
+  w2: Es geht nicht um den Ort, sondern um Ähnlichkeit.
+  f3: Jeder macht einmal einen kleinen Fehler.
+  w3: Von Fehlern ist nicht die Rede.
+- wendung: Reden ist Silber, Schweigen ist Gold.
+  richtig: Manchmal ist es klüger, nichts zu sagen.
+  a: Wer viel redet, verdient damit viel Geld.
+  b: Man soll immer sofort seine Meinung sagen.
+  c: Schmuck aus Gold ist schöner als der aus Silber.
+  d: Manchmal ist es klüger, nichts zu sagen.
+  f1: Wer viel redet, verdient damit viel Geld.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Man soll immer sofort seine Meinung sagen.
+  w2: Es ist eher umgekehrt.
+  f3: Schmuck aus Gold ist schöner als der aus Silber.
+  w3: So wörtlich ist es nicht gemeint.
