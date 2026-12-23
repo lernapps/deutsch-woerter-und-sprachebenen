@@ -192,7 +192,7 @@ Die gebildetste Fassung ist nicht immer die beste. Frag: Wer liest oder hört da
   - P1 (Inhalt) Die erste Fassung ist locker und darf Umgangssprache haben. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
   - P2 (Inhalt) Die zweite steht in Standardsprache: ganze Sätze, keine Umgangssprache. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
   - P3 (Inhalt) Die dritte nutzt ein genaues Wort oder ein Nomen statt eines Verbs. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
-  - P4 (Form) Alle drei sagen dasselbe.
+  - P4 (Inhalt) Alle drei sagen dasselbe. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
 - Musterantwort: Freund: „Mein Rad ist voll im Eimer!“ Hausmeister: „Guten Tag, mein Fahrrad ist kaputt. Können Sie mir helfen?“ Sachbuch: „Ein Defekt am Fahrrad verhindert die Weiterfahrt.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#drei-fassungen](../?via=tutor#drei-fassungen)

@@ -60,7 +60,7 @@ Zuletzt hast du gesprochen und geschrieben verglichen. Jetzt geht es darum, wie 
 
 ### Drei Ebenen
 
-- **Alltagssprache**: So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache wie „kriegen“ oder „mega“.
+- **Alltagssprache**: So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „kriegen“ oder „mega“.
 
 - **Standardsprache**: Sie folgt den Regeln der Grammatik und Rechtschreibung. Überall wird sie verstanden.
 
@@ -71,6 +71,14 @@ Woran erkennst du die Ebene?:
 - Alltagssprache | locker, Umgangssprache | Das Wasser wird ja mega heiß!
 - Standardsprache | richtig gebaut, schlicht | Das Wasser wird schnell heiß.
 - Bildungssprache | Fachwörter, Nomen statt Verben | Die Temperatur des Wassers steigt.
+
+Die fünf Stufen auf dem Regler:
+- Stufe | So sieht es aus
+- 1 | viel Umgangssprache auf einmal
+- 2 | ein Rest davon, etwa „echt“
+- 3 Standard | schlichte Wörter
+- 4 | gehobene, genaue Wörter
+- 5 | Fachwörter, Nomen statt Verben
 
 Nomen statt Verben heißt: Aus „wir essen“ wird „der Verzehr“. Das steht oft in Sachtexten.
 
@@ -202,17 +210,16 @@ Bildungssprache ist auch Standardsprache. Alltagssprache ist nicht falsch: Sie p
   - Nr. 30: Ordne von „Alltagssprache“ (oben) nach „Bildungssprache“ (unten). 1. „Mein Eis ist in der Sonne vollständig geschmolzen.“ 2. „Durch die starke Sonneneinstrahlung kam es zum Schmelzen des Speiseeises.“ 3. „Mein Eis ist geschmolzen.“ 4. „Mein Eis ist total zerlaufen.“ → Lösung: 1. „Mein Eis ist total zerlaufen.“: Stufe 2 von 5, näher an „Alltagssprache“ 2. „Mein Eis ist geschmolzen.“: Stufe 3 von 5, Standardsprache 3. „Mein Eis ist in der Sonne vollständig geschmolzen.“: Stufe 4 von 5, näher an „Bildungssprache“ 4. „Durch die starke Sonneneinstrahlung kam es zum Schmelzen des Speiseeises.“: Stufe 5 von 5, ganz bei „Bildungssprache“
   - Nr. 31: Ordne von „Alltagssprache“ (oben) nach „Bildungssprache“ (unten). 1. „Wir haben das Spiel klar gewonnen.“ 2. „Der Sieg unserer Mannschaft war aufgrund ihrer überlegenen Spielweise eindeutig.“ 3. „Wir haben die anderen voll abgehängt, Alter!“ 4. „Wir haben echt locker gewonnen.“ → Lösung: 1. „Wir haben die anderen voll abgehängt, Alter!“: Stufe 1 von 5, ganz bei „Alltagssprache“ 2. „Wir haben echt locker gewonnen.“: Stufe 2 von 5, näher an „Alltagssprache“ 3. „Wir haben das Spiel klar gewonnen.“: Stufe 3 von 5, Standardsprache 4. „Der Sieg unserer Mannschaft war aufgrund ihrer überlegenen Spielweise eindeutig.“: Stufe 5 von 5, ganz bei „Bildungssprache“
   - Nr. 32: Ordne von „Alltagssprache“ (oben) nach „Bildungssprache“ (unten). 1. „Das Wasser wird echt schnell heiß.“ 2. „Das Wasser erwärmt sich rasch.“ 3. „Die Temperatur des Wassers steigt rasch an.“ 4. „Boah, das Wasser wird ja mega heiß!“ → Lösung: 1. „Boah, das Wasser wird ja mega heiß!“: Stufe 1 von 5, ganz bei „Alltagssprache“ 2. „Das Wasser wird echt schnell heiß.“: Stufe 2 von 5, näher an „Alltagssprache“ 3. „Das Wasser erwärmt sich rasch.“: Stufe 4 von 5, näher an „Bildungssprache“ 4. „Die Temperatur des Wassers steigt rasch an.“: Stufe 5 von 5, ganz bei „Bildungssprache“
-  - Nr. 33: Ordne von „Alltagssprache“ (oben) nach „Bildungssprache“ (unten). 1. „Die Blume braucht echt mal Wasser.“ 2. „Die Blume hat’s voll nötig, dass sie Wasser kriegt!“ 3. „Die Blume braucht Wasser.“ 4. „Für das Wachstum der Pflanze ist eine ausreichende Wasserzufuhr erforderlich.“ → Lösung: 1. „Die Blume hat’s voll nötig, dass sie Wasser kriegt!“: Stufe 1 von 5, ganz bei „Alltagssprache“ 2. „Die Blume braucht echt mal Wasser.“: Stufe 2 von 5, näher an „Alltagssprache“ 3. „Die Blume braucht Wasser.“: Stufe 3 von 5, Standardsprache 4. „Für das Wachstum der Pflanze ist eine ausreichende Wasserzufuhr erforderlich.“: Stufe 5 von 5, ganz bei „Bildungssprache“
-- Hier stehen die Nummern 1 bis 33 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 32 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe in-standard
 
-- Aufgabe: Bring diesen Satz in Standardsprache: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“
+- Aufgabe: Bring diesen Satz in Standardsprache, mit „weil“ oder „da“: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Kein „ey“, „voll“ und „Zeug“. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
   - P2 (Inhalt) „in die Hose gegangen“ ist durch „misslungen“ oder „nicht gelungen“ ersetzt. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
-  - P3 (Form) Ganze Sätze mit einem Satzgefüge mit „weil“ oder „da“.
+  - P3 (Inhalt) Ganze Sätze mit einem Satzgefüge mit „weil“ oder „da“. Quelle: [/ebenen/drei-ebenen/#erklaerung](../../../ebenen/drei-ebenen/#erklaerung)
 - Musterantwort: „Das Experiment ist misslungen, weil wir die Stoffe nicht genau abgemessen haben.“ Noch genauer (Bildungssprache): „Aufgrund einer ungenauen Messung ist das Experiment misslungen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#in-standard](../?via=tutor#in-standard)

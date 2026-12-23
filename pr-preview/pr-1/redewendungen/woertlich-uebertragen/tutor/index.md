@@ -56,7 +56,7 @@ Bild: Ein Gesicht, auf dessen Augen zwei rote Tomaten liegen. Bildunterschrift: 
 
 ### Zwei Arten, etwas zu verstehen
 
-- **Redewendung**: Eine feste Wortgruppe mit übertragener Bedeutung: Man versteht sie nicht Wort für Wort.
+- **Redewendung**: Eine feste Wortgruppe mit übertragener Bedeutung: Man meint etwas anderes, als die Wörter sagen.
 
 Wörtlich und übertragen:
 - Redewendung | wörtlich (das Bild) | übertragen (gemeint)

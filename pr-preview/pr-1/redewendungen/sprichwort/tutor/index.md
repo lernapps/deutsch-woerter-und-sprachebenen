@@ -54,6 +54,8 @@ Redewendungen und Sprichwörter unterscheiden und passend zur Situation verwende
 
 ### Zwei Arten fester Wendungen
 
+- **Sprichwort**: Ein ganzer, fester Satz mit einem Rat oder einer Erfahrung.
+
 So unterscheidest du sie:
 - Merkmal | Redewendung | Sprichwort
 - Form | Teil eines Satzes | ganzer Satz
@@ -65,7 +67,7 @@ Redewendung. „Gestern hatte Morgenstund Gold im Mund“ klingt falsch: Das Spr
 
 **Beispiel: Beispiel**
 
-Paul übt jeden Tag Jonglieren und klappt es endlich. Oma sagt: „Übung macht den Meister.“
+Paul übt jeden Tag Jonglieren und es klappt endlich. Oma sagt: „Übung macht den Meister.“
 
 **Merke: Merke**
 
@@ -80,8 +82,6 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 - Aufgabe `trost` (unten)
 
 - Aufgabe `sagen` (unten)
-
-- Aufgabe `situation` (unten)
 
 ### Jetzt du
 
@@ -149,29 +149,6 @@ Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
 - Lösung: Lügen haben kurze Beine.
 - Erklärung: Das Sprichwort muss zur Lage passen.
 - Link: [../?via=tutor#sagen](../?via=tutor#sagen)
-
-### Aufgabe situation
-
-- Aufgabe: „{r.wendung} Welche Redewendung passt?“
-- Antwortformat: eine Antwort wählen
-- Typische Fehler und was die App sagt:
-  - F1: „{r.w1}“
-  - F2: „{r.w2}“
-  - F3: „{r.w3}“
-- Link zu Nummer n: `../?situation=n&via=tutor#situation`
-- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
-
-```
-Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Morgen schreibt Jonas eine Arbeit. Seine Schwester wünscht ihm Glück. | „jemandem reinen Wein einschenken“ heißt: jemandem offen die Wahrheit sagen. Passt das zur Situation? | „auf dem Schlauch stehen“ heißt: etwas nicht gleich verstehen. Passt das zur Situation? | „ins Fettnäpfchen treten“ heißt: etwas Unpassendes sagen oder tun und damit jemanden verärgern. Passt das zur Situation? | jemandem die Daumen drücken; jemandem reinen Wein einschenken; auf dem Schlauch stehen; ins Fettnäpfchen treten | jemandem die Daumen drücken | jemandem reinen Wein einschenken | auf dem Schlauch stehen | ins Fettnäpfchen treten
-2 | „Deine Brille liegt direkt vor dir!“ | „Schwein haben“ heißt: unverdientes Glück haben. Passt das zur Situation? | „den Faden verlieren“ heißt: beim Sprechen nicht mehr wissen, was man sagen wollte. Passt das zur Situation? | „die Katze im Sack kaufen“ heißt: etwas kaufen, ohne es vorher zu prüfen. Passt das zur Situation? | Schwein haben; Tomaten auf den Augen haben; den Faden verlieren; die Katze im Sack kaufen | Tomaten auf den Augen haben | Schwein haben | den Faden verlieren | die Katze im Sack kaufen
-3 | Beim Referat weiß Emil plötzlich nicht mehr, was er gerade erklären wollte. | „die Katze im Sack kaufen“ heißt: etwas kaufen, ohne es vorher zu prüfen. Passt das zur Situation? | „jemandem die Daumen drücken“ heißt: jemandem Glück wünschen. Passt das zur Situation? | „Tomaten auf den Augen haben“ heißt: etwas Offensichtliches nicht sehen. Passt das zur Situation? | die Katze im Sack kaufen; jemandem die Daumen drücken; den Faden verlieren; Tomaten auf den Augen haben | den Faden verlieren | die Katze im Sack kaufen | jemandem die Daumen drücken | Tomaten auf den Augen haben
-4 | Alle lachen über den Witz, nur Ben versteht ihn noch nicht. | „Tomaten auf den Augen haben“ heißt: etwas Offensichtliches nicht sehen. Passt das zur Situation? | „jemandem die Daumen drücken“ heißt: jemandem Glück wünschen. Passt das zur Situation? | „Schwein haben“ heißt: unverdientes Glück haben. Passt das zur Situation? | Tomaten auf den Augen haben; jemandem die Daumen drücken; auf dem Schlauch stehen; Schwein haben | auf dem Schlauch stehen | Tomaten auf den Augen haben | jemandem die Daumen drücken | Schwein haben
-5 | Lea verpasst den Bus, aber ein Nachbar nimmt sie zufällig mit. | „den Faden verlieren“ heißt: beim Sprechen nicht mehr wissen, was man sagen wollte. Passt das zur Situation? | „ins Fettnäpfchen treten“ heißt: etwas Unpassendes sagen oder tun und damit jemanden verärgern. Passt das zur Situation? | „jemandem reinen Wein einschenken“ heißt: jemandem offen die Wahrheit sagen. Passt das zur Situation? | den Faden verlieren; ins Fettnäpfchen treten; jemandem reinen Wein einschenken; Schwein haben | Schwein haben | den Faden verlieren | ins Fettnäpfchen treten | jemandem reinen Wein einschenken
-6 | Mira fragt eine Frau nach dem Geburtstermin. Die Frau ist aber gar nicht schwanger. | „Schwein haben“ heißt: unverdientes Glück haben. Passt das zur Situation? | „die Katze im Sack kaufen“ heißt: etwas kaufen, ohne es vorher zu prüfen. Passt das zur Situation? | „den Faden verlieren“ heißt: beim Sprechen nicht mehr wissen, was man sagen wollte. Passt das zur Situation? | Schwein haben; die Katze im Sack kaufen; den Faden verlieren; ins Fettnäpfchen treten | ins Fettnäpfchen treten | Schwein haben | die Katze im Sack kaufen | den Faden verlieren
-7 | Papa sagt seinem Freund endlich ehrlich, was wirklich passiert ist. | „jemandem die Daumen drücken“ heißt: jemandem Glück wünschen. Passt das zur Situation? | „ins Fettnäpfchen treten“ heißt: etwas Unpassendes sagen oder tun und damit jemanden verärgern. Passt das zur Situation? | „die Katze im Sack kaufen“ heißt: etwas kaufen, ohne es vorher zu prüfen. Passt das zur Situation? | jemandem die Daumen drücken; jemandem reinen Wein einschenken; ins Fettnäpfchen treten; die Katze im Sack kaufen | jemandem reinen Wein einschenken | jemandem die Daumen drücken | ins Fettnäpfchen treten | die Katze im Sack kaufen
-8 | Tom bestellt ein Spiel, ohne ein Bild oder eine Beschreibung gesehen zu haben. | „Schwein haben“ heißt: unverdientes Glück haben. Passt das zur Situation? | „auf dem Schlauch stehen“ heißt: etwas nicht gleich verstehen. Passt das zur Situation? | „Tomaten auf den Augen haben“ heißt: etwas Offensichtliches nicht sehen. Passt das zur Situation? | die Katze im Sack kaufen; Schwein haben; auf dem Schlauch stehen; Tomaten auf den Augen haben | die Katze im Sack kaufen | Schwein haben | auf dem Schlauch stehen | Tomaten auf den Augen haben
-```
 
 ### Aufgabe kurze-geschichte
 
