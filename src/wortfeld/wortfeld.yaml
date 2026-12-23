@@ -22,7 +22,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["keine", "keine", "wortfeld", "wortfeld", "wortfeld", "wortfeld"]
+            - answer: ["wortfeld", "wortfeld", "wortfeld", "keine", "keine", "keine"]
               seed: 1
           rejected:
             - answer: []
