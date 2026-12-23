@@ -77,7 +77,9 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 
 - Aufgabe `bedeutung-sprichwort` (unten)
 
-- Aufgabe `sortieren` (unten)
+- Aufgabe `welche-sprichwoerter` (unten)
+
+- Aufgabe `gestern-probe` (unten)
 
 - Aufgabe `trost` (unten)
 
@@ -112,19 +114,40 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 
 ```
 Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Lügen haben kurze Beine. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort warnt vor dem Lügen. | Eine Lüge kommt bald heraus.; Wer lügt, ist klein.; Lügner können nicht schnell laufen.; Kurze Lügen sind erlaubt. | Eine Lüge kommt bald heraus. | Wer lügt, ist klein. | Lügner können nicht schnell laufen. | Kurze Lügen sind erlaubt.
-2 | Übung macht den Meister. | Es ist umgekehrt: Durch Üben wird man gut. | Davon sagt das Sprichwort nichts. | Beim Üben macht man Fehler und wird mit der Zeit besser. | Nur ein Meister darf üben.; Wer etwas oft übt, wird darin gut.; Ein Meister muss nie mehr üben.; Wer übt, macht keinen Fehler. | Wer etwas oft übt, wird darin gut. | Nur ein Meister darf üben. | Ein Meister muss nie mehr üben. | Wer übt, macht keinen Fehler.
-3 | Morgenstund hat Gold im Mund. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort lobt das frühe Aufstehen, nicht das lange Schlafen. | Am Morgen soll man die Zähne putzen.; Gold findet man am besten früh.; Wer früh anfängt, schafft viel.; Wer lange schläft, ist klug. | Wer früh anfängt, schafft viel. | Am Morgen soll man die Zähne putzen. | Gold findet man am besten früh. | Wer lange schläft, ist klug.
-4 | Aller Anfang ist schwer. | Das Sprichwort macht Mut: Die Mühe am Anfang ist normal. | Es geht um den Anfang. | Vom Gewinnen ist nicht die Rede. | Man soll gar nicht erst anfangen.; Am Ende wird alles schwerer.; Wer anfängt, hat schon gewonnen.; Etwas Neues fällt am Anfang nicht leicht. | Etwas Neues fällt am Anfang nicht leicht. | Man soll gar nicht erst anfangen. | Am Ende wird alles schwerer. | Wer anfängt, hat schon gewonnen.
+1 | Ohne Fleiß kein Preis. | So wörtlich ist es nicht gemeint. | Es ist das Gegenteil. | Vom Verlieren ist nicht die Rede. | Wer etwas erreichen will, muss sich anstrengen.; Fleißige Leute bezahlen im Laden weniger.; Einen Preis bekommt man auch durch bloßes Warten.; Wer zu viel arbeitet, verliert am Ende alles. | Wer etwas erreichen will, muss sich anstrengen. | Fleißige Leute bezahlen im Laden weniger. | Einen Preis bekommt man auch durch bloßes Warten. | Wer zu viel arbeitet, verliert am Ende alles.
+2 | Wer anderen eine Grube gräbt, fällt selbst hinein. | So wörtlich ist es nicht gemeint. | Es geht um Schaden, nicht um Hilfe. | Vom Zusammenarbeiten ist nicht die Rede. | Beim Graben im Garten soll man vorsichtig sein.; Wer anderen schaden will, schadet oft sich selbst.; Wer anderen hilft, bekommt auch selbst Hilfe.; Gemeinsam schafft man jede schwere Arbeit. | Wer anderen schaden will, schadet oft sich selbst. | Beim Graben im Garten soll man vorsichtig sein. | Wer anderen hilft, bekommt auch selbst Hilfe. | Gemeinsam schafft man jede schwere Arbeit.
+3 | Aller Anfang ist schwer. | Das Sprichwort macht Mut: Die Mühe am Anfang ist normal. | Es geht um den Anfang. | Vom Gewinnen ist nicht die Rede. | Man soll gar nicht erst anfangen.; Am Ende wird alles schwerer.; Wer anfängt, hat schon gewonnen.; Etwas Neues fällt am Anfang nicht leicht. | Etwas Neues fällt am Anfang nicht leicht. | Man soll gar nicht erst anfangen. | Am Ende wird alles schwerer. | Wer anfängt, hat schon gewonnen.
+4 | Morgenstund hat Gold im Mund. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort lobt das frühe Aufstehen, nicht das lange Schlafen. | Am Morgen soll man die Zähne putzen.; Gold findet man am besten früh.; Wer früh anfängt, schafft viel.; Wer lange schläft, ist klug. | Wer früh anfängt, schafft viel. | Am Morgen soll man die Zähne putzen. | Gold findet man am besten früh. | Wer lange schläft, ist klug.
+5 | Reden ist Silber, Schweigen ist Gold. | So wörtlich ist es nicht gemeint. | Es ist eher umgekehrt. | So wörtlich ist es nicht gemeint. | Wer viel redet, verdient damit viel Geld.; Man soll immer sofort seine Meinung sagen.; Schmuck aus Gold ist schöner als der aus Silber.; Manchmal ist es klüger, nichts zu sagen. | Manchmal ist es klüger, nichts zu sagen. | Wer viel redet, verdient damit viel Geld. | Man soll immer sofort seine Meinung sagen. | Schmuck aus Gold ist schöner als der aus Silber.
+6 | Lügen haben kurze Beine. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort warnt vor dem Lügen. | Eine Lüge kommt bald heraus.; Wer lügt, ist klein.; Lügner können nicht schnell laufen.; Kurze Lügen sind erlaubt. | Eine Lüge kommt bald heraus. | Wer lügt, ist klein. | Lügner können nicht schnell laufen. | Kurze Lügen sind erlaubt.
+7 | Übung macht den Meister. | Es ist umgekehrt: Durch Üben wird man gut. | Davon sagt das Sprichwort nichts. | Beim Üben macht man Fehler und wird mit der Zeit besser. | Nur ein Meister darf üben.; Wer etwas oft übt, wird darin gut.; Ein Meister muss nie mehr üben.; Wer übt, macht keinen Fehler. | Wer etwas oft übt, wird darin gut. | Nur ein Meister darf üben. | Ein Meister muss nie mehr üben. | Wer übt, macht keinen Fehler.
+8 | Der Apfel fällt nicht weit vom Stamm. | So wörtlich ist es nicht gemeint. | Es geht nicht um den Ort, sondern um Ähnlichkeit. | Von Fehlern ist nicht die Rede. | Reifes Obst soll man rasch aufsammeln.; Kinder sollen nie weit von zu Hause weggehen.; Kinder sind ihren Eltern oft ähnlich.; Jeder macht einmal einen kleinen Fehler. | Kinder sind ihren Eltern oft ähnlich. | Reifes Obst soll man rasch aufsammeln. | Kinder sollen nie weit von zu Hause weggehen. | Jeder macht einmal einen kleinen Fehler.
 ```
 
-### Aufgabe sortieren
+### Aufgabe welche-sprichwoerter
 
-- Aufgabe: Was ist es?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lügen haben kurze Beine. – Sprichwort mit Warnung; auf dem Schlauch stehen – Redewendung: nicht verstehen; Aller Anfang ist schwer. – Sprichwort, das Mut macht; Schwein haben – Redewendung: Glück haben
-- Erklärung: Ganze Sätze mit Lehre sind Sprichwörter.
-- Link: [../?via=tutor#sortieren](../?via=tutor#sortieren)
+- Aufgabe: Welche davon sind Sprichwörter?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Wer anderen eine Grube gräbt, fällt selbst hinein.“ – Ein ganzer Satz mit einer Lehre.
+  - ✗ „jemandem eine Grube graben“ – Das ist nur ein Baustein: „Er grub ihr eine Grube.“
+  - ✓ „Morgenstund hat Gold im Mund.“ – Ein fester Satz mit einem Rat.
+  - ✗ „den Faden verlieren“ – Man passt es an: „Ich verlor den Faden.“
+- Lösung: „Wer anderen eine Grube gräbt, fällt selbst hinein.“; „Morgenstund hat Gold im Mund.“
+- Erklärung: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
+- Link: [../?via=tutor#welche-sprichwoerter](../?via=tutor#welche-sprichwoerter)
+
+### Aufgabe gestern-probe
+
+- Aufgabe: Mach die Probe mit „gestern“: Welcher Satz geht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Gestern machte Übung den Meister.“ – Ein Sprichwort bleibt, wie es ist.
+  - ✓ „Gestern hatte ich Schwein.“ – „Schwein haben“ passt sich an: eine Redewendung.
+  - ✗ „Gestern hatten Lügen kurze Beine.“ – Auch dieses Sprichwort ändert man nicht.
+- Lösung: „Gestern hatte ich Schwein.“
+- Erklärung: Nur die Redewendung lässt sich in die Vergangenheit setzen.
+- Link: [../?via=tutor#gestern-probe](../?via=tutor#gestern-probe)
 
 ### Aufgabe trost
 

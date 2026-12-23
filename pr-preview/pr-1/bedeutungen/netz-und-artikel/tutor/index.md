@@ -62,6 +62,8 @@ Wenn Artikel oder Mehrzahl sich unterscheiden:
 - **die** Kiefer | Nadelbaum | die Kiefern
 - die Bank | Sitzbank | die **Bänke**
 - die Bank | Geldinstitut | die **Banken**
+- **die** Leiter / **der** Leiter | zum Klettern / Person, die leitet | die Leitern / die Leiter
+- die Mutter | Frau mit Kind / Teil zur Schraube | die **Mütter** / die **Muttern**
 
 Bei „Schloss“ ist der Artikel gleich (**das** Schloss) und die Mehrzahl auch (die Schlösser). Dann hilft nur
 der **Zusammenhang** im Satz.
@@ -147,78 +149,78 @@ Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz.
   - Nr. 2: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Banken, Bank, Bänke, Bänken. → Lösung: Banken
   - Nr. 3: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Die, Den, Der. → Lösung: Die
   - Nr. 4: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Die, Das, Den. → Lösung: Der
-  - Nr. 5: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefernen, Kiefers, Kiefern. → Lösung: Kiefern
-  - Nr. 6: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänken, Bank, Banken, Bänke. → Lösung: Bänke
-  - Nr. 7: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Bänke, Banken, Bänken. → Lösung: Banken
-  - Nr. 8: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Den, Der, Die, Das. → Lösung: Die
-  - Nr. 9: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Die, Den, Das. → Lösung: Der
-  - Nr. 10: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefers, Kiefern, Kiefernen. → Lösung: Kiefern
-  - Nr. 11: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bank, Banken, Bänke, Bänken. → Lösung: Bänke
-  - Nr. 12: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Bänke, Bänken, Banken. → Lösung: Banken
-  - Nr. 13: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Der, Die, Den, Das. → Lösung: Die
-  - Nr. 14: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Den, Die, Der, Das. → Lösung: Der
-  - Nr. 15: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefernen, Kiefer, Kiefers, Kiefern. → Lösung: Kiefern
-  - Nr. 16: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Bank, Bänken, Banken. → Lösung: Bänke
-  - Nr. 17: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Bänken, Bänke, Banken. → Lösung: Banken
-  - Nr. 18: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Die, Der, Den, Das. → Lösung: Die
-  - Nr. 19: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Die, Das, Der, Den. → Lösung: Der
-  - Nr. 20: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefern, Kiefers, Kiefernen, Kiefer. → Lösung: Kiefern
-  - Nr. 21: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bank, Banken, Bänken, Bänke. → Lösung: Bänke
-  - Nr. 22: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Banken, Bänke, Bänken, Bank. → Lösung: Banken
-  - Nr. 23: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Der, Die, Den. → Lösung: Der
-  - Nr. 24: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefern, Kiefernen, Kiefers, Kiefer. → Lösung: Kiefern
-  - Nr. 25: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Bank, Banken, Bänken. → Lösung: Bänke
-  - Nr. 26: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Den, Die, Der, Das. → Lösung: Die
-  - Nr. 27: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Den, Das, Die. → Lösung: Der
-  - Nr. 28: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänken, Banken, Bänke, Bank. → Lösung: Bänke
-  - Nr. 29: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Banken, Bänke, Bänken. → Lösung: Banken
-  - Nr. 30: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Den, Der, Die. → Lösung: Die
-  - Nr. 31: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Der, Den, Die. → Lösung: Der
-  - Nr. 32: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefers, Kiefernen, Kiefern, Kiefer. → Lösung: Kiefern
-  - Nr. 33: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Bänken, Bank, Banken. → Lösung: Bänke
-  - Nr. 34: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Die, Der, Das, Den. → Lösung: Die
-  - Nr. 35: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Den, Der, Das, Die. → Lösung: Der
-  - Nr. 36: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bank, Bänke, Bänken. → Lösung: Bänke
-  - Nr. 37: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Banken, Bank, Bänken, Bänke. → Lösung: Banken
-  - Nr. 38: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Den, Das, Die, Der. → Lösung: Die
-  - Nr. 39: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefernen, Kiefers, Kiefer, Kiefern. → Lösung: Kiefern
-  - Nr. 40: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänken, Bänke, Bank, Banken. → Lösung: Bänke
-  - Nr. 41: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Die, Das, Den, Der. → Lösung: Die
-  - Nr. 42: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Die, Den, Der, Das. → Lösung: Der
-  - Nr. 43: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefernen, Kiefern, Kiefers. → Lösung: Kiefern
+  - Nr. 5: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Banken, Bänke, Kiefern. → Lösung: Kiefern
+  - Nr. 6: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Den, Das, Der, Die. → Lösung: Die
+  - Nr. 7: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Das, Die, Der, Den. → Lösung: Der
+  - Nr. 8: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Müttern, Mütter, Muttern, Mutter. → Lösung: Muttern
+  - Nr. 9: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Banken, Bänken, Bank. → Lösung: Bänke
+  - Nr. 10: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Bank, Banken, Bänken. → Lösung: Banken
+  - Nr. 11: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Der, Die, Den. → Lösung: Die
+  - Nr. 12: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Die, Den, Der. → Lösung: Der
+  - Nr. 13: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefern, Banken, Bänke. → Lösung: Kiefern
+  - Nr. 14: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Den, Der, Die, Das. → Lösung: Die
+  - Nr. 15: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Den, Die, Das, Der. → Lösung: Der
+  - Nr. 16: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Muttern, Mutter, Müttern, Mütter. → Lösung: Muttern
+  - Nr. 17: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bank, Bänken, Banken, Bänke. → Lösung: Bänke
+  - Nr. 18: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Banken, Bänke, Bänken, Bank. → Lösung: Banken
+  - Nr. 19: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Der, Das, Die, Den. → Lösung: Die
+  - Nr. 20: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Das, Den, Die. → Lösung: Der
+  - Nr. 21: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Bänke, Kiefer, Banken, Kiefern. → Lösung: Kiefern
+  - Nr. 22: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Die, Der, Den, Das. → Lösung: Die
+  - Nr. 23: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Der, Die, Den, Das. → Lösung: Der
+  - Nr. 24: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Mutter, Muttern, Mütter, Müttern. → Lösung: Muttern
+  - Nr. 25: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Bänken, Bank, Banken. → Lösung: Bänke
+  - Nr. 26: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Die, Das, Der, Den. → Lösung: Die
+  - Nr. 27: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Den, Der, Die, Das. → Lösung: Der
+  - Nr. 28: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefern, Banken, Bänke, Kiefer. → Lösung: Kiefern
+  - Nr. 29: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Die, Das, Den, Der. → Lösung: Die
+  - Nr. 30: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Den, Die, Der, Das. → Lösung: Der
+  - Nr. 31: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Banken, Bänken, Bänke. → Lösung: Banken
+  - Nr. 32: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Den, Die, Der. → Lösung: Die
+  - Nr. 33: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Den, Das, Die. → Lösung: Der
+  - Nr. 34: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Bänke, Kiefern, Kiefer, Banken. → Lösung: Kiefern
+  - Nr. 35: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Die, Der, Das, Den. → Lösung: Die
+  - Nr. 36: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Den, Der, Das, Die. → Lösung: Der
+  - Nr. 37: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Müttern, Mütter, Mutter, Muttern. → Lösung: Muttern
+  - Nr. 38: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bank, Bänke, Bänken. → Lösung: Bänke
+  - Nr. 39: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Banken, Bank, Bänken, Bänke. → Lösung: Banken
+  - Nr. 40: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Den, Das, Die, Der. → Lösung: Die
+  - Nr. 41: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Die, Das, Der, Den. → Lösung: Der
+  - Nr. 42: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Banken, Bänke, Kiefer, Kiefern. → Lösung: Kiefern
+  - Nr. 43: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Den, Die, Das, Der. → Lösung: Die
   - Nr. 44: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bänken, Bänke, Bank. → Lösung: Bänke
-  - Nr. 45: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Bänken, Banken, Bänke. → Lösung: Banken
-  - Nr. 46: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Die, Der, Den. → Lösung: Die
-  - Nr. 47: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefernen, Kiefer, Kiefern, Kiefers. → Lösung: Kiefern
-  - Nr. 48: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Den, Der, Die. → Lösung: Der
-  - Nr. 49: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänken, Banken, Bank, Bänke. → Lösung: Bänke
-  - Nr. 50: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Bank, Bänken, Banken. → Lösung: Banken
-  - Nr. 51: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Der, Den, Die, Das. → Lösung: Der
-  - Nr. 52: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefers, Kiefernen, Kiefern. → Lösung: Kiefern
-  - Nr. 53: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bänke, Bank, Bänken. → Lösung: Bänke
-  - Nr. 54: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Der, Die, Den. → Lösung: Die
-  - Nr. 55: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Den, Der, Die, Das. → Lösung: Der
-  - Nr. 56: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefers, Kiefern, Kiefer, Kiefernen. → Lösung: Kiefern
-  - Nr. 57: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bänken, Bank, Bänke. → Lösung: Bänke
-  - Nr. 58: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Bänken, Banken, Bank. → Lösung: Banken
-  - Nr. 59: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Das, Den, Die, Der. → Lösung: Die
-  - Nr. 60: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefernen, Kiefern, Kiefers, Kiefer. → Lösung: Kiefern
-  - Nr. 61: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bank, Bänke, Banken, Bänken. → Lösung: Bänke
-  - Nr. 62: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänken, Bank, Bänke, Banken. → Lösung: Banken
-  - Nr. 63: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Die, Der, Den, Das. → Lösung: Der
-  - Nr. 64: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Banken, Bänken, Bank. → Lösung: Bänke
-  - Nr. 65: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänken, Bank, Banken, Bänke. → Lösung: Banken
-  - Nr. 66: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Bänken, Bank, Banken. → Lösung: Banken
-  - Nr. 67: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Kiefer, Kiefern, Kiefernen, Kiefers. → Lösung: Kiefern
+  - Nr. 45: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Bänken, Banken, Bank. → Lösung: Banken
+  - Nr. 46: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Der, Den, Die, Das. → Lösung: Die
+  - Nr. 47: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Den, Der, Die. → Lösung: Der
+  - Nr. 48: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Das, Die, Den, Der. → Lösung: Die
+  - Nr. 49: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Mütter, Müttern, Muttern, Mutter. → Lösung: Muttern
+  - Nr. 50: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bänke, Bank, Banken, Bänken. → Lösung: Bänke
+  - Nr. 51: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Banken, Kiefer, Bänke, Kiefern. → Lösung: Kiefern
+  - Nr. 52: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Der, Das, Den, Die. → Lösung: Die
+  - Nr. 53: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Der, Die, Das, Den. → Lösung: Der
+  - Nr. 54: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Muttern, Müttern, Mütter, Mutter. → Lösung: Muttern
+  - Nr. 55: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Banken, Bank, Bänken, Bänke. → Lösung: Bänke
+  - Nr. 56: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bänke, Banken, Bank, Bänken. → Lösung: Banken
+  - Nr. 57: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Die, Der, Den. → Lösung: Der
+  - Nr. 58: Welches Wort passt am besten in den Satz? Im Wald stehen viele hohe ___ mit langen Nadeln. Wörter: Banken, Kiefern, Kiefer, Bänke. → Lösung: Kiefern
+  - Nr. 59: Welches Wort passt am besten in den Satz? ___ Leiter lehnt an der Hauswand. Wörter: Das, Die, Der, Den. → Lösung: Die
+  - Nr. 60: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Die, Den, Das, Der. → Lösung: Der
+  - Nr. 61: Welches Wort passt am besten in den Satz? Im Park stehen zwei neue ___ zum Sitzen. Wörter: Bank, Bänken, Bänke, Banken. → Lösung: Bänke
+  - Nr. 62: Welches Wort passt am besten in den Satz? In unserer Stadt gibt es zwei ___, bei denen man Geld abheben kann. Wörter: Bank, Bänken, Banken, Bänke. → Lösung: Banken
+  - Nr. 63: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Den, Die, Das, Der. → Lösung: Die
+  - Nr. 64: Welches Wort passt am besten in den Satz? ___ Kiefer tut mir beim Kauen weh. Wörter: Das, Der, Die, Den. → Lösung: Der
+  - Nr. 65: Welches Wort passt am besten in den Satz? ___ Leiter der Schwimmgruppe begrüßt uns. Wörter: Die, Der, Den, Das. → Lösung: Der
+  - Nr. 66: Welches Wort passt am besten in den Satz? Im Werkzeugkasten liegen Schrauben und die passenden ___. Wörter: Mütter, Mutter, Muttern, Müttern. → Lösung: Muttern
+  - Nr. 67: Welches Wort passt am besten in den Satz? ___ Kiefer im Garten ist höher als das Haus. Wörter: Die, Das, Den, Der. → Lösung: Die
 
 ### Aufgabe zwei-saetze
 
-- Aufgabe: Wähl ein mehrdeutiges Wort (Bank, Schloss, Maus, Birne oder ein eigenes). Schreib zwei Sätze: In jedem soll nur eine Bedeutung passen. Schreib dazu, welches Wort das verrät.
+- Aufgabe: Wähl „Kiefer“, „Bank“, „Leiter“ oder „Mutter“. Schreib zwei Sätze, in denen der Artikel oder die Mehrzahl die Bedeutung zeigt, und schreib die verräterische Form dazu.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) In beiden Sätzen steht dasselbe Wort. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P2 (Inhalt) Die Sätze meinen verschiedene Bedeutungen. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P3 (Inhalt) Zu jedem Satz nennst du ein Nachbarwort, das die Bedeutung verrät. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-- Musterantwort: „Die Birne an meinem Baum ist saftig.“ (saftig) „Die Birne in der Lampe ist kaputt.“ (Lampe)
+  - P1 (Inhalt) Beide Sätze nutzen dasselbe Wort in verschiedener Bedeutung. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+  - P2 (Inhalt) In jedem Satz steht ein Artikel oder eine Mehrzahlform, die nur zu dieser Bedeutung passt. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+  - P3 (Inhalt) Du hast die Form zu jedem Satz genannt. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+- Musterantwort: „Im Park stehen zwei Bänke.“ (die Bänke: Sitzbank) „Beide Banken haben heute zu.“ (die Banken: Geldinstitut)
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-saetze](../?via=tutor#zwei-saetze)

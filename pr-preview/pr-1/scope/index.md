@@ -14,7 +14,7 @@ nicht dazu. Probe: Ist „X“ eine Art von „Fortbewegung“?
 
 ### Treffende Wörter wählen
 
-Die Wörter eines Wortfelds bedeuten nicht ganz dasselbe: schleichen ist leise und langsam, schlendern gemütlich,
+Die Wörter eines Wortfelds bedeuten nicht ganz dasselbe: sich schleppen ist mühsam und ganz langsam, schlendern gemütlich,
 rennen so schnell wie möglich. Man ordnet sie zum Beispiel von langsam nach schnell und setzt in einen Satz das Wort,
 das zu den anderen Wörtern im Satz passt.
 
@@ -90,8 +90,8 @@ genauer: Fachwörter, Nomen statt Verben, lange genaue Sätze. Auf dem Regler li
 
 ### Welche Fassung passt wohin?
 
-Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und im
-Unterricht Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
+Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und für
+kleine Kinder Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
 
 ## Gehört nicht dazu
 

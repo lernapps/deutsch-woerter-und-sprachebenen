@@ -60,7 +60,7 @@ Bild: Links eine Sitzbank aus Holz, rechts ein Gebäude mit Säulen und einem Eu
 
 - **Mehrdeutiges Wort**: Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat. Welche gemeint ist, sagt der Zusammenhang.
 
-Du findest die Bedeutung mit den **Nachbarwörtern** im Satz: „Park“, „Lehne“ und „sitzen“ gehören zur
+**Ersatzprobe:** Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint. Du findest die Bedeutung mit den **Nachbarwörtern** im Satz: „Park“, „Lehne“ und „sitzen“ gehören zur
 Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.
 
 Weitere mehrdeutige Wörter:
@@ -81,9 +81,11 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
 
 - Aufgabe `netz` (unten)
 
-- Aufgabe `maus-satz` (unten)
+- Aufgabe `signalwort` (unten)
 
 - Aufgabe `schloss-satz` (unten)
+
+- Aufgabe `ersatzprobe` (unten)
 
 ### Jetzt du
 
@@ -179,17 +181,28 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
   - Nr. 66: „Schloss“ hat mehr als eine Bedeutung. Zu welcher passt jedes Wort? Passt es zu keiner, wähl „passt nicht“. Wörter: Suppe, Schlüssel, niesen, Prinzessin, Turm, abschließen. → Lösung: Suppe: passt nicht (hat mit beiden nichts zu tun); Schlüssel: Türschloss; niesen: passt nicht (hat mit beiden nichts zu tun); Prinzessin: Bauwerk; Turm: Bauwerk; abschließen: Türschloss
   - Nr. 67: „Maus“ hat mehr als eine Bedeutung. Zu welcher passt jedes Wort? Passt es zu keiner, wähl „passt nicht“. Wörter: Nest, backen, Käse, Segel, Bildschirm, klicken. → Lösung: Nest: Tier; backen: passt nicht (hat mit beiden nichts zu tun); Käse: Tier; Segel: passt nicht (hat mit beiden nichts zu tun); Bildschirm: Computermaus; klicken: Computermaus
 
-### Aufgabe maus-satz
+### Aufgabe signalwort
 
-- Aufgabe: „Ich klicke, aber die Maus reagiert nicht.“ Welches Wort verrät die Bedeutung von „Maus“?
+- Aufgabe: „„{r.wendung}“ Welches Wort verrät, welche Bedeutung gemeint ist?“
 - Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich“ – Das sagt nur, wer handelt.
-  - ✓ „klicke“ – Klicken tut man mit der Computermaus.
-  - ✗ „nicht“ – „nicht“ verneint nur.
-- Lösung: „klicke“
-- Erklärung: Ein Nachbarwort zeigt die Bedeutung.
-- Link: [../?via=tutor#maus-satz](../?via=tutor#maus-satz)
+- Typische Fehler und was die App sagt:
+  - F1: „{r.w1}“
+  - F2: „{r.w2}“
+  - F3: „{r.w3}“
+- Link zu Nummer n: `../?signalwort=n&via=tutor#signalwort`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
+1 | Die Maus knabbert nachts an unserem Käse. | „nachts“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „unserem“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | knabbert; nachts; unserem; Die | knabbert | nachts | unserem | Die
+2 | Mit der Maus klickt Emil auf das Bild. | „Emil“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Bild“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Emil; klickt; Bild; Mit | klickt | Emil | Bild | Mit
+3 | Meine Oma setzt sich im Park auf die Bank. | „Oma“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Meine“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „auf“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Park; Oma; Meine; auf | Park | Oma | Meine | auf
+4 | Der König lebt mit dreißig Dienern im Schloss. | „lebt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „dreißig“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | lebt; dreißig; König; Der | König | lebt | dreißig | Der
+5 | Mein Bruder bringt sein Erspartes zur Bank. | „Bruder“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „bringt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mein“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Bruder; Erspartes; bringt; Mein | Erspartes | Bruder | bringt | Mein
+6 | Der Schlüssel steckt noch im Schloss. | „steckt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „noch“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | steckt; noch; Der; Schlüssel | Schlüssel | steckt | noch | Der
+7 | Diese Birne schmeckt süß und saftig. | „Diese“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „und“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Birne“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Diese; und; Birne; schmeckt | schmeckt | Diese | und | Birne
+8 | Die Birne in der Lampe ist durchgebrannt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „ist“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „in“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Die; ist; Lampe; in | Lampe | Die | ist | in
+```
 
 ### Aufgabe schloss-satz
 
@@ -203,6 +216,18 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
 - Erklärung: Lies den ganzen Satz.
 - Link: [../?via=tutor#schloss-satz](../?via=tutor#schloss-satz)
 
+### Aufgabe ersatzprobe
+
+- Aufgabe: „Ich hole Geld von der Bank.“ Mit welchem Wort machst du die Ersatzprobe richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Ich hole Geld von der Sitzgelegenheit.“ – Der Satz klingt schief: Dort gibt es kein Geld zu holen.
+  - ✓ „Ich hole Geld von der Sparkasse.“ – Der Sinn bleibt, also ist das Geldinstitut gemeint.
+  - ✗ „Ich hole Geld von der Lehne.“ – Eine Lehne ist nur ein Teil der Sitzbank.
+- Lösung: „Ich hole Geld von der Sparkasse.“
+- Erklärung: Ersatzprobe: Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint.
+- Link: [../?via=tutor#ersatzprobe](../?via=tutor#ersatzprobe)
+
 ### Aufgabe witz-erklaeren
 
 - Aufgabe: Erklär den Witz: „Ich habe mein ganzes Geld auf die Bank gelegt.“ – „Und wenn sich jemand draufsetzt?“ Schreib, was die erste Person meint und was die zweite versteht.
@@ -211,6 +236,6 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
   - P1 (Inhalt) Du nennst beide Bedeutungen von „Bank“. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
   - P2 (Inhalt) Du sagst, welche die erste und welche die zweite Person meint. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
   - P3 (Inhalt) Du zeigst ein Wort im Witz, das die Verwechslung möglich macht, zum Beispiel „draufsetzt“. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-- Musterantwort: Die erste Person meint das Geldinstitut: Dort liegt Geld auf einem Konto. Die zweite denkt an die Sitzbank: Auf der kann man sitzen. Weil „Bank“ beides heißt, entsteht der Witz.
+- Musterantwort: Die erste Person meint das Geldinstitut: Dort liegt Geld auf einem Konto. Die zweite denkt an die Sitzbank: Auf der kann man sitzen. Weil „Bank“ beides heißt, entsteht der Witz. Das Wort „draufsetzt“ zeigt die zweite Bedeutung.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#witz-erklaeren](../?via=tutor#witz-erklaeren)

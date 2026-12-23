@@ -50,7 +50,7 @@ Wörter mit gleicher, gegenteiliger oder übergeordneter Bedeutung unterscheiden
 
 ### Gleich oder gegen?
 
-- Aufgabe `synonym` (unten)
+- Aufgabe `einstieg-tausch` (unten)
 
 ### Vier Verbindungen
 
@@ -82,6 +82,8 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
 
 ### Übung
 
+- Aufgabe `synonym` (unten)
+
 - Aufgabe `ober` (unten)
 
 - Aufgabe `paare` (unten)
@@ -91,6 +93,18 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
 ### Jetzt du
 
 - Aufgabe `wortstern` (unten)
+
+### Aufgabe einstieg-tausch
+
+- Aufgabe: „Der Hund ist groß.“ Welches Wort kehrt den Sinn um?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ riesig – Riesig heißt sehr groß, der Sinn bleibt ähnlich.
+  - ✗ braun – Braun sagt etwas über die Farbe.
+  - ✓ klein – Das Gegenteil von groß.
+- Lösung: klein
+- Erklärung: Wörter können ähnlich, gegenteilig oder ohne Verbindung sein.
+- Link: [../?via=tutor#einstieg-tausch](../?via=tutor#einstieg-tausch)
 
 ### Aufgabe synonym
 
@@ -122,7 +136,7 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
   - Nr. 18: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: anfangen, üben, zuschauen, starten, warten, enden. → Lösung: anfangen: Synonym; üben: passt nicht (heißt: etwas oft tun, um es zu können); zuschauen: passt nicht (heißt: nur dabei sein und sehen); starten: Synonym; warten: passt nicht (heißt: bleiben, bis etwas geschieht); enden: Gegenwort
   - Nr. 19: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: fleißig, munter, heiter, froh, laut, traurig. → Lösung: fleißig: passt nicht (sagt, wie jemand arbeitet); munter: Synonym; heiter: Synonym; froh: Synonym; laut: passt nicht (sagt etwas über den Klang); traurig: Gegenwort
   - Nr. 20: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: freundlich, ängstlich, ehrlich, tapfer, stark, wild. → Lösung: freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); ängstlich: Gegenwort; ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); tapfer: Synonym; stark: passt nicht (sagt, wie viel Kraft jemand hat); wild: passt nicht (heißt ungezähmt oder sehr lebhaft)
-  - Nr. 21: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, zuschauen, enden, einsetzen, warten, beenden. → Lösung: aufhören: Gegenwort; zuschauen: passt nicht (heißt: nur dabei sein und sehen); enden: Gegenwort; einsetzen: Synonym; warten: passt nicht (heißt: bleiben, bis etwas geschieht); beenden: Gegenwort
+  - Nr. 21: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, zuschauen, enden, loslegen, warten, beenden. → Lösung: aufhören: Gegenwort; zuschauen: passt nicht (heißt: nur dabei sein und sehen); enden: Gegenwort; loslegen: Synonym; warten: passt nicht (heißt: bleiben, bis etwas geschieht); beenden: Gegenwort
   - Nr. 22: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: fleißig, müde, heiter, vergnügt, bunt, munter. → Lösung: fleißig: passt nicht (sagt, wie jemand arbeitet); müde: passt nicht (sagt, dass jemand Schlaf braucht); heiter: Synonym; vergnügt: Synonym; bunt: passt nicht (sagt etwas über Farben); munter: Synonym
   - Nr. 23: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: ängstlich, wild, furchtlos, ehrlich, tapfer, beherzt. → Lösung: ängstlich: Gegenwort; wild: passt nicht (heißt ungezähmt oder sehr lebhaft); furchtlos: Synonym; ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); tapfer: Synonym; beherzt: Synonym
   - Nr. 24: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, üben, planen, starten, enden, warten. → Lösung: aufhören: Gegenwort; üben: passt nicht (heißt: etwas oft tun, um es zu können); planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes); starten: Synonym; enden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht)
@@ -131,13 +145,13 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
   - Nr. 27: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: beenden, warten, zuschauen, planen, üben, anfangen. → Lösung: beenden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht); zuschauen: passt nicht (heißt: nur dabei sein und sehen); planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes); üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym
   - Nr. 28: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: traurig, froh, betrübt, müde, heiter, laut. → Lösung: traurig: Gegenwort; froh: Synonym; betrübt: Gegenwort; müde: passt nicht (sagt, dass jemand Schlaf braucht); heiter: Synonym; laut: passt nicht (sagt etwas über den Klang)
   - Nr. 29: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: wild, tapfer, kühn, freundlich, ehrlich, feige. → Lösung: wild: passt nicht (heißt ungezähmt oder sehr lebhaft); tapfer: Synonym; kühn: Synonym; freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); feige: Gegenwort
-  - Nr. 30: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: zuschauen, warten, einsetzen, planen, üben, anfangen. → Lösung: zuschauen: passt nicht (heißt: nur dabei sein und sehen); warten: passt nicht (heißt: bleiben, bis etwas geschieht); einsetzen: Synonym; planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes); üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym
+  - Nr. 30: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: zuschauen, warten, loslegen, planen, üben, anfangen. → Lösung: zuschauen: passt nicht (heißt: nur dabei sein und sehen); warten: passt nicht (heißt: bleiben, bis etwas geschieht); loslegen: Synonym; planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes); üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym
   - Nr. 31: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: vergnügt, froh, laut, bunt, betrübt, fleißig. → Lösung: vergnügt: Synonym; froh: Synonym; laut: passt nicht (sagt etwas über den Klang); bunt: passt nicht (sagt etwas über Farben); betrübt: Gegenwort; fleißig: passt nicht (sagt, wie jemand arbeitet)
   - Nr. 32: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: stark, ehrlich, wild, ängstlich, kühn, furchtlos. → Lösung: stark: passt nicht (sagt, wie viel Kraft jemand hat); ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); wild: passt nicht (heißt ungezähmt oder sehr lebhaft); ängstlich: Gegenwort; kühn: Synonym; furchtlos: Synonym
-  - Nr. 33: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, zuschauen, anfangen, einsetzen, enden, warten. → Lösung: aufhören: Gegenwort; zuschauen: passt nicht (heißt: nur dabei sein und sehen); anfangen: Synonym; einsetzen: Synonym; enden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht)
+  - Nr. 33: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, zuschauen, anfangen, loslegen, enden, warten. → Lösung: aufhören: Gegenwort; zuschauen: passt nicht (heißt: nur dabei sein und sehen); anfangen: Synonym; loslegen: Synonym; enden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht)
   - Nr. 34: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: fleißig, traurig, müde, laut, vergnügt, bunt. → Lösung: fleißig: passt nicht (sagt, wie jemand arbeitet); traurig: Gegenwort; müde: passt nicht (sagt, dass jemand Schlaf braucht); laut: passt nicht (sagt etwas über den Klang); vergnügt: Synonym; bunt: passt nicht (sagt etwas über Farben)
   - Nr. 35: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: ängstlich, wild, freundlich, kühn, ehrlich, stark. → Lösung: ängstlich: Gegenwort; wild: passt nicht (heißt ungezähmt oder sehr lebhaft); freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); kühn: Synonym; ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); stark: passt nicht (sagt, wie viel Kraft jemand hat)
-  - Nr. 36: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: üben, anfangen, beenden, enden, warten, einsetzen. → Lösung: üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym; beenden: Gegenwort; enden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht); einsetzen: Synonym
+  - Nr. 36: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: üben, anfangen, beenden, enden, warten, loslegen. → Lösung: üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym; beenden: Gegenwort; enden: Gegenwort; warten: passt nicht (heißt: bleiben, bis etwas geschieht); loslegen: Synonym
   - Nr. 37: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: heiter, traurig, bunt, fleißig, müde, munter. → Lösung: heiter: Synonym; traurig: Gegenwort; bunt: passt nicht (sagt etwas über Farben); fleißig: passt nicht (sagt, wie jemand arbeitet); müde: passt nicht (sagt, dass jemand Schlaf braucht); munter: Synonym
   - Nr. 38: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: freundlich, furchtlos, tapfer, stark, kühn, beherzt. → Lösung: freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); furchtlos: Synonym; tapfer: Synonym; stark: passt nicht (sagt, wie viel Kraft jemand hat); kühn: Synonym; beherzt: Synonym
   - Nr. 39: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: planen, starten, beenden, enden, üben, anfangen. → Lösung: planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes); starten: Synonym; beenden: Gegenwort; enden: Gegenwort; üben: passt nicht (heißt: etwas oft tun, um es zu können); anfangen: Synonym
@@ -161,12 +175,11 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
   - Nr. 57: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: anfangen, zuschauen, aufhören, starten, enden, planen. → Lösung: anfangen: Synonym; zuschauen: passt nicht (heißt: nur dabei sein und sehen); aufhören: Gegenwort; starten: Synonym; enden: Gegenwort; planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes)
   - Nr. 58: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: heiter, betrübt, müde, bunt, traurig, munter. → Lösung: heiter: Synonym; betrübt: Gegenwort; müde: passt nicht (sagt, dass jemand Schlaf braucht); bunt: passt nicht (sagt etwas über Farben); traurig: Gegenwort; munter: Synonym
   - Nr. 59: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: stark, wild, freundlich, furchtlos, ängstlich, kühn. → Lösung: stark: passt nicht (sagt, wie viel Kraft jemand hat); wild: passt nicht (heißt ungezähmt oder sehr lebhaft); freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); furchtlos: Synonym; ängstlich: Gegenwort; kühn: Synonym
-  - Nr. 60: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, üben, einsetzen, zuschauen, enden, starten. → Lösung: aufhören: Gegenwort; üben: passt nicht (heißt: etwas oft tun, um es zu können); einsetzen: Synonym; zuschauen: passt nicht (heißt: nur dabei sein und sehen); enden: Gegenwort; starten: Synonym
+  - Nr. 60: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: aufhören, üben, loslegen, zuschauen, enden, starten. → Lösung: aufhören: Gegenwort; üben: passt nicht (heißt: etwas oft tun, um es zu können); loslegen: Synonym; zuschauen: passt nicht (heißt: nur dabei sein und sehen); enden: Gegenwort; starten: Synonym
   - Nr. 61: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: laut, betrübt, fleißig, froh, müde, vergnügt. → Lösung: laut: passt nicht (sagt etwas über den Klang); betrübt: Gegenwort; fleißig: passt nicht (sagt, wie jemand arbeitet); froh: Synonym; müde: passt nicht (sagt, dass jemand Schlaf braucht); vergnügt: Synonym
   - Nr. 62: Was ist jedes Wort für „mutig“: Synonym, Gegenwort oder keins davon? Wörter: feige, freundlich, beherzt, ehrlich, kühn, wild. → Lösung: feige: Gegenwort; freundlich: passt nicht (sagt, wie jemand mit anderen umgeht); beherzt: Synonym; ehrlich: passt nicht (sagt, ob jemand die Wahrheit sagt); kühn: Synonym; wild: passt nicht (heißt ungezähmt oder sehr lebhaft)
-  - Nr. 63: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: anfangen, üben, warten, einsetzen, starten, planen. → Lösung: anfangen: Synonym; üben: passt nicht (heißt: etwas oft tun, um es zu können); warten: passt nicht (heißt: bleiben, bis etwas geschieht); einsetzen: Synonym; starten: Synonym; planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes)
-  - Nr. 64: Was ist jedes Wort für „fröhlich“: Synonym, Gegenwort oder keins davon? Wörter: betrübt, laut, heiter, vergnügt, müde, fleißig. → Lösung: betrübt: Gegenwort; laut: passt nicht (sagt etwas über den Klang); heiter: Synonym; vergnügt: Synonym; müde: passt nicht (sagt, dass jemand Schlaf braucht); fleißig: passt nicht (sagt, wie jemand arbeitet)
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 63: Was ist jedes Wort für „beginnen“: Synonym, Gegenwort oder keins davon? Wörter: anfangen, üben, warten, loslegen, starten, planen. → Lösung: anfangen: Synonym; üben: passt nicht (heißt: etwas oft tun, um es zu können); warten: passt nicht (heißt: bleiben, bis etwas geschieht); loslegen: Synonym; starten: Synonym; planen: passt nicht (kommt vor dem Beginnen, heißt aber etwas anderes)
+- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ober
 
@@ -240,8 +253,7 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
   - Nr. 60: Was ist jedes Wort für „Fahrrad“: Oberbegriff, Unterbegriff oder keins davon? Wörter: Helm, Lenker, Radweg, Fahrzeug, Klingel, Tandem. → Lösung: Helm: passt nicht (trägt man beim Radfahren); Lenker: passt nicht (ist ein Teil vom Fahrrad); Radweg: passt nicht (darauf fährt das Fahrrad); Fahrzeug: Oberbegriff; Klingel: passt nicht (ist ein Teil vom Fahrrad); Tandem: Unterbegriff
   - Nr. 61: Was ist jedes Wort für „Hund“: Oberbegriff, Unterbegriff oder keins davon? Wörter: Terrier, Hundehütte, Napf, Knochen, Lebewesen, Leine. → Lösung: Terrier: Unterbegriff; Hundehütte: passt nicht (darin wohnt der Hund); Napf: passt nicht (daraus frisst der Hund); Knochen: passt nicht (frisst der Hund, ist aber kein Hund); Lebewesen: Oberbegriff; Leine: passt nicht (gehört zum Hund, ist aber kein Hund)
   - Nr. 62: Was ist jedes Wort für „Baum“: Oberbegriff, Unterbegriff oder keins davon? Wörter: Eiche, Wurzel, Wald, Ahorn, Buche, Gewächs. → Lösung: Eiche: Unterbegriff; Wurzel: passt nicht (ist ein Teil vom Baum); Wald: passt nicht (besteht aus Bäumen, ist aber kein Baum); Ahorn: Unterbegriff; Buche: Unterbegriff; Gewächs: Oberbegriff
-  - Nr. 63: Was ist jedes Wort für „Fahrrad“: Oberbegriff, Unterbegriff oder keins davon? Wörter: Rennrad, Helm, Radweg, Klingel, Verkehrsmittel, Zweirad. → Lösung: Rennrad: Unterbegriff; Helm: passt nicht (trägt man beim Radfahren); Radweg: passt nicht (darauf fährt das Fahrrad); Klingel: passt nicht (ist ein Teil vom Fahrrad); Verkehrsmittel: Oberbegriff; Zweirad: Oberbegriff
-- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe paare
 
@@ -265,7 +277,7 @@ Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff:
 
 ### Aufgabe wortstern
 
-- Aufgabe: Such dir ein Nomen oder Adjektiv und schreib auf: ein Synonym oder einen Oberbegriff dazu, ein Gegenwort oder einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst.
+- Aufgabe: Such dir ein Nomen oder Adjektiv und schreib auf: bei einem Adjektiv ein Synonym und ein Gegenwort, bei einem Nomen einen Oberbegriff und einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Jede Verbindung hast du mit ihrem Namen genannt. Quelle: [/wortfeld/synonym-gegenwort/#erklaerung](../../../wortfeld/synonym-gegenwort/#erklaerung)
