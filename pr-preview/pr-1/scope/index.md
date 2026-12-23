@@ -37,6 +37,19 @@ welche Bedeutung gemeint ist.
 Bei manchen mehrdeutigen Wörtern unterscheiden sich Artikel oder Mehrzahl: der Kiefer (Knochen im Mund) und die
 Kiefer (Nadelbaum), die Bänke (zum Sitzen) und die Banken (für Geld).
 
+## Redewendungen
+
+### Wörtlich oder übertragen?
+
+Eine Redewendung ist eine feste Wortgruppe, die etwas anderes meint, als die einzelnen Wörter sagen, zum Beispiel
+„Tomaten auf den Augen haben“ (etwas nicht sehen), „auf dem Schlauch stehen“ (etwas nicht verstehen), „Schwein haben“
+(Glück haben).
+
+### Redewendung oder Sprichwort?
+
+Ein Sprichwort ist ein ganzer, fester Satz, der einen Rat oder eine Erfahrung ausspricht, zum Beispiel „Übung macht
+den Meister“. Eine Redewendung ist nur ein Teil eines Satzes und wird angepasst: „Ich drücke dir die Daumen.“
+
 ## Sprachen vergleichen
 
 ### Wörter und Artikel im Vergleich

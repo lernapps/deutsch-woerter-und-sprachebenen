@@ -39,6 +39,20 @@
       ]
     },
     {
+      "path": "redewendungen/woertlich-uebertragen/",
+      "title": "Wörtlich oder übertragen?",
+      "competencies": [
+        "redewendungen"
+      ]
+    },
+    {
+      "path": "redewendungen/sprichwort/",
+      "title": "Redewendung oder Sprichwort?",
+      "competencies": [
+        "redewendungen"
+      ]
+    },
+    {
       "path": "sprachen/woerter-und-artikel/",
       "title": "Wörter und Artikel im Vergleich",
       "competencies": [
