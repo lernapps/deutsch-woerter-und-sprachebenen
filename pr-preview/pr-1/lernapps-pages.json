@@ -4,6 +4,41 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "wortfeld/wortfeld/",
+      "title": "Ein Wortfeld sammeln",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "wortfeld/langsam-schnell/",
+      "title": "Treffende Wörter wählen",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "wortfeld/synonym-gegenwort/",
+      "title": "Synonym, Gegenwort, Oberbegriff",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "bedeutungen/zwei-bedeutungen/",
+      "title": "Ein Wort, zwei Bedeutungen",
+      "competencies": [
+        "mehrdeutige-woerter"
+      ]
+    },
+    {
+      "path": "bedeutungen/netz-und-artikel/",
+      "title": "Artikel und Mehrzahl verraten die Bedeutung",
+      "competencies": [
+        "mehrdeutige-woerter"
+      ]
+    },
+    {
       "path": "sprachen/woerter-und-artikel/",
       "title": "Wörter und Artikel im Vergleich",
       "competencies": [

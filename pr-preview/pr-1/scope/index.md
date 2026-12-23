@@ -4,6 +4,39 @@ Die App übt, wie Wörter miteinander verbunden sind (Wortfeld, Synonym, Gegenwo
 mehrere Bedeutungen, Redewendungen), wie sich Sprachen vergleichen lassen und woran man gesprochene und
 geschriebene Sprache, Alltagssprache, Standardsprache und Bildungssprache erkennt.
 
+## Wortfeld
+
+### Ein Wortfeld sammeln
+
+Ein Wortfeld ist eine Gruppe von Wörtern derselben Wortart, die etwas Ähnliches bedeuten, zum Beispiel verschiedene
+Arten, sich zu bewegen: gehen, rennen, schleichen. Wörter, die nur zum selben Thema passen (Schuh, warten), gehören
+nicht dazu. Probe: Ist „X“ eine Art von „Fortbewegung“?
+
+### Treffende Wörter wählen
+
+Die Wörter eines Wortfelds bedeuten nicht ganz dasselbe: schleichen ist leise und langsam, schlendern gemütlich,
+rennen so schnell wie möglich. Man ordnet sie zum Beispiel von langsam nach schnell und setzt in einen Satz das Wort,
+das zu den anderen Wörtern im Satz passt.
+
+### Synonym, Gegenwort, Oberbegriff
+
+Ein Synonym bedeutet fast dasselbe (fröhlich, heiter), ein Gegenwort das Gegenteil (fröhlich, traurig). Ein
+Oberbegriff fasst mehrere Dinge zusammen (Tier), ein Unterbegriff ist eine Art davon (Dackel). Teile eines Dings
+(Ast beim Baum) sind keine Unterbegriffe.
+
+## Mehrdeutige Wörter
+
+### Ein Wort, zwei Bedeutungen
+
+Mehrdeutige Wörter haben zwei oder mehr Bedeutungen, zum Beispiel „Bank“ (Sitzbank, Geldinstitut), „Schloss“
+(Türschloss, Bauwerk), „Maus“ (Tier, Computermaus) und „Birne“ (Frucht, Glühbirne). Der Zusammenhang im Satz zeigt,
+welche Bedeutung gemeint ist.
+
+### Artikel und Mehrzahl verraten die Bedeutung
+
+Bei manchen mehrdeutigen Wörtern unterscheiden sich Artikel oder Mehrzahl: der Kiefer (Knochen im Mund) und die
+Kiefer (Nadelbaum), die Bänke (zum Sitzen) und die Banken (für Geld).
+
 ## Sprachen vergleichen
 
 ### Wörter und Artikel im Vergleich
