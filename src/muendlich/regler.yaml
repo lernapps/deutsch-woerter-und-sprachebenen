@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Stufen dazwischen"
+description: "Fassungen von gesprochen nach geschrieben ordnen und erklären, warum Getipptes wie geredet klingen kann."
+competencies: ["muendlich-und-schriftlich"]
+scope: |
+  Zwischen „gesprochen“ und „geschrieben“ liegen Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
+  Beispiel „glaub ich“ in einem ganzen Satz. Entscheidend ist der Bau, nicht das Medium: Eine Nachricht im Handy kann
+  wie gesprochen klingen, ein vorgelesener Bericht klingt geschrieben.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Getippt und trotzdem geredet"
+    blocks:
+      - type: text
+        text: |
+          Zuletzt hast du Merkmale gefunden. Jetzt liest du eine getippte Nachricht:
+
+          „ey, äh, kommst du heut? also, wegen dem Hund und so“
+      - type: true-false
+        id: getippt
+        text: "Diese Nachricht ist geschriebene Sprache, weil sie getippt ist."
+        answer: false
+        explanation: "Sie ist zwar getippt, aber wie geredet gebaut: „ey“, „äh“, „und so“. Es zählt der Bau."
+  - type: section
+    id: erklaerung
+    title: "Medium und Bau"
+    blocks:
+      - type: text
+        text: "**Medium** heißt: auf welchem Weg eine Äußerung ankommt, laut oder auf Papier. Der **Bau** ist, wie der Satz gemacht ist. Beides geht meist zusammen, aber nicht immer."
+      - type: table
+        caption: "Zwei Fragen an jede Äußerung"
+        header: ["Äußerung", "Medium", "Bau"]
+        rows:
+          - ["Sprachnachricht: „Äh, ich komm gleich, ne?“", "laut", "gesprochen"]
+          - ["Nachricht im Handy: „komm gleich, äh, ne?“", "Schrift", "gesprochen"]
+          - ["Bericht, vorgelesen: „Der Zug fällt aus.“", "laut", "geschrieben"]
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Der Regler fragt nur nach dem Bau. Dazwischen liegen Stufen: Ein Satz kann ein Merkmal von jeder Seite haben."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: single-choice
+        id: dazwischen
+        text: "Welche Äußerung liegt in der Mitte des Reglers?"
+        options:
+          - text: "„Da es regnet, wird die Wanderung auf den nächsten Sonntag verschoben.“"
+            correct: false
+            info: "Satzgefüge mit „Da“ und genaue Wörter: das zieht ganz zu „geschrieben“."
+          - text: "„Also, das, das Wandern, äh, nee, heut nich!“"
+            correct: false
+            info: "Füllwörter, Wiederholung, „nich“: das zieht ganz zu „gesprochen“."
+          - text: "„Wir wandern heute nicht, glaub ich.“"
+            correct: true
+            info: "Richtig: ein ganzer Satz (geschrieben) mit „glaub ich“ am Ende (gesprochen)."
+        explanation: "In der Mitte stehen Merkmale von beiden Seiten nebeneinander."
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: gesprochen-geschrieben
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-gesprochen-geschrieben }
+          texte: { data: regler-texte }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { werte: [0, 2, 3, 1] }
+              seed: 1
+          rejected:
+            - answer: { werte: [0, 0, 1, 2] }
+      - type: matching
+        id: medium-bau
+        text: "Ordne jeder Äußerung zu, was auf sie zutrifft."
+        pairs:
+          - left: "vorgelesener Bericht: „Der Ausflug entfällt.“"
+            right: "laut angekommen, wie geschrieben gebaut"
+          - left: "getippt: „ne, heut nich, äh, sorry“"
+            right: "in Schrift angekommen, wie gesprochen gebaut"
+          - left: "am Telefon: „Du, äh, ich komm später, ne?“"
+            right: "laut angekommen, wie gesprochen gebaut"
+          - left: "im Brief: „Ich werde mich leider verspäten.“"
+            right: "in Schrift angekommen, wie geschrieben gebaut"
+        explanation: "Frag zweimal: Wie kommt es an (Medium)? Wie ist es gebaut (Merkmale)?"
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: zwei-fassungen
+        task: "Du hast dein Sportzeug vergessen. Schreib die Nachricht zweimal: einmal so, wie du sie deiner Freundin zurufst, und einmal so, wie du sie deiner Lehrerin schreibst."
+        points:
+          - text: "Die erste Fassung hat mindestens zwei Merkmale der gesprochenen Sprache."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "Die zweite Fassung hat ganze Sätze ohne Füllwörter und ohne Anhängsel."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "In der zweiten steht ein Satzgefüge mit „weil“ oder „da“."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "Beide sagen dasselbe: Sportzeug vergessen."
+            kind: form
+        solution: |
+          Zuruf: „Äh, du, ich hab mein Sportzeug, mein Zeug, vergessen, ne!“
+
+          Nachricht an die Lehrerin: „Guten Morgen, ich kann heute nicht mitmachen, weil ich mein Sportzeug vergessen habe.“

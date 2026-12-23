@@ -207,9 +207,9 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Musterseite muendlich/merkmale: Komponente Regler (K-13, Modi einordnen, fassung, reihe, schalter) mit Daten gesprochen-geschrieben und Tests; Seite mit Merkmalen, Übungen und offener Aufgabe; Vorschau-PR.
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

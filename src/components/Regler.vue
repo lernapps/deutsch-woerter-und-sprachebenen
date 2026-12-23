@@ -65,6 +65,7 @@ const text = (i: number) => task.value.items[i]?.text ?? "";
         <dd>{{ task.paar.rechtsSatz }}</dd>
       </div>
     </dl>
+    <p v-if="task.paar.mitte" class="mitte">{{ t("mitte", { mitte: task.paar.mitte }) }}</p>
 
     <template v-if="task.modus === 'einordnen'">
       <fieldset v-for="(item, i) in task.items" :key="`${seed}-${i}`" class="karte">
@@ -98,7 +99,7 @@ const text = (i: number) => task.value.items[i]?.text ?? "";
       <legend class="nur-vorlesen">{{ frage(task, daten) }}</legend>
       <label v-for="(item, i) in task.items" :key="`${seed}-${i}`" :class="{ gewaehlt: wahl === i }">
         <input v-model="wahl" type="radio" :name="`${id}-${seed}`" :value="i" @change="melde" />
-        <span aria-hidden="true">{{ wahl === i ? "➜ " : "" }}</span>
+        <span v-if="wahl === i" class="pfeil" aria-hidden="true">➜</span>
         <span>„{{ item.text }}“</span>
       </label>
     </fieldset>
@@ -154,6 +155,11 @@ const text = (i: number) => task.value.items[i]?.text ?? "";
   padding: 0.5rem 0.6rem;
   min-width: 0;
 }
+.mitte {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--page-muted);
+}
 .satz {
   margin: 0 0 0.5rem;
 }
@@ -194,6 +200,9 @@ input {
   justify-content: flex-start;
   padding: 0.35rem 0.6rem;
   font-weight: 400;
+}
+.pfeil {
+  margin-right: 0.4rem;
 }
 .reihe {
   list-style: decimal;

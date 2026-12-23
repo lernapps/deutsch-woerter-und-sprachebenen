@@ -24,6 +24,8 @@ export interface Polpaar {
   rechtsSatz: string;
   /** "ja": alle Äußerungen einer Aufgabe kommen aus derselben Gruppe. */
   zusammen?: string;
+  /** Erweiterung: ein Name für die mittlere Stufe, zum Beispiel „Standardsprache“. */
+  mitte?: string;
 }
 
 export interface Fassung {
@@ -265,6 +267,8 @@ export function meldung(props: Pick<ReglerProps, "texte">, id: string, werte: Re
 /** Der Name einer Stufe, zum Beispiel für Screenreader. */
 export function stufenName(props: Pick<ReglerProps, "texte">, paar: Polpaar, stufe: number): string {
   const mitte = (STUFEN + 1) / 2;
+  if (stufe === mitte && paar.mitte)
+    return meldung(props, "stufe-benannt", { nr: stufe, von: STUFEN, mitte: paar.mitte });
   const id = stufe === 1 || stufe === STUFEN ? "stufe-ganz" : stufe === mitte ? "stufe-mitte" : "stufe-eher";
   return meldung(props, id, { nr: stufe, von: STUFEN, pol: stufe < mitte ? paar.links : paar.rechts });
 }

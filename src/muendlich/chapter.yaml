@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Gesprochen und geschrieben
 summary: Woran du hörst, ob ein Satz wie gesprochen oder wie geschrieben klingt.
-pages: [merkmale]
+pages: [merkmale, regler]

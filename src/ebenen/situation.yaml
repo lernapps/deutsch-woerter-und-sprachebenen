@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Welche Fassung passt wohin?"
+description: "Zu einer Situation die passende Ebene erkennen: Pausenhof, Brief an die Schulleitung, Sachbuch."
+competencies: ["standard-und-bildungssprache"]
+scope: |
+  Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und im
+  Unterricht Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Pausenhof und Brief"
+    blocks:
+      - type: text
+        text: "Du kennst jetzt drei Ebenen. Welche passt, hängt davon ab, **wo** und **zu wem** du sprichst."
+      - type: single-choice
+        id: brief
+        text: "Du schreibst an die Schulleitung, weil die Turnhalle zu kalt ist. Welche Fassung passt?"
+        options:
+          - text: "„Die Halle ist mega kalt, ey.“"
+            correct: false
+            info: "Alltagssprache passt zum Pausenhof, nicht zur Schulleitung."
+          - text: "„In der Turnhalle ist es beim Sport sehr kalt.“"
+            correct: true
+            info: "Richtig: Standardsprache, klar und für alle verständlich."
+          - text: "„Die thermischen Verhältnisse der Halle sind unzumutbar.“"
+            correct: false
+            info: "Das klingt geschwollen. Ein Brief muss vor allem verständlich sein."
+        explanation: "Ein Brief an Unbekannte steht in der Standardsprache."
+  - type: section
+    id: erklaerung
+    title: "Wer hört zu?"
+    blocks:
+      - type: table
+        caption: "Welche Ebene passt?"
+        header: ["Situation", "passt"]
+        rows:
+          - ["Pausenhof, unter Freunden", "Alltagssprache"]
+          - ["Brief an die Schulleitung, Unterricht", "Standardsprache"]
+          - ["Sachbuch, Fachtext", "Bildungssprache"]
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Die gebildetste Fassung ist nicht immer die beste. Frag: Wer liest oder hört das, und was soll er verstehen?"
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: regler-situation
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: alltag-bildung
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-alltag-bildung }
+          situationen: { data: regler-situationen-ebenen }
+          texte: { data: regler-texte }
+        examples:
+          accepted:
+            - answer: { werte: [1] }
+              seed: 1
+          rejected:
+            - answer: { werte: [-1] }
+      - type: matching
+        id: ebene-situation
+        text: "Ordne jeder Äußerung die Situation zu, in der sie am besten passt."
+        pairs:
+          - left: "„Boah, ich hab voll Hunger!“"
+            right: "auf dem Heimweg zur besten Freundin"
+          - left: "„Bitte bringen Sie das Essen um zwölf Uhr.“"
+            right: "bei einer Bestellung bei Fremden"
+          - left: "„Die Nahrungsaufnahme erfolgt durch den Mund.“"
+            right: "in einem Biologiebuch"
+        explanation: "Frag jedes Mal: Kennt man sich? Soll es genau sein wie im Fachbuch?"
+      - type: ordering
+        id: ebenen-reihe
+        text: "Ordne von Alltagssprache (oben) nach Bildungssprache (unten)."
+        items:
+          - "„Das Ding ist total kaputt.“"
+          - "„Das Gerät ist kaputt.“"
+          - "„Das Gerät weist einen Defekt auf.“"
+        explanation: "„Ding“ und „total“ sind locker, „weist einen Defekt auf“ ist Bildungssprache."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: drei-fassungen
+        task: "Dein Fahrrad ist kaputt. Sag es dreimal: zum Freund auf dem Pausenhof, im Brief an den Hausmeister und wie in einem Sachbuch."
+        points:
+          - text: "Die erste Fassung ist locker und darf Umgangssprache haben."
+            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "Die zweite steht in Standardsprache: ganze Sätze, keine Umgangssprache."
+            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "Die dritte nutzt ein genaues Wort oder ein Nomen statt eines Verbs."
+            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "Alle drei sagen dasselbe."
+            kind: form
+        solution: |
+          Freund: „Mein Rad ist voll im Eimer!“
+
+          Hausmeister: „Guten Tag, mein Fahrrad ist kaputt. Können Sie mir helfen?“
+
+          Sachbuch: „Ein Defekt am Fahrrad verhindert die Weiterfahrt.“
