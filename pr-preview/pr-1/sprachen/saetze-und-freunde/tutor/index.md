@@ -85,7 +85,7 @@ Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täu
 
 - Aufgabe `satz-bauen-de` (unten)
 
-- Aufgabe `tuerkisch-verb` (unten)
+- Aufgabe `tuerkisch-satz` (unten)
 
 ### Jetzt du
 
@@ -102,9 +102,9 @@ Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täu
   - F3: Vom deutschen Artikel auf das Geschlecht in einer anderen Sprache geschlossen.
 - Link zu Nummer n: `../?verb=n&via=tutor#verb`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Gestern spielte ich Fußball.“ Englisch: „Yesterday I played football.“ (Wort für Wort: gestern ich spielte Fußball) Türkisch: „Dün futbol oynadım.“ (Wort für Wort: gestern Fußball spielte-ich) → Lösung: Deutsch: spielte, Englisch: played, Türkisch: oynadım. Das Verb sagt, was jemand tut: hier „spielen“.
-  - Nr. 2: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Am Abend liest Oma ein Buch.“ Italienisch: „La sera la nonna legge un libro.“ (Wort für Wort: der Abend die Oma liest ein Buch) Türkisch: „Akşam büyükannem kitap okur.“ (Wort für Wort: abends meine-Oma Buch liest) → Lösung: Deutsch: liest, Italienisch: legge, Türkisch: okur. Das Verb sagt, was jemand tut: hier „lesen“.
-  - Nr. 3: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Jeden Tag trinke ich Milch.“ Englisch: „Every day I drink milk.“ (Wort für Wort: jeden Tag ich trinke Milch) Türkisch: „Her gün süt içerim.“ (Wort für Wort: jeden Tag Milch trinke-ich) → Lösung: Deutsch: trinke, Englisch: drink, Türkisch: içerim. Das Verb sagt, was jemand tut: hier „trinken“.
+  - Nr. 1: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Gestern spielte ich Fußball.“ Englisch: „Yesterday I played football.“ (Wort für Wort: gestern ich ? Fußball) Türkisch: „Dün futbol oynadım.“ (Wort für Wort: gestern Fußball ?) → Lösung: Deutsch: spielte, Englisch: played, Türkisch: oynadım. Das Verb sagt, was jemand tut: hier „spielen“.
+  - Nr. 2: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Am Abend liest Oma ein Buch.“ Italienisch: „La sera la nonna legge un libro.“ (Wort für Wort: der Abend die Oma ? ein Buch) Türkisch: „Akşam büyükannem kitap okur.“ (Wort für Wort: abends meine-Oma Buch ?) → Lösung: Deutsch: liest, Italienisch: legge, Türkisch: okur. Das Verb sagt, was jemand tut: hier „lesen“.
+  - Nr. 3: Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten. Deutsch: „Jeden Tag trinke ich Milch.“ Englisch: „Every day I drink milk.“ (Wort für Wort: jeden Tag ich ? Milch) Türkisch: „Her gün süt içerim.“ (Wort für Wort: jeden Tag Milch ?) → Lösung: Deutsch: trinke, Englisch: drink, Türkisch: içerim. Das Verb sagt, was jemand tut: hier „trinken“.
 
 ### Aufgabe stellung
 
@@ -147,36 +147,48 @@ Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täu
   - F3: Vom deutschen Artikel auf das Geschlecht in einer anderen Sprache geschlossen.
 - Link zu Nummer n: `../?freunde=n&via=tutor#freunde`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr braun. 2. Das Mädchen ist sehr mutig. 3. Das Mädchen ist sehr brav. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 2: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Landkarte. 2. Bitte öffne deine Mütze. 3. Bitte öffne deine Mappe. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 1: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Schäfer. 2. Mein Onkel ist Koch. 3. Mein Onkel ist der Chef. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 2: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Ich mag auch Milch. 2. Ich mag nur Milch. 3. Also, ich mag Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
   - Nr. 3: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich besuche eine Ärztin oder einen Arzt. 2. Ich werde Ärztin oder Arzt. 3. Ich bekomme eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 4: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Koch. 2. Mein Onkel ist der Chef. 3. Mein Onkel ist Schäfer. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 4: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Ich mag auch Milch. 2. Also, ich mag Milch. 3. Ich mag nur Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
   - Nr. 5: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich bekomme eine Ärztin oder einen Arzt. 2. Ich werde Ärztin oder Arzt. 3. Ich besuche eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 6: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Geschenk für dich. 2. Ich habe eine Gabel für dich. 3. Ich habe ein Gift für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
-  - Nr. 7: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mütze. 2. Bitte öffne deine Mappe. 3. Bitte öffne deine Landkarte. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
-  - Nr. 8: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Schäfer. 2. Mein Onkel ist der Chef. 3. Mein Onkel ist Koch. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
-  - Nr. 9: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist der Chef. 2. Mein Onkel ist Schäfer. 3. Mein Onkel ist Koch. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
-  - Nr. 10: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich besuche eine Ärztin oder einen Arzt. 2. Ich bekomme eine Ärztin oder einen Arzt. 3. Ich werde Ärztin oder Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 11: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr brav. 2. Das Mädchen ist sehr mutig. 3. Das Mädchen ist sehr braun. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 12: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Geschenk für dich. 2. Ich habe ein Gift für dich. 3. Ich habe eine Gabel für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
-  - Nr. 13: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr mutig. 2. Das Mädchen ist sehr braun. 3. Das Mädchen ist sehr brav. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 14: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe eine Gabel für dich. 2. Ich habe ein Geschenk für dich. 3. Ich habe ein Gift für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
-  - Nr. 15: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mappe. 2. Bitte öffne deine Mütze. 3. Bitte öffne deine Landkarte. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
-  - Nr. 16: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich werde Ärztin oder Arzt. 2. Ich besuche eine Ärztin oder einen Arzt. 3. Ich bekomme eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 17: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe eine Gabel für dich. 2. Ich habe ein Gift für dich. 3. Ich habe ein Geschenk für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 6: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich werde Ärztin oder Arzt. 2. Ich besuche eine Ärztin oder einen Arzt. 3. Ich bekomme eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
+  - Nr. 7: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist sehr klein. 2. Diese Tasche ist für das Handy. 3. Diese Tasche ist sehr praktisch. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+  - Nr. 8: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Ich mag nur Milch. 2. Also, ich mag Milch. 3. Ich mag auch Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
+  - Nr. 9: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Landkarte. 2. Bitte öffne deine Mappe. 3. Bitte öffne deine Mütze. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 10: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Also, ich mag Milch. 2. Ich mag nur Milch. 3. Ich mag auch Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
+  - Nr. 11: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich besuche eine Ärztin oder einen Arzt. 2. Ich bekomme eine Ärztin oder einen Arzt. 3. Ich werde Ärztin oder Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
+  - Nr. 12: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mappe. 2. Bitte öffne deine Landkarte. 3. Bitte öffne deine Mütze. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 13: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Geschenk für dich. 2. Ich habe ein Gift für dich. 3. Ich habe eine Gabel für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 14: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Koch. 2. Mein Onkel ist Schäfer. 3. Mein Onkel ist der Chef. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 15: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist für das Handy. 2. Diese Tasche ist sehr klein. 3. Diese Tasche ist sehr praktisch. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+  - Nr. 16: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Koch. 2. Mein Onkel ist der Chef. 3. Mein Onkel ist Schäfer. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 17: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist sehr klein. 2. Diese Tasche ist sehr praktisch. 3. Diese Tasche ist für das Handy. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
   - Nr. 18: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr mutig. 2. Das Mädchen ist sehr brav. 3. Das Mädchen ist sehr braun. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 19: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mütze. 2. Bitte öffne deine Landkarte. 3. Bitte öffne deine Mappe. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
-  - Nr. 20: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich werde Ärztin oder Arzt. 2. Ich bekomme eine Ärztin oder einen Arzt. 3. Ich besuche eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 21: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Koch. 2. Mein Onkel ist Schäfer. 3. Mein Onkel ist der Chef. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
-  - Nr. 22: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr braun. 2. Das Mädchen ist sehr brav. 3. Das Mädchen ist sehr mutig. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 23: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Landkarte. 2. Bitte öffne deine Mappe. 3. Bitte öffne deine Mütze. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
-  - Nr. 24: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr brav. 2. Das Mädchen ist sehr braun. 3. Das Mädchen ist sehr mutig. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
-  - Nr. 25: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Gift für dich. 2. Ich habe eine Gabel für dich. 3. Ich habe ein Geschenk für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
-  - Nr. 26: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist der Chef. 2. Mein Onkel ist Koch. 3. Mein Onkel ist Schäfer. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
-  - Nr. 27: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Schäfer. 2. Mein Onkel ist Koch. 3. Mein Onkel ist der Chef. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
-  - Nr. 28: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Gift für dich. 2. Ich habe ein Geschenk für dich. 3. Ich habe eine Gabel für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
-  - Nr. 29: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich bekomme eine Ärztin oder einen Arzt. 2. Ich besuche eine Ärztin oder einen Arzt. 3. Ich werde Ärztin oder Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
-  - Nr. 30: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mappe. 2. Bitte öffne deine Landkarte. 3. Bitte öffne deine Mütze. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 19: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich werde Ärztin oder Arzt. 2. Ich bekomme eine Ärztin oder einen Arzt. 3. Ich besuche eine Ärztin oder einen Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
+  - Nr. 20: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr mutig. 2. Das Mädchen ist sehr braun. 3. Das Mädchen ist sehr brav. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
+  - Nr. 21: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mütze. 2. Bitte öffne deine Mappe. 3. Bitte öffne deine Landkarte. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 22: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr braun. 2. Das Mädchen ist sehr mutig. 3. Das Mädchen ist sehr brav. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
+  - Nr. 23: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist Schäfer. 2. Mein Onkel ist der Chef. 3. Mein Onkel ist Koch. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 24: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist sehr praktisch. 2. Diese Tasche ist für das Handy. 3. Diese Tasche ist sehr klein. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+  - Nr. 25: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist der Chef. 2. Mein Onkel ist Koch. 3. Mein Onkel ist Schäfer. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 26: Ein Satz auf Englisch. Was bedeutet er? Englisch: „My uncle is a chef.“ 1. Mein Onkel ist der Chef. 2. Mein Onkel ist Schäfer. 3. Mein Onkel ist Koch. → Lösung: Mein Onkel ist Koch.. „chef“ sieht aus wie „Chef“, ist aber ein Koch.
+  - Nr. 27: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Geschenk für dich. 2. Ich habe eine Gabel für dich. 3. Ich habe ein Gift für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 28: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr brav. 2. Das Mädchen ist sehr mutig. 3. Das Mädchen ist sehr braun. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
+  - Nr. 29: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mappe. 2. Bitte öffne deine Mütze. 3. Bitte öffne deine Landkarte. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 30: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr braun. 2. Das Mädchen ist sehr brav. 3. Das Mädchen ist sehr mutig. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
+  - Nr. 31: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I will become a doctor.“ 1. Ich bekomme eine Ärztin oder einen Arzt. 2. Ich besuche eine Ärztin oder einen Arzt. 3. Ich werde Ärztin oder Arzt. → Lösung: Ich werde Ärztin oder Arzt.. „become“ klingt wie „bekommen“, heißt aber „werden“.
+  - Nr. 32: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Gift für dich. 2. Ich habe eine Gabel für dich. 3. Ich habe ein Geschenk für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 33: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Also, ich mag Milch. 2. Ich mag auch Milch. 3. Ich mag nur Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
+  - Nr. 34: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I also like milk.“ 1. Ich mag nur Milch. 2. Ich mag auch Milch. 3. Also, ich mag Milch. → Lösung: Ich mag auch Milch.. „also“ sieht aus wie „also“, heißt aber „auch“.
+  - Nr. 35: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Mütze. 2. Bitte öffne deine Landkarte. 3. Bitte öffne deine Mappe. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 36: Ein Satz auf Englisch. Was bedeutet er? Englisch: „The girl is very brave.“ 1. Das Mädchen ist sehr brav. 2. Das Mädchen ist sehr braun. 3. Das Mädchen ist sehr mutig. → Lösung: Das Mädchen ist sehr mutig.. „brave“ sieht aus wie „brav“, heißt aber „mutig“.
+  - Nr. 37: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe ein Gift für dich. 2. Ich habe ein Geschenk für dich. 3. Ich habe eine Gabel für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 38: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe eine Gabel für dich. 2. Ich habe ein Geschenk für dich. 3. Ich habe ein Gift für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
+  - Nr. 39: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist sehr praktisch. 2. Diese Tasche ist sehr klein. 3. Diese Tasche ist für das Handy. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+  - Nr. 40: Ein Satz auf Englisch. Was bedeutet er? Englisch: „Please open your map.“ 1. Bitte öffne deine Landkarte. 2. Bitte öffne deine Mütze. 3. Bitte öffne deine Mappe. → Lösung: Bitte öffne deine Landkarte.. „map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.
+  - Nr. 41: Ein Satz auf Englisch. Was bedeutet er? Englisch: „This bag is very handy.“ 1. Diese Tasche ist für das Handy. 2. Diese Tasche ist sehr praktisch. 3. Diese Tasche ist sehr klein. → Lösung: Diese Tasche ist sehr praktisch.. „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+  - Nr. 42: Ein Satz auf Englisch. Was bedeutet er? Englisch: „I have a gift for you.“ 1. Ich habe eine Gabel für dich. 2. Ich habe ein Gift für dich. 3. Ich habe ein Geschenk für dich. → Lösung: Ich habe ein Geschenk für dich.. „gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.
 
 ### Aufgabe satz-bauen-de
 
@@ -186,13 +198,17 @@ Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täu
 - Erklärung: Das Verb „kauft“ steht an zweiter Stelle, danach kommt das Subjekt.
 - Link: [../?via=tutor#satz-bauen-de](../?via=tutor#satz-bauen-de)
 
-### Aufgabe tuerkisch-verb
+### Aufgabe tuerkisch-satz
 
-- Aufgabe: Im türkischen Satz „Dün futbol oynadım.“ steht das Verb am Ende.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: „oynadım“ (ich spielte) ist das letzte Wort.
-- Link: [../?via=tutor#tuerkisch-verb](../?via=tutor#tuerkisch-verb)
+- Aufgabe: Türkisch „Ayşe ekmek alır.“ heißt Wort für Wort „Ayşe Brot kauft“. Wie stehen die Wörter im deutschen Satz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ayşe Brot kauft. – So steht es im Türkischen. Im deutschen Aussagesatz steht das Verb an zweiter Stelle.
+  - ✓ Ayşe kauft Brot. – Richtig: Das Verb rückt an die zweite Stelle.
+  - ✗ Kauft Ayşe Brot. – Mit dem Verb ganz vorn klingt es wie eine Frage.
+- Lösung: Ayşe kauft Brot.
+- Erklärung: Jede Sprache hat ihre eigene Stellung des Verbs.
+- Link: [../?via=tutor#tuerkisch-satz](../?via=tutor#tuerkisch-satz)
 
 ### Aufgabe meine-sprache
 

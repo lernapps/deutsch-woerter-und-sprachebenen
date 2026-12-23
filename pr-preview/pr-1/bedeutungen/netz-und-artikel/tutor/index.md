@@ -127,7 +127,7 @@ Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ ein Knochen – Ein Knochen hat keine Nadeln, und er heißt „der Kiefer“.
-  - ✗ ein Schloss – Hier geht es um das Wort „Kiefer“.
+  - ✗ mehrere Knochen im Mund – Bei mehreren hieße es „Die Kiefer verlieren“.
   - ✓ ein Baum – „die Kiefer“ und „Nadeln“ zeigen den Nadelbaum.
 - Lösung: ein Baum
 - Erklärung: Artikel und Nachbarwort passen zusammen.
