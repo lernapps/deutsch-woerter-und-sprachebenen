@@ -1,6 +1,6 @@
 # Stufen dazwischen
 
-Zwischen „gesprochen“ und „geschrieben“ liegen Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
+Zwischen „gesprochen“ und „geschrieben“ liegen fünf Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
 Beispiel „glaub ich“ in einem ganzen Satz. Entscheidend ist der Bau, nicht das Medium: Eine Nachricht im Handy kann
 wie gesprochen klingen, ein vorgelesener Bericht klingt geschrieben.
 
