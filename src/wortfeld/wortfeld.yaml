@@ -17,7 +17,6 @@ blocks:
         props:
           modus: verbinden
           verbindungen: [wortfeld, keine]
-          mindestFremde: 2
           arten: { data: verbindungsarten }
           netze: { data: wortschatz }
           texte: { data: meldungen }
@@ -67,7 +66,6 @@ blocks:
         props:
           modus: verbinden
           verbindungen: [wortfeld, keine]
-          mindestFremde: 2
           arten: { data: verbindungsarten }
           netze: { data: wortschatz }
           texte: { data: meldungen }

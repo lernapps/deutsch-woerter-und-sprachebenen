@@ -22,7 +22,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["synonym", "gegenwort", "keine", "keine", "gegenwort", "synonym"]
+            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
               seed: 1
           rejected:
             - answer: []
@@ -67,7 +67,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["unterbegriff", "oberbegriff", "keine", "unterbegriff", "keine", "keine"]
+            - answer: ["unterbegriff", "unterbegriff", "oberbegriff", "keine", "keine", "keine"]
               seed: 1
           rejected:
             - answer: []
@@ -82,7 +82,7 @@ blocks:
           texte: { data: meldungen }
         examples:
           accepted:
-            - answer: ["synonym", "gegenwort", "keine", "keine", "gegenwort", "synonym"]
+            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
               seed: 1
           rejected:
             - answer: []

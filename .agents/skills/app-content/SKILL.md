@@ -45,8 +45,8 @@ das dem Kind.
   `regler-polpaare.yaml`, Meldungen in `regler-texte*.yaml`). `einordnen` zählt nur, wenn jede Stufe höchstens 1
   danebenliegt und die Reihenfolge untereinander stimmt. `nah: true` fragt Nachbarstufen ab.
 - Wortnetz (Komponente `Wortnetz`, Netze in `wortschatz.yaml`, Arten in `verbindungsarten.yaml`): `verbinden`
-  (Wortfeld mit `mindestFremde: 2`, Synonym/Gegenwort, Ober-/Unterbegriff), `bedeutung`, `einsetzen` (Sätze beim Netz).
-  Ein Netz zum Verbinden braucht mindestens fünf passende und drei fremde Wörter; je Satz ein passendes, drei falsche.
+  (Wortfeld, Synonym/Gegenwort, Ober-/Unterbegriff), `bedeutung`, `einsetzen` (Sätze beim Netz).
+  Ein Netz zum Verbinden braucht mindestens fünf passende und vier fremde Wörter; je Satz ein passendes, drei falsche.
 - `Sprachvergleich`: geprüfte Aufgaben in `sprachen.yaml` (`markieren` oder `waehlen`, Glosse Wort für Wort).
 - `generated` für Redewendungen und Sprichwörter (`redewendungen.yaml`, `redewendung-situationen.yaml`,
   `sprichwoerter.yaml`): vier Antworten `a`–`d`, je Ablenker eine eigene Meldung, die Stelle der richtigen wechselt.

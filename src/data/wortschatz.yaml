@@ -189,6 +189,7 @@
         { "wort": "laut", "art": "adjektiv", "verbindungen": [], "hinweis": "sagt etwas über den Klang" },
         { "wort": "bunt", "art": "adjektiv", "verbindungen": [], "hinweis": "sagt etwas über Farben" },
         { "wort": "fleißig", "art": "adjektiv", "verbindungen": [], "hinweis": "sagt, wie jemand arbeitet" },
+        { wort: müde, art: adjektiv, verbindungen: [], hinweis: "sagt, dass jemand Schlaf braucht" },
       ],
   }
 - {
@@ -210,6 +211,7 @@
           "verbindungen": [],
           "hinweis": "sagt, wie jemand mit anderen umgeht",
         },
+        { wort: ehrlich, art: adjektiv, verbindungen: [], hinweis: "sagt, ob jemand die Wahrheit sagt" },
       ],
   }
 - {
@@ -231,6 +233,7 @@
         },
         { "wort": "üben", "art": "verb", "verbindungen": [], "hinweis": "heißt: etwas oft tun, um es zu können" },
         { "wort": "warten", "art": "verb", "verbindungen": [], "hinweis": "heißt: bleiben, bis etwas geschieht" },
+        { wort: zuschauen, art: verb, verbindungen: [], hinweis: "heißt: nur dabei sein und sehen" },
       ],
   }
 - {
@@ -248,6 +251,7 @@
         { "wort": "Leine", "art": "nomen", "verbindungen": [], "hinweis": "gehört zum Hund, ist aber kein Hund" },
         { "wort": "Knochen", "art": "nomen", "verbindungen": [], "hinweis": "frisst der Hund, ist aber kein Hund" },
         { "wort": "Hundehütte", "art": "nomen", "verbindungen": [], "hinweis": "darin wohnt der Hund" },
+        { wort: Napf, art: nomen, verbindungen: [], hinweis: daraus frisst der Hund },
       ],
   }
 - {
@@ -265,6 +269,7 @@
         { "wort": "Ast", "art": "nomen", "verbindungen": [], "hinweis": "ist ein Teil vom Baum, keine Art Baum" },
         { "wort": "Wald", "art": "nomen", "verbindungen": [], "hinweis": "besteht aus Bäumen, ist aber kein Baum" },
         { "wort": "Wurzel", "art": "nomen", "verbindungen": [], "hinweis": "ist ein Teil vom Baum" },
+        { wort: Blatt, art: nomen, verbindungen: [], hinweis: ist ein Teil vom Baum },
       ],
   }
 - {
@@ -282,6 +287,7 @@
         { "wort": "Lenker", "art": "nomen", "verbindungen": [], "hinweis": "ist ein Teil vom Fahrrad" },
         { "wort": "Helm", "art": "nomen", "verbindungen": [], "hinweis": "trägt man beim Radfahren" },
         { "wort": "Radweg", "art": "nomen", "verbindungen": [], "hinweis": "darauf fährt das Fahrrad" },
+        { wort: Klingel, art: nomen, verbindungen: [], hinweis: ist ein Teil vom Fahrrad },
       ],
   }
 - {

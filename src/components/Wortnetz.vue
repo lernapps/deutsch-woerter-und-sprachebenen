@@ -14,8 +14,6 @@ const props = defineProps<{
   auswahl?: string[];
   /** Nur diese Wortart beim Bauen. @verbatim */
   wortart?: string;
-  /** verbinden: so viele Kandidaten ohne Verbindung mindestens. */
-  mindestFremde?: number;
   /** Die Arten der Verbindung (src/data/). */
   arten: {
     id: string;

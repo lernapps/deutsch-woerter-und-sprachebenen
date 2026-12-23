@@ -10,7 +10,7 @@ import { check, describe, generate, reason, solution, wrong, type Netz, type Pro
 const netze: Netz[] = parse(netzeRoh);
 const basis = { arten: parse(artenRoh), netze, texte: parse(meldungen) };
 const faelle: Props[] = [
-  { ...basis, modus: "verbinden", verbindungen: ["wortfeld", "keine"], mindestFremde: 2 },
+  { ...basis, modus: "verbinden", verbindungen: ["wortfeld", "keine"] },
   { ...basis, modus: "verbinden", verbindungen: ["synonym", "gegenwort", "keine"] },
   { ...basis, modus: "verbinden", verbindungen: ["oberbegriff", "unterbegriff", "keine"] },
   { ...basis, modus: "bedeutung", verbindungen: ["keine"] },
@@ -44,7 +44,7 @@ test("Wortfeld: etwa die Hälfte der Wörter passt nicht", () => {
   const zahlen = new Set<number>();
   for (let seed = 1; seed <= 100; seed++)
     zahlen.add(solution(generate(seed, faelle[0] as Props)).filter((v) => v === "keine").length);
-  expect([...zahlen].sort((a, b) => a - b)).toEqual([2, 3]);
+  expect([...zahlen].sort((a, b) => a - b)).toEqual([2, 3, 4]);
 });
 
 test("bedeutung: jede Bedeutung kommt mindestens zweimal vor", () => {

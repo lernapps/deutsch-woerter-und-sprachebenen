@@ -2,8 +2,8 @@
 // nach docs/konzepte/K-14-wortnetz.md im Branch konzepte/deutsch von lernapps/app-templates. Kopien nennen diese
 // Herkunft.
 //
-// Kopie aus lernapps/deutsch-verwandte-woerter-grossschreibung, Branch work, Commit 8342285. Ergänzt in E07
-// (deutsch-woerter-und-sprachebenen): Modi `bedeutung` und `einsetzen`, prop `mindestFremde`, Auftragstext je
+// Kopie aus lernapps/deutsch-verwandte-woerter-grossschreibung, Branch work, Commit aa87412. Ergänzt in E07
+// (deutsch-woerter-und-sprachebenen): Modi `bedeutung` und `einsetzen`, Auftragstext je
 // Verbindung (`netz.auftrag.verbinden.<id>`), Auswahl der Netze nach den gewählten Verbindungen.
 //
 // Offen für weitere Nutzer, ohne den Kern umzubauen:
@@ -63,8 +63,6 @@ export interface Props {
   auswahl?: string[] | undefined;
   /** Nur diese Wortart beim Bauen (nomen, adjektiv, verb); ohne: wechselt. */
   wortart?: string | undefined;
-  /** verbinden: so viele Kandidaten ohne Verbindung mindestens (ohne Angabe 1, höchstens 3). */
-  mindestFremde?: number | undefined;
   arten: Art[];
   netze: Netz[];
   texte: { id: string; text: string }[];
@@ -151,16 +149,15 @@ const verbinden: Modus = {
     const netze = netzeFuer(p, (n) => {
       if (!n.nachbarn.some((x) => x.verbindungen.some((v) => p.verbindungen.includes(v)))) return false;
       const fremde = n.nachbarn.filter((x) => x.verbindungen.length === 0).length;
-      return fremde >= 3 && n.nachbarn.length - fremde >= 5;
+      return fremde >= 4 && n.nachbarn.length - fremde >= 5;
     });
     const netz = netze[(seed - 1) % netze.length] as Netz;
     const wahl = p.verbindungen.map((id) => p.arten.find((a) => a.id === id)).filter((a): a is Art => !!a);
     if (!wahl.some((a) => a.id === KEINE)) wahl.push(p.arten.find((a) => a.id === KEINE) as Art);
     const mit = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] !== KEINE));
     const fremd = z.mische(netz.nachbarn.filter((n) => passend(n, wahl)[0] === KEINE));
-    // immer sechs Kandidaten; wie viele davon fremd sind (ein bis drei), wechselt
-    const mindestens = p.mindestFremde ?? 1;
-    const f = Math.min(fremd.length, mindestens + z.ganz(4 - mindestens));
+    // immer sechs Kandidaten; etwa halb und halb: zwei bis vier fremde
+    const f = 2 + z.ganz(3);
     const kandidaten = z.mische([...fremd.slice(0, f), ...mit.slice(0, 6 - f)]);
     return leer({
       modus: "verbinden",
