@@ -1,0 +1,31 @@
+# K-14: die Arten der Verbindung im Wortnetz (Format aus deutsch-verwandte-woerter-grossschreibung).
+# probe: die Meldung, wenn ein Kind diese Verbindung wählt und sie nicht stimmt. Sie verrät die Lösung nicht.
+# „bedeutung“ liefert nur die probe für den Modus bedeutung; die Namen dort stehen beim Netz.
+- id: wortfeld
+  name: im Wortfeld
+  muster: durchgezogen
+  probe: "„{wort}“: Mach die Probe. Kannst du sagen: Das ist eine Art von „{kern}“?"
+- id: synonym
+  name: Synonym
+  muster: durchgezogen
+  probe: "„{wort}“ ist kein Synonym. Ersetz „{kern}“ in einem Satz durch „{wort}“: Bleibt der Sinn fast gleich?"
+- id: gegenwort
+  name: Gegenwort
+  muster: gestrichelt
+  probe: "„{wort}“ ist kein Gegenwort. Ein Gegenwort sagt das Gegenteil von „{kern}“."
+- id: oberbegriff
+  name: Oberbegriff
+  muster: doppelt
+  probe: "„{wort}“ ist kein Oberbegriff. Probe: Ist jedes Ding, das „{kern}“ heißt, auch ein „{wort}“?"
+- id: unterbegriff
+  name: Unterbegriff
+  muster: gepunktet
+  probe: "„{wort}“ ist kein Unterbegriff. Probe: Ist „{wort}“ eine Art von „{kern}“?"
+- id: bedeutung
+  name: Bedeutung
+  muster: durchgezogen
+  probe: "„{wort}“ passt nicht zu „{art}“. Bilde einen Satz mit „{kern}“ und „{wort}“: Welche Bedeutung von „{kern}“ meinst du darin?"
+- id: keine
+  name: passt nicht
+  muster: durchgestrichen
+  probe: "„{wort}“ hat mit „{kern}“ zu tun. Überleg noch einmal genau, wie."

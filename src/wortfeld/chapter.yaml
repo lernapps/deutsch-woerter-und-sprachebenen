@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wortfeld
+summary: Wörter mit ähnlicher Bedeutung sammeln, unterscheiden und treffend einsetzen.
+pages: [wortfeld, langsam-schnell, synonym-gegenwort]

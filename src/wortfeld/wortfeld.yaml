@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ein Wortfeld sammeln"
+description: "Wörter sammeln, die eine Art derselben Sache bedeuten, und Fremde aussortieren."
+competencies: ["wortfeld-und-synonyme"]
+scope: |
+  Ein Wortfeld ist eine Gruppe von Wörtern derselben Wortart, die etwas Ähnliches bedeuten, zum Beispiel verschiedene
+  Arten, sich zu bewegen: gehen, rennen, schleichen. Wörter, die nur zum selben Thema passen (Schuh, warten), gehören
+  nicht dazu. Probe: Ist „X“ eine Art von „Fortbewegung“?
+blocks:
+  - type: section
+    id: einstieg
+    title: "Wer gehört dazu?"
+    blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [wortfeld, keine]
+          mindestFremde: 2
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["keine", "keine", "wortfeld", "wortfeld", "wortfeld", "wortfeld"]
+              seed: 1
+          rejected:
+            - answer: []
+  - type: section
+    id: erklaerung
+    title: "Das Wortfeld"
+    blocks:
+      - type: definition
+        term: "Wortfeld"
+        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, zum Beispiel: gehen, laufen, schlendern, rennen."
+      - type: text
+        text: |
+          Ein Wortfeld sammelt **Arten** derselben Sache. „rennen“ und „schleichen“ sind beides Arten, sich
+          fortzubewegen. „warten“ passt auch zum Unterwegssein, ist aber keine Art der Fortbewegung.
+
+          Die **Probe**: Sag laut: „X ist eine Art von …“. Klingt das richtig, gehört das Wort ins Feld.
+      - type: table
+        caption: "Die Probe"
+        header: ["Wort", "Eine Art von Fortbewegung?"]
+        rows:
+          - ["hüpfen", "Ja, in Sprüngen. Es gehört ins Wortfeld."]
+          - ["sitzen", "Nein, man bleibt an einem Ort."]
+          - ["ankommen", "Nein, es sagt nur, dass der Weg endet."]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "Wortfeld **sprechen**: flüstern, rufen, murmeln, stottern. Nicht dabei: lauschen, weil man dabei zuhört."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in derselben Wortart."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: netz-mehr
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [wortfeld, keine]
+          mindestFremde: 2
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["keine", "keine", "wortfeld", "wortfeld", "wortfeld", "wortfeld"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: multiple-choice
+        id: sagen-feld
+        text: "Welche Wörter gehören zum Wortfeld „sprechen“?"
+        options:
+          - text: "murmeln"
+            correct: true
+            info: "Murmeln ist leises, undeutliches Sprechen."
+          - text: "Stimme"
+            correct: false
+            info: "„Stimme“ ist ein Nomen, kein Verb. Im Wortfeld steht dieselbe Wortart."
+          - text: "flüstern"
+            correct: true
+            info: "Flüstern ist ganz leises Sprechen."
+          - text: "zuhören"
+            correct: false
+            info: "Beim Zuhören spricht man nicht."
+        explanation: "Gleiche Wortart und eine Art zu sprechen: murmeln, flüstern."
+      - type: single-choice
+        id: fremdes-wort
+        text: "Welches Wort passt nicht zum Wortfeld „sehen“?"
+        options:
+          - text: "starren"
+            correct: false
+            info: "Starren ist langes Schauen."
+          - text: "horchen"
+            correct: true
+            info: "Horchen tut man mit den Ohren."
+          - text: "spähen"
+            correct: false
+            info: "Spähen ist heimliches, suchendes Schauen."
+        explanation: "Nur horchen ist keine Art zu sehen."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: eigenes-feld
+        task: "Sammle ein Wortfeld zu „lachen“ oder zu „essen“: mindestens vier Wörter. Schreib zu zwei davon in einem Satz, worin sie sich unterscheiden."
+        points:
+          - text: "Alle Wörter sind Verben."
+            source: /wortfeld/wortfeld/#erklaerung
+          - text: "Jedes Wort besteht die Probe: Es ist eine Art zu lachen oder zu essen."
+            source: /wortfeld/wortfeld/#erklaerung
+          - text: "Du erklärst bei zwei Wörtern, was sie unterscheidet, zum Beispiel laut oder leise, schnell oder langsam."
+            source: /wortfeld/wortfeld/#erklaerung
+        solution: |
+          lachen: kichern, grinsen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.

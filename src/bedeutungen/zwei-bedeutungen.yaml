@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ein Wort, zwei Bedeutungen"
+description: "Erkennen, welche Bedeutung eines mehrdeutigen Wortes im Satz gemeint ist."
+competencies: ["mehrdeutige-woerter"]
+scope: |
+  Mehrdeutige Wörter haben zwei oder mehr Bedeutungen, zum Beispiel „Bank“ (Sitzbank, Geldinstitut), „Schloss“
+  (Türschloss, Bauwerk), „Maus“ (Tier, Computermaus) und „Birne“ (Frucht, Glühbirne). Der Zusammenhang im Satz zeigt,
+  welche Bedeutung gemeint ist.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Missverständnis"
+    blocks:
+      - type: text
+        text: |
+          Oma sagt: „Ich sitze auf der Bank.“ Tim fragt: „Zählst du dort Geld?“
+      - type: single-choice
+        id: einstieg-bank
+        text: "Warum versteht Tim Oma falsch?"
+        options:
+          - text: "Oma hat zu leise gesprochen."
+            correct: false
+            info: "Tim hat jedes Wort gehört."
+          - text: "„Bank“ kann eine Sitzbank oder ein Geldinstitut sein."
+            correct: true
+            info: "Richtig. Tim denkt an die falsche Bank."
+          - text: "Tim kennt das Wort „sitzen“ nicht."
+            correct: false
+            info: "Er fragt nach der Bank, nicht nach dem Sitzen."
+        explanation: "Ein Wort, zwei Bedeutungen: Man nennt es mehrdeutig."
+  - type: section
+    id: erklaerung
+    title: "Der Satz entscheidet"
+    blocks:
+      - type: figure
+        image: images/zwei-banken.svg
+        alt: "Links eine Sitzbank aus Holz, rechts ein Gebäude mit Säulen und einem Eurozeichen, ein Geldinstitut."
+        caption: "Zweimal „die Bank“"
+        source: "eigene Zeichnung"
+        licence: CC0-1.0
+      - type: definition
+        term: "Mehrdeutiges Wort"
+        explanation: "Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat. Welche gemeint ist, sagt der Zusammenhang."
+      - type: text
+        text: |
+          Du findest die Bedeutung mit den **Nachbarwörtern** im Satz: „Park“, „Lehne“ und „sitzen“ gehören zur
+          Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.
+      - type: table
+        caption: "Weitere mehrdeutige Wörter"
+        header: ["Wort", "Bedeutung 1", "Bedeutung 2"]
+        rows:
+          - ["Schloss", "an der Tür: man schließt es ab", "großes Haus: dort wohnte ein König"]
+          - ["Maus", "kleines Tier", "Gerät am Computer"]
+          - ["Birne", "Frucht", "Glühbirne, die leuchtet"]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Das Schloss klemmt, der Schlüssel dreht nicht.“ „Schlüssel“ und „drehen“ zeigen: das Türschloss."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutung."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: bedeutung
+          verbindungen: [keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["keine", "keine", "sitzen", "sitzen", "geld", "geld"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: vue-component
+        id: netz-mehr
+        component: Wortnetz
+        props:
+          modus: bedeutung
+          verbindungen: [keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["keine", "keine", "sitzen", "sitzen", "geld", "geld"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: single-choice
+        id: maus-satz
+        text: "„Ich klicke, aber die Maus reagiert nicht.“ Welches Wort verrät die Bedeutung von „Maus“?"
+        options:
+          - text: "„Ich“"
+            correct: false
+            info: "Das sagt nur, wer handelt."
+          - text: "„klicke“"
+            correct: true
+            info: "Klicken tut man mit der Computermaus."
+          - text: "„nicht“"
+            correct: false
+            info: "„nicht“ verneint nur."
+        explanation: "Ein Nachbarwort zeigt die Bedeutung."
+      - type: single-choice
+        id: schloss-satz
+        text: "In welchem Satz ist das Bauwerk gemeint?"
+        options:
+          - text: "„Das Schloss hat hundert Fenster.“"
+            correct: true
+            info: "Fenster gehören zum Gebäude."
+          - text: "„Das Schloss ist rostig und klemmt.“"
+            correct: false
+            info: "Rost und Klemmen passen zum Türschloss."
+          - text: "„Steck den Schlüssel ins Schloss.“"
+            correct: false
+            info: "Ein Schlüssel passt zum Türschloss."
+        explanation: "Lies den ganzen Satz."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: witz-erklaeren
+        task: "Erklär den Witz: „Ich habe mein ganzes Geld auf die Bank gelegt.“ – „Und wenn sich jemand draufsetzt?“ Schreib, was die erste Person meint und was die zweite versteht."
+        points:
+          - text: "Du nennst beide Bedeutungen von „Bank“."
+            source: /bedeutungen/zwei-bedeutungen/#erklaerung
+          - text: "Du sagst, welche die erste und welche die zweite Person meint."
+            source: /bedeutungen/zwei-bedeutungen/#erklaerung
+          - text: "Du zeigst ein Wort im Witz, das die Verwechslung möglich macht, zum Beispiel „draufsetzt“."
+            source: /bedeutungen/zwei-bedeutungen/#erklaerung
+        solution: |
+          Die erste Person meint das Geldinstitut: Dort liegt Geld auf einem Konto. Die zweite denkt an die Sitzbank:
+          Auf der kann man sitzen. Weil „Bank“ beides heißt, entsteht der Witz.
