@@ -1,0 +1,3 @@
+# Sprachvergleich: Meldungen
+- { id: leer, text: Tippe erst eine Antwort an. }
+- { id: zaehlung, text: "Zu viel angetippt: {zuviel}. Noch offen: {fehlt}." }

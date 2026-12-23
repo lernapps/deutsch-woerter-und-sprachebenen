@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Sprachen vergleichen
+summary: Was andere Sprachen ähnlich machen wie Deutsch und was anders.
+pages: [woerter-und-artikel, saetze-und-freunde]

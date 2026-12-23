@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-woerter-und-sprachebenen, first version
@@ -220,7 +220,7 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
       Creator: Orchestrator für den Creator: Ja, die anderen Seiten folgen diesem Muster. In Fassung wählen liegen die Stufen in späteren Runden nebeneinander (2 gegen 3, 4 gegen 5); die Rückmeldung nennt das Merkmal, das den Unterschied macht. In Stufe 5 ersetzt du feine Wörter durch etwas Zeigbares (Fachwörter, Nomen statt Verb).
 - [x] Kapitel muendlich fertig: Seite muendlich/regler.
 - [x] Kapitel ebenen: Daten alltag-bildung, Seiten drei-ebenen und situation.
-- [ ] Kapitel sprachen: Komponente Sprachvergleich mit Daten und Tests, zwei Seiten.
+- [x] Kapitel sprachen: Komponente Sprachvergleich mit Daten und Tests, zwei Seiten.
 - [ ] Wortnetz von E06 kopieren (Commit kommt vom Orchestrator), wortfeld, bedeutung und einsetzen ergänzen, wortschatz.yaml, Tests.
 - [ ] Kapitel wortfeld: drei Seiten inkl. Regler langsam-schnell.
 - [ ] Kapitel bedeutungen: zwei Seiten.

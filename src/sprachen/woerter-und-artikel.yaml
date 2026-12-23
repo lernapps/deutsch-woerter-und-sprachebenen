@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Wörter und Artikel im Vergleich"
+description: "Ähnliche Wörter finden und das Geschlecht von Nomen in verschiedenen Sprachen vergleichen."
+competencies: ["sprachen-vergleichen"]
+scope: |
+  Wörter verschiedener Sprachen können ähnlich aussehen, zum Beispiel „Nacht“, „night“, „nuit“, „notte“ und „noche“.
+  Viele Sprachen geben Nomen ein Geschlecht und zeigen es am Artikel: „der, die, das“, französisch „le, la“,
+  spanisch „el, la“, italienisch „il, la“. Das Geschlecht desselben Dings kann von Sprache zu Sprache anders sein.
+  Englisch hat nur „the“, Türkisch hat keinen Artikel für das Geschlecht.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Die Nacht in vielen Sprachen"
+    blocks:
+      - type: vue-component
+        id: aehnlich
+        component: Sprachvergleich
+        props:
+          gruppe: aehnlich
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer: { auswahl: ["2:0", "4:0"] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+  - type: section
+    id: erklaerung
+    title: "Ähnlich und anders"
+    blocks:
+      - type: text
+        text: |
+          Manche Wörter sehen in vielen Sprachen **ähnlich** aus. Oft stammen sie von einem gemeinsamen alten Wort.
+          Vergleiche immer die Buchstaben und den Klang. Ähnlich heißt aber noch nicht, dass die Bedeutung gleich ist.
+      - type: table
+        caption: "Wörter nebeneinander"
+        header: ["Deutsch", "Englisch", "Französisch", "Spanisch", "Italienisch", "Türkisch"]
+        rows:
+          - ["die Nacht", "the night", "la nuit", "la noche", "la notte", "gece"]
+          - ["die Milch", "the milk", "le lait", "la leche", "il latte", "süt"]
+          - ["die Sonne", "the sun", "le soleil", "el sol", "il sole", "güneş"]
+          - ["das Buch", "the book", "le livre", "el libro", "il libro", "kitap"]
+      - type: text
+        text: |
+          Auch andere Sprachen gehören dazu. Polnisch heißt Nacht „noc“ und Milch „mleko“. Russisch schreibt mit
+          anderen Buchstaben: „ночь“ (gesprochen etwa „notsch“) heißt Nacht.
+      - type: definition
+        term: "Genus"
+        explanation: "Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel."
+      - type: table
+        caption: "Welcher Artikel zeigt welches Genus?"
+        header: ["Sprache", "männlich", "weiblich", "sächlich"]
+        rows:
+          - ["Deutsch", "der", "die", "das"]
+          - ["Französisch", "le", "la", "gibt es nicht"]
+          - ["Spanisch", "el", "la", "gibt es nicht"]
+          - ["Italienisch", "il", "la", "gibt es nicht"]
+          - ["Englisch", "the", "the", "the"]
+          - ["Türkisch", "kein Artikel", "kein Artikel", "kein Artikel"]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "Deutsch heißt es **die** Sonne (weiblich), italienisch **il** sole (männlich). Dasselbe Ding, verschiedenes Genus."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache schließen."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: aehnlich-andere
+        component: Sprachvergleich
+        props:
+          gruppe: aehnlich-andere
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer: { auswahl: ["1:0", "3:0"] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+      - type: vue-component
+        id: artikel
+        component: Sprachvergleich
+        props:
+          gruppe: artikel
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer: { auswahl: ["0:0", "2:0"] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+      - type: vue-component
+        id: folgern
+        component: Sprachvergleich
+        props:
+          gruppe: folgern
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer:
+                { auswahl: ["„das“ im Deutschen sagt nichts darüber, welchen Artikel eine andere Sprache nimmt."] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+      - type: matching
+        id: artikel-zuordnen
+        text: "Ordne jedem Nomen das Genus zu."
+        pairs:
+          - left: "französisch „la lune“"
+            right: "weiblich"
+          - left: "italienisch „il latte“"
+            right: "männlich"
+          - left: "deutsch „das Buch“"
+            right: "sächlich"
+          - left: "türkisch „ay“"
+            right: "am Wort nicht zu sehen"
+        explanation: "Schau auf den Artikel. Türkisch hat keinen, an dem du das Genus sehen kannst."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: eigene-reihe
+        task: "Such dir ein Ding, zum Beispiel aus der Tabelle. Schreib seinen Namen auf Deutsch mit Artikel und dazu in zwei anderen Sprachen auf. Schreib einen Satz dazu: Was ist ähnlich, was ist anders?"
+        points:
+          - text: "Das deutsche Wort steht mit Artikel da."
+            source: /sprachen/woerter-und-artikel/#erklaerung
+          - text: "Zwei Wörter aus anderen Sprachen stehen da, mit Artikel, wenn die Sprache einen hat."
+            source: /sprachen/woerter-und-artikel/#erklaerung
+          - text: "Dein Satz nennt etwas Ähnliches oder etwas Anderes, das man an den Wörtern sieht."
+            source: /sprachen/woerter-und-artikel/#erklaerung
+        solution: |
+          „die Milch“, französisch „le lait“, italienisch „il latte“. Anders: Deutsch ist das Wort weiblich,
+          Französisch und Italienisch männlich. Ähnlich: „lait“ und „latte“ beginnen beide mit l.

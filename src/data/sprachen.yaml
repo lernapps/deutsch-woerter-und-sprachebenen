@@ -1,0 +1,392 @@
+# Sprachvergleich: geprüfte Aufgaben. Übersetzungen: Wiktionary (Übersetzungstafeln), Stand Dezember 2026.
+# waehlen: die erste Antwort ist die richtige, die App mischt.
+- {
+    "id": "nacht",
+    "gruppe": "aehnlich",
+    "modus": "markieren",
+    "frage": "Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Nacht", "fest": "ja" },
+        { "sprache": "Englisch", "code": "en", "worte": "night", "ziel": ["night"] },
+        { "sprache": "Französisch", "code": "fr", "worte": "nuit", "ziel": ["nuit"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "notte", "ziel": ["notte"] },
+        { "sprache": "Türkisch", "code": "tr", "worte": "gece" },
+        { "sprache": "Spanisch", "code": "es", "worte": "noche", "ziel": ["noche"] },
+      ],
+    "grund": "Vergleiche die Buchstaben: Welche Wörter beginnen mit n wie „Nacht“?",
+  }
+- {
+    "id": "milch",
+    "gruppe": "aehnlich",
+    "modus": "markieren",
+    "frage": "Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Milch", "fest": "ja" },
+        { "sprache": "Französisch", "code": "fr", "worte": "lait" },
+        { "sprache": "Englisch", "code": "en", "worte": "milk", "ziel": ["milk"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "leche" },
+        { "sprache": "Polnisch", "code": "pl", "worte": "mleko", "ziel": ["mleko"] },
+        { "sprache": "Türkisch", "code": "tr", "worte": "süt" },
+      ],
+    "grund": "Vergleiche die Buchstaben: Welche Wörter haben m und l wie „Milch“?",
+  }
+- {
+    "id": "haus",
+    "gruppe": "aehnlich",
+    "modus": "markieren",
+    "frage": "Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Haus", "fest": "ja" },
+        { "sprache": "Italienisch", "code": "it", "worte": "casa" },
+        { "sprache": "Englisch", "code": "en", "worte": "house", "ziel": ["house"] },
+        { "sprache": "Polnisch", "code": "pl", "worte": "dom" },
+        { "sprache": "Französisch", "code": "fr", "worte": "maison" },
+        { "sprache": "Türkisch", "code": "tr", "worte": "ev" },
+      ],
+    "grund": "Vergleiche die Buchstaben: Welches Wort beginnt mit H und hat auch „ou“ oder „au“ und s?",
+  }
+- {
+    "id": "lait",
+    "gruppe": "aehnlich-andere",
+    "modus": "markieren",
+    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter sehen dem französischen Wort ähnlich? Tippe alle an.",
+    "zeilen":
+      [
+        { "sprache": "Französisch", "code": "fr", "worte": "lait", "fest": "ja" },
+        { "sprache": "Englisch", "code": "en", "worte": "milk" },
+        { "sprache": "Italienisch", "code": "it", "worte": "latte", "ziel": ["latte"] },
+        { "sprache": "Türkisch", "code": "tr", "worte": "süt" },
+        { "sprache": "Spanisch", "code": "es", "worte": "leche", "ziel": ["leche"] },
+        { "sprache": "Polnisch", "code": "pl", "worte": "mleko" },
+      ],
+    "grund": "Vergleiche mit „lait“: Welche Wörter beginnen mit l?",
+  }
+- {
+    "id": "pain",
+    "gruppe": "aehnlich-andere",
+    "modus": "markieren",
+    "frage": "Hier geht es nicht um das Deutsche: Welche Wörter sehen dem französischen Wort ähnlich? Tippe alle an.",
+    "zeilen":
+      [
+        { "sprache": "Französisch", "code": "fr", "worte": "pain", "fest": "ja" },
+        { "sprache": "Spanisch", "code": "es", "worte": "pan", "ziel": ["pan"] },
+        { "sprache": "Englisch", "code": "en", "worte": "bread" },
+        { "sprache": "Italienisch", "code": "it", "worte": "pane", "ziel": ["pane"] },
+        { "sprache": "Türkisch", "code": "tr", "worte": "ekmek" },
+        { "sprache": "Polnisch", "code": "pl", "worte": "chleb" },
+      ],
+    "grund": "Vergleiche mit „pain“: Welche Wörter beginnen mit pa?",
+  }
+- {
+    "id": "sonne",
+    "gruppe": "artikel",
+    "modus": "markieren",
+    "frage": "Welche Wörter sind weiblich? Schau auf den Artikel und tippe alle weiblichen Artikel an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "die Sonne", "ziel": ["die"] },
+        { "sprache": "Französisch", "code": "fr", "worte": "le soleil", "glosse": "der/die Sonne" },
+        { "sprache": "Spanisch", "code": "es", "worte": "el sol", "glosse": "der/die Sonne" },
+        { "sprache": "Italienisch", "code": "it", "worte": "il sole", "glosse": "der/die Sonne" },
+      ],
+    "grund": "„le“, „el“ und „il“ sind männliche Artikel. Weiblich ist hier nur „die“.",
+  }
+- {
+    "id": "mond",
+    "gruppe": "artikel",
+    "modus": "markieren",
+    "frage": "Welche Wörter sind weiblich? Schau auf den Artikel und tippe alle weiblichen Artikel an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "der Mond" },
+        { "sprache": "Französisch", "code": "fr", "worte": "la lune", "glosse": "der/die Mond", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la luna", "glosse": "der/die Mond", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "la luna", "glosse": "der/die Mond", "ziel": ["la"] },
+      ],
+    "grund": "„la“ ist der weibliche Artikel. „der“ ist männlich.",
+  }
+- {
+    "id": "milch-a",
+    "gruppe": "artikel",
+    "modus": "markieren",
+    "frage": "Welche Wörter sind weiblich? Schau auf den Artikel und tippe alle weiblichen Artikel an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "die Milch", "ziel": ["die"] },
+        { "sprache": "Französisch", "code": "fr", "worte": "le lait", "glosse": "der/die Milch" },
+        { "sprache": "Spanisch", "code": "es", "worte": "la leche", "glosse": "der/die Milch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il latte", "glosse": "der/die Milch" },
+      ],
+    "grund": "„la“ und „die“ sind weibliche Artikel, „le“ und „il“ männliche.",
+  }
+- {
+    "id": "tisch",
+    "gruppe": "artikel",
+    "modus": "markieren",
+    "frage": "Welche Wörter sind weiblich? Schau auf den Artikel und tippe alle weiblichen Artikel an.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "der Tisch" },
+        { "sprache": "Französisch", "code": "fr", "worte": "la table", "glosse": "der/die Tisch", "ziel": ["la"] },
+        { "sprache": "Spanisch", "code": "es", "worte": "la mesa", "glosse": "der/die Tisch", "ziel": ["la"] },
+        { "sprache": "Italienisch", "code": "it", "worte": "il tavolo", "glosse": "der/die Tisch" },
+      ],
+    "grund": "„la“ ist weiblich, „der“ und „il“ sind männlich.",
+  }
+- {
+    "id": "mond-f",
+    "gruppe": "folgern",
+    "modus": "waehlen",
+    "frage": "Was zeigt diese Tabelle?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "der Mond" },
+        { "sprache": "Französisch", "code": "fr", "worte": "la lune" },
+        { "sprache": "Türkisch", "code": "tr", "worte": "ay" },
+      ],
+    "wahl":
+      [
+        "Das Geschlecht kann von Sprache zu Sprache anders sein, und Türkisch hat hier gar keinen Artikel.",
+        "Jedes Nomen hat in allen Sprachen dasselbe Geschlecht wie im Deutschen.",
+        "Alle drei Sprachen brauchen vor dem Nomen einen männlichen Artikel.",
+      ],
+    "grund": "„der“ ist männlich, „la“ ist weiblich, und vor „ay“ steht kein Artikel.",
+  }
+- {
+    "id": "buch-f",
+    "gruppe": "folgern",
+    "modus": "waehlen",
+    "frage": "Was zeigt diese Tabelle?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "das Buch" },
+        { "sprache": "Spanisch", "code": "es", "worte": "el libro" },
+        { "sprache": "Türkisch", "code": "tr", "worte": "kitap" },
+      ],
+    "wahl":
+      [
+        "„das“ im Deutschen sagt nichts darüber, welchen Artikel eine andere Sprache nimmt.",
+        "Spanisch und Türkisch haben wie das Deutsche den Artikel „das“.",
+        "Jede Sprache braucht vor jedem Nomen genau einen Artikel.",
+      ],
+    "grund": "Spanisch nimmt den männlichen Artikel „el“, Türkisch braucht keinen.",
+  }
+- {
+    "id": "sonne-f",
+    "gruppe": "folgern",
+    "modus": "waehlen",
+    "frage": "Was zeigt diese Tabelle?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "die Sonne" },
+        { "sprache": "Italienisch", "code": "it", "worte": "il sole" },
+        { "sprache": "Englisch", "code": "en", "worte": "the sun" },
+      ],
+    "wahl":
+      [
+        "Deutsch und Italienisch geben der Sonne verschiedene Geschlechter; Englisch nimmt „the“ für alle.",
+        "Die Sonne ist in jeder Sprache weiblich, nur die Wörter sind verschieden.",
+        "Englisch „the“ und italienisch „il“ sind beide weibliche Artikel.",
+      ],
+    "grund": "„die“ ist weiblich, „il“ ist männlich, „the“ zeigt kein Geschlecht.",
+  }
+- {
+    "id": "milch-s",
+    "gruppe": "verb",
+    "modus": "markieren",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch.", "ziel": ["trinke"] },
+        {
+          "sprache": "Englisch",
+          "code": "en",
+          "worte": "Every day I drink milk.",
+          "glosse": "jeden Tag ich trinke Milch",
+          "ziel": ["drink"],
+        },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Her gün süt içerim.",
+          "glosse": "jeden Tag Milch trinke-ich",
+          "ziel": ["içerim"],
+        },
+      ],
+    "grund": "Das Verb sagt, was jemand tut: hier „trinken“.",
+  }
+- {
+    "id": "ball-s",
+    "gruppe": "verb",
+    "modus": "markieren",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Gestern spielte ich Fußball.", "ziel": ["spielte"] },
+        {
+          "sprache": "Englisch",
+          "code": "en",
+          "worte": "Yesterday I played football.",
+          "glosse": "gestern ich spielte Fußball",
+          "ziel": ["played"],
+        },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Dün futbol oynadım.",
+          "glosse": "gestern Fußball spielte-ich",
+          "ziel": ["oynadım"],
+        },
+      ],
+    "grund": "Das Verb sagt, was jemand tut: hier „spielen“.",
+  }
+- {
+    "id": "buch-s",
+    "gruppe": "verb",
+    "modus": "markieren",
+    "frage": "Tippe in jedem Satz das Verb an. Unter den Wörtern steht, was sie bedeuten.",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Am Abend liest Oma ein Buch.", "ziel": ["liest"] },
+        {
+          "sprache": "Italienisch",
+          "code": "it",
+          "worte": "La sera la nonna legge un libro.",
+          "glosse": "der Abend die Oma liest ein Buch",
+          "ziel": ["legge"],
+        },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Akşam büyükannem kitap okur.",
+          "glosse": "abends meine-Oma Buch liest",
+          "ziel": ["okur"],
+        },
+      ],
+    "grund": "Das Verb sagt, was jemand tut: hier „lesen“.",
+  }
+- {
+    "id": "milch-p",
+    "gruppe": "stellung",
+    "modus": "waehlen",
+    "frage": "Vergleiche die Stellung der Verben. Was stimmt?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch." },
+        {
+          "sprache": "Englisch",
+          "code": "en",
+          "worte": "Every day I drink milk.",
+          "glosse": "jeden Tag ich trinke Milch",
+        },
+        { "sprache": "Türkisch", "code": "tr", "worte": "Her gün süt içerim.", "glosse": "jeden Tag Milch trinke-ich" },
+      ],
+    "wahl":
+      [
+        "Deutsch: Verb an zweiter Stelle. Englisch: erst „I“, dann das Verb. Türkisch: Verb am Ende.",
+        "Deutsch: Verb am Ende. Englisch: Verb an zweiter Stelle. Türkisch: Verb am Anfang.",
+        "In allen drei Sätzen steht das Verb an derselben Stelle wie im Deutschen.",
+      ],
+    "grund": "Zähle im Deutschen die Satzglieder: „Jeden Tag“ ist das erste, „trinke“ kommt gleich danach.",
+  }
+- {
+    "id": "ball-p",
+    "gruppe": "stellung",
+    "modus": "waehlen",
+    "frage": "Vergleiche die Stellung der Verben. Was stimmt?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Gestern spielte ich Fußball." },
+        {
+          "sprache": "Englisch",
+          "code": "en",
+          "worte": "Yesterday I played football.",
+          "glosse": "gestern ich spielte Fußball",
+        },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Dün futbol oynadım.",
+          "glosse": "gestern Fußball spielte-ich",
+        },
+      ],
+    "wahl":
+      [
+        "Nach „Gestern“ folgt im Deutschen sofort das Verb, im Englischen erst „I“; im Türkischen steht es am Ende.",
+        "Im Deutschen und im Englischen folgt nach dem ersten Wort sofort das Verb, im Türkischen auch.",
+        "Im Türkischen steht das Verb vorn, im Deutschen und im Englischen ganz am Ende.",
+      ],
+    "grund": "Schau, welches Wort direkt auf „Gestern“, „Yesterday“ und „Dün“ folgt.",
+  }
+- {
+    "id": "brot-p",
+    "gruppe": "stellung",
+    "modus": "waehlen",
+    "frage": "Vergleiche die Stellung der Verben. Was stimmt?",
+    "zeilen":
+      [
+        { "sprache": "Deutsch", "code": "de", "worte": "Heute kauft Tom Brot." },
+        { "sprache": "Englisch", "code": "en", "worte": "Today Tom buys bread.", "glosse": "heute Tom kauft Brot" },
+        { "sprache": "Türkisch", "code": "tr", "worte": "Bugün Tom ekmek alıyor.", "glosse": "heute Tom Brot kauft" },
+      ],
+    "wahl":
+      [
+        "Deutsch: erst das Verb, dann „Tom“. Englisch: erst „Tom“, dann das Verb. Türkisch: Verb zuletzt.",
+        "Deutsch: erst „Tom“, dann das Verb. Englisch: erst das Verb, dann „Tom“. Türkisch: Verb zuerst.",
+        "Alle drei Sprachen setzen zuerst „Tom“ und direkt danach das Verb, nur die Wörter sind anders.",
+      ],
+    "grund": "Vergleiche, ob „Tom“ vor oder hinter dem Verb steht.",
+  }
+- {
+    "id": "gift",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "I have a gift for you." }],
+    "wahl": ["Ich habe ein Geschenk für dich.", "Ich habe ein Gift für dich.", "Ich habe eine Gabel für dich."],
+    "grund": "„gift“ sieht aus wie „Gift“, heißt aber „Geschenk“.",
+  }
+- {
+    "id": "become",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "I will become a doctor." }],
+    "wahl":
+      [
+        "Ich werde Ärztin oder Arzt.",
+        "Ich bekomme eine Ärztin oder einen Arzt.",
+        "Ich besuche eine Ärztin oder einen Arzt.",
+      ],
+    "grund": "„become“ klingt wie „bekommen“, heißt aber „werden“.",
+  }
+- {
+    "id": "brave",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "The girl is very brave." }],
+    "wahl": ["Das Mädchen ist sehr mutig.", "Das Mädchen ist sehr brav.", "Das Mädchen ist sehr braun."],
+    "grund": "„brave“ sieht aus wie „brav“, heißt aber „mutig“.",
+  }
+- {
+    "id": "chef",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "My uncle is a chef." }],
+    "wahl": ["Mein Onkel ist Koch.", "Mein Onkel ist der Chef.", "Mein Onkel ist Schäfer."],
+    "grund": "„chef“ sieht aus wie „Chef“, ist aber ein Koch.",
+  }
+- {
+    "id": "map",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "Please open your map." }],
+    "wahl": ["Bitte öffne deine Landkarte.", "Bitte öffne deine Mappe.", "Bitte öffne deine Mütze."],
+    "grund": "„map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.",
+  }
