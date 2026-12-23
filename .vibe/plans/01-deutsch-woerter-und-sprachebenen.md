@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -110,9 +110,10 @@ gesprochener Sprache und Bildungssprache noch ohne eigene Zweitquelle.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator für den Creator: K-13 Regler baust du als erste App. K-14 Wortnetz kopierst du von E06; wortfeld ergänzt du als eigenen Verbindungstyp. Gewählt mit Rahmen oder ➜, nie ✓. Daten nach src/data/*.yaml. Gliederung gut, ohne Wiederholungsseiten. Sprachen EN, FR, ES, IT, TR, dazu Polnisch, Russisch oder Arabisch, wo ein Beispiel passt; offene Aufgabe zum eigenen Wort mit Checkliste ohne Auswertung. Weiter mit dem Plan.
 
 ### Answers
 
@@ -138,12 +139,12 @@ gesprochener Sprache und Bildungssprache noch ohne eigene Zweitquelle.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
@@ -155,11 +156,41 @@ gesprochener Sprache und Bildungssprache noch ohne eigene Zweitquelle.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+
+**Aufbau:** Strang-App `deutsch/sprache`, Format 2, 6 Kapitel, 13 Seiten, nur Deutsch, `scope` auf jeder Seite (wegen der offenen Aufgaben). Keine `recap`-Seite: Alle Voraussetzungen übt die App selbst.
+
+| Seite (Kapitel/Datei) | Neuer Schritt | Übungen, leicht nach schwer |
+|---|---|---|
+| wortfeld/wortfeld | Ein Wortfeld sammelt Wörter mit ähnlicher Bedeutung | Netz `verbinden` mit `wortfeld` und `keine` · Fremdes erkennen · eigenes Wortfeld (offen) |
+| wortfeld/regler | Die Wörter eines Felds unterscheiden sich | Regler `einordnen` · Regler `reihe` · Merkmal begründen · offen |
+| wortfeld/synonym-gegenwort | Ersatzprobe: Synonym, Gegenwort, Ober-/Unterbegriff | Netz `verbinden` · „Ein X ist ein Y“ · Netz `einsetzen` · eigener Satz (offen) |
+| bedeutungen/zwei-bedeutungen | Ein Wort, zwei Bedeutungen, der Satz entscheidet | Netz `bedeutung` · Signalwort finden · offen |
+| bedeutungen/netz-und-artikel | Jede Bedeutung hat eigene Nachbarn; Artikel und Mehrzahl | Netz `verbinden` mit `andere-bedeutung` · der/die Kiefer (matching) · Wortwitz erklären (offen) |
+| redewendungen/woertlich-uebertragen | Wörtlich oder übertragen | Zeichnung · Netz `bedeutung` · Wendung im Satz · offen |
+| redewendungen/sprichwort | Sprichwort ist ein fester Satz, Redewendung wird gebeugt | einordnen · Verb beugen (Lücke) · passende Wendung zur Situation · offen |
+| sprachen/woerter-und-artikel | Ähnliche Wörter, Artikel und Genus | Sprachvergleich `markieren` · `artikel` · Genus vergleichen · offen |
+| sprachen/saetze-und-freunde | Verbstellung, falsche Freunde | Sprachvergleich `verb` · `bedeutung` · Satz bauen · „Wie heißt das Wort in einer Sprache, die du kennst?“ (offen, Checkliste, keine Auswertung) |
+| muendlich/merkmale (**Musterseite**) | Merkmale gesprochener und geschriebener Sprache | Merkmale finden · Regler `einordnen` · Regler `fassung` · eine Äußerung umschreiben (offen, Musterlösung) |
+| muendlich/regler | Stufen dazwischen: Medium und Merkmale | Regler `reihe` · Fehlschluss „aufgeschrieben heißt geschrieben“ · umschreiben (offen) |
+| ebenen/drei-ebenen | Alltags-, Standard-, Bildungssprache | Merkmale · Regler `einordnen` · Regler `reihe` · offen |
+| ebenen/situation | Dieselbe Botschaft passt zur Situation (nur unterscheiden) | Regler `fassung` mit Situation als Aufgabentext · Umschreiben in Standardsprache (offen) |
+
+Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfragen, eine feste Frage als Pflichtübung (Nachtrag 2) und am Ende eine offene Aufgabe mit Checkliste oder Musterlösung. Die Positionen richtiger Optionen wechseln; ein Test und die Vorschau prüfen das (Nachtrag 5).
+
+**Komponenten** (Daten in `src/data/`, Texte als Props):
+- `Regler` (K-13, hier zuerst gebaut): waagerechte Leiste, zwei Pole, 5 Stufen als Radiogruppe; Modi `einordnen`, `fassung`, `reihe`, dazu `schalter` (gebaut und getestet, hier nicht geübt). Toleranz ±1; der Generator nimmt in jede `einordnen`-Aufgabe mindestens eine Äußerung von Stufe 1 und eine von Stufe 5, damit „alles Mitte“ nicht besteht. Gewählt: Rahmen und „➜“. Prüft Stufen, nicht die Begründung.
+- `Wortnetz` (K-14, von E06 kopiert): ich ergänze den Verbindungstyp `wortfeld` und, falls E06 sie nicht baut, die Modi `bedeutung` und `einsetzen`. Prüft gegen die kuratierte Liste, erfindet nichts.
+- `Sprachvergleich` (eigene Komponente, kein Block kann Wörter in zwei Sprachen nebeneinander markieren): Tabelle mit markierbaren Wörtern, eine Frage je Aufgabe, Modi `markieren` und `waehlen`; `reason` zeigt die Stelle in beiden Sprachen nebeneinander.
+
+**Daten:** `wortschatz.yaml` (Format von E06; Stufen der Wortfeld-Wörter darin, nicht doppelt), `regler-langsam-schnell.yaml`, `regler-gesprochen-geschrieben.yaml`, `regler-alltag-bildung.yaml`, `sprachen.yaml`, `meldungen.yaml`. Wortfelder auf dem Regler: „sich fortbewegen“ (schleichen 1, schlendern 2, gehen 3, laufen 4, rennen 5) und „fahren“; jede Karte zeigt ihre Bedeutungsangabe.
+
+**Figuren:** selbst gezeichnete SVG (Tomaten auf den Augen wörtlich; Bank und Schloss je zweimal; Wortnetz-Schema).
+
+**Geschichte:** keine (Issue). Beispielsätze alltagsnah, selten absurd.
+
+**Kapitel ergänzen:** Ordner mit `chapter.yaml` und Seiten anlegen, in `app.yaml` eintragen; neue Wörter in `wortschatz.yaml`, neue Botschaften in die Regler-Datei.
+
+**Engagement je Seite** (Einstieg als Aufgabe vor der Erklärung; Wechsel Ansehen/Tun/Lesen; am Ende sagt die Seite, was jetzt geht): Wortfeld: Fremdwort aussortieren. Regler: „Wer ist zuerst da?“. Synonym: Satz mit zwei Wörtern vergleichen. Zwei Bedeutungen: „Der Pinguin auf der Bank“. Netz: Wortwitz. Wörtlich: Tomaten-Bild. Sprichwort: zwei Sätze vergleichen. Wörter: Nacht in fünf Sprachen. Sätze: „become“. Merkmale: „Äh, das Känguru …“. Regler: vorgelesene Nachricht. Ebenen: Drache und Brokkoli. Situation: Pausenhof und Brief.
 
 ## Code
 
@@ -179,12 +210,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite muendlich/merkmale: Komponente Regler (K-13, Modi einordnen, fassung, reihe, schalter) mit Daten gesprochen-geschrieben und Tests; Seite mit Merkmalen, Übungen und offener Aufgabe; Vorschau-PR.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel muendlich fertig: Seite muendlich/regler.
+- [ ] Kapitel ebenen: Daten alltag-bildung, Seiten drei-ebenen und situation.
+- [ ] Kapitel sprachen: Komponente Sprachvergleich mit Daten und Tests, zwei Seiten.
+- [ ] Wortnetz von E06 kopieren (Commit kommt vom Orchestrator), wortfeld, bedeutung und einsetzen ergänzen, wortschatz.yaml, Tests.
+- [ ] Kapitel wortfeld: drei Seiten inkl. Regler langsam-schnell.
+- [ ] Kapitel bedeutungen: zwei Seiten.
+- [ ] Kapitel redewendungen: zwei Seiten, jede Wendung an DWDS oder Duden geprüft.
+- [ ] Prüfer: Kind der Klasse 5-6 und fachlich, dann Fable-Prüfer (Nachtrag 4); Funde beheben, in den PR schreiben.
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
