@@ -215,10 +215,11 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel muendlich fertig: Seite muendlich/regler.
-- [ ] Kapitel ebenen: Daten alltag-bildung, Seiten drei-ebenen und situation.
+      Creator: Orchestrator für den Creator: Ja, die anderen Seiten folgen diesem Muster. In Fassung wählen liegen die Stufen in späteren Runden nebeneinander (2 gegen 3, 4 gegen 5); die Rückmeldung nennt das Merkmal, das den Unterschied macht. In Stufe 5 ersetzt du feine Wörter durch etwas Zeigbares (Fachwörter, Nomen statt Verb).
+- [x] Kapitel muendlich fertig: Seite muendlich/regler.
+- [x] Kapitel ebenen: Daten alltag-bildung, Seiten drei-ebenen und situation.
 - [ ] Kapitel sprachen: Komponente Sprachvergleich mit Daten und Tests, zwei Seiten.
 - [ ] Wortnetz von E06 kopieren (Commit kommt vom Orchestrator), wortfeld, bedeutung und einsetzen ergänzen, wortschatz.yaml, Tests.
 - [ ] Kapitel wortfeld: drei Seiten inkl. Regler langsam-schnell.

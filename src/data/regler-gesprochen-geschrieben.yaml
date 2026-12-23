@@ -21,9 +21,9 @@
   zuRechts: "ein Satzgefüge mit „weil“, das Verb im Nebensatz steht am Ende"
 - botschaft: "kaenguru"
   stufe: 5
-  text: "Da das Känguru noch am Schalter der Post warten muss, wird es voraussichtlich erst am Nachmittag eintreffen."
+  text: "Da das Känguru noch am Schalter der Post warten muss, ist mit seiner Ankunft erst am Nachmittag zu rechnen."
   zuLinks: "-"
-  zuRechts: "ein langes Satzgefüge mit „Da“ und genaue Wörter wie „voraussichtlich“ und „eintreffen“"
+  zuRechts: "ein langer Satz mit „Da“ und das Nomen „Ankunft“ statt „ankommen“"
 - botschaft: "bus"
   stufe: 1
   text: "Der Bus, der Bus, der kommt heut nich, echt jetzt!"
@@ -48,7 +48,7 @@
   stufe: 5
   text: "Wegen einer Sperrung der Hauptstraße entfällt am heutigen Tag die Fahrt der Linie 7."
   zuLinks: "-"
-  zuRechts: "Nomen wie „Sperrung“ und „Fahrt“ und gewählte Wörter wie „entfällt“"
+  zuRechts: "die Nomen „Sperrung“ und „Fahrt“ statt ganzer Sätze mit Verben"
 - botschaft: "rad"
   stufe: 1
   text: "Mein Rad, also, das hat voll den Platten, ey."
@@ -71,9 +71,9 @@
   zuRechts: "ein Satzgefüge mit „Weil“ und das genaue Wort „Hinterreifen“"
 - botschaft: "rad"
   stufe: 5
-  text: "Da der Hinterreifen meines Fahrrads beschädigt ist, werde ich den Weg ausnahmsweise zu Fuß zurücklegen."
+  text: "Da eine Beschädigung am Hinterreifen meines Fahrrads vorliegt, werde ich den Weg zu Fuß zurücklegen."
   zuLinks: "-"
-  zuRechts: "ein Satzgefüge mit „Da“ und feine Wörter wie „zurücklegen“"
+  zuRechts: "ein Satzgefüge mit „Da“ und das Nomen „Beschädigung“ statt „kaputt sein“"
 - botschaft: "katze"
   stufe: 1
   text: "Guck mal! Da, die Katze, die sitzt, die sitzt auf’m Schrank!"
@@ -96,9 +96,9 @@
   zuRechts: "ein Satzgefüge mit „weil“"
 - botschaft: "katze"
   stufe: 5
-  text: "Vom Schrank aus, den sie mit einem einzigen Sprung erreicht hat, beobachtet die Katze aufmerksam den Wellensittich."
+  text: "Vom Schrank aus, den sie mit einem einzigen Sprung erreicht hat, widmet die Katze dem Wellensittich ihre ganze Aufmerksamkeit."
   zuLinks: "-"
-  zuRechts: "ein Nebensatz mit „den“ mitten im Satz und genaue Wörter wie „aufmerksam“"
+  zuRechts: "ein Nebensatz mit „den“ mitten im Satz und das Nomen „Aufmerksamkeit“ statt „aufpassen“"
 - botschaft: "ausflug"
   stufe: 1
   text: "Ausflug? Nee, äh, der ist, der ist abgesagt, wegen Regen und so."
@@ -121,9 +121,9 @@
   zuRechts: "ein Satzgefüge mit „weil“"
 - botschaft: "ausflug"
   stufe: 5
-  text: "Aufgrund der angekündigten starken Regenfälle sieht sich die Klassenleitung gezwungen, den Ausflug abzusagen."
+  text: "Aufgrund der angekündigten starken Regenfälle sieht sich die Klassenleitung zu einer Absage des Ausflugs gezwungen."
   zuLinks: "-"
-  zuRechts: "„Aufgrund der …“, feine Wörter und eine Gruppe mit „zu“"
+  zuRechts: "die Nomen „Regenfälle“ und „Absage“ statt „regnen“ und „absagen“"
 - botschaft: "pudding"
   stufe: 1
   text: "Öh, der Pudding, der wackelt, wackelt voll komisch, siehste?"
@@ -148,4 +148,4 @@
   stufe: 5
   text: "Obwohl niemand den Tisch oder die Schüssel berührt, gerät der Pudding in eine merkwürdige, gleichmäßige Bewegung."
   zuLinks: "-"
-  zuRechts: "ein langes Satzgefüge und „gerät in eine Bewegung“"
+  zuRechts: "ein langer Satz mit „Obwohl“ und das Nomen „Bewegung“ statt „sich bewegen“"

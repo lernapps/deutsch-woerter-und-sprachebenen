@@ -83,6 +83,19 @@ describe("Regler", () => {
     }
   });
 
+  it("fassung nah: Nachbarstufe steht dabei und zählt nicht", () => {
+    for (const seed of seeds) {
+      const p = { ...props, modus: "fassung" as const, nah: true };
+      const task = generate(seed, p);
+      const nachbar = { 2: 3, 3: 2, 4: 5, 5: 4 }[task.ziel as 2 | 3 | 4 | 5];
+      const i = task.items.findIndex((f) => f.stufe === nachbar);
+      expect(i).toBeGreaterThanOrEqual(0);
+      expect(check(task, { werte: [i] })).toBe(false);
+      expect(check(task, solution(task))).toBe(true);
+      expect(reason(task, { werte: [i] }, p)).toBeTruthy();
+    }
+  });
+
   it("fassung: die richtige Stelle wechselt", () => {
     const stellen = seeds.map((seed) => solution(generate(seed, { ...props, modus: "fassung" })).werte[0]);
     for (const stelle of [0, 1, 2]) expect(stellen.filter((s) => s === stelle).length).toBeGreaterThan(60);

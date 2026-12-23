@@ -65,7 +65,7 @@ blocks:
           - ["2", "ganzer Satz, aber zwei Dinge wie beim Reden"]
           - ["3", "ganzer Satz mit einem kleinen Zeichen vom Reden"]
           - ["4", "ganze Sätze mit „weil“ oder „obwohl“, nichts vom Reden"]
-          - ["5 geschrieben", "langes Satzgefüge und feine Wörter"]
+          - ["5 geschrieben", "langer Satz mit Nomen statt Verben („die Ankunft“ statt „ankommen“) oder Fachwörtern"]
       - type: example
         title: "Beispiel"
         blocks:
@@ -130,6 +130,22 @@ blocks:
           rejected:
             - answer: { werte: [0] }
               seed: 1
+      - type: vue-component
+        id: regler-fassung-genau
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: gesprochen-geschrieben
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-gesprochen-geschrieben }
+          texte: { data: regler-texte }
+          nah: true
+        examples:
+          accepted:
+            - answer: { werte: [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [-1] }
   - type: section
     id: offen
     title: "Jetzt du"

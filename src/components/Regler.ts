@@ -65,6 +65,11 @@ export interface ReglerProps {
   situationen?: Situation[];
   /** Mit Schalter: die beiden Werte, zum Beispiel "Laut" und "Schrift". */
   schalter?: string[];
+  /**
+   * Erweiterung, nur `fassung`: Die gesuchte Fassung und eine falsche liegen nebeneinander (2 und 3 oder 4 und 5),
+   * und nur die gesuchte Stufe zählt.
+   */
+  nah?: boolean;
 }
 
 export interface Task {
@@ -77,6 +82,8 @@ export interface Task {
   /** Nur `fassung` mit Situationen. */
   situation?: string | undefined;
   schalter?: string[] | undefined;
+  /** Wie weit die Stufe danebenliegen darf. */
+  toleranz: number;
 }
 
 /**
@@ -153,6 +160,7 @@ function einordnen(props: ReglerProps, paar: Polpaar, next: () => number): Fassu
 
 /** `fassung`: eine Fassung auf der gesuchten Stufe und zwei, die mehr als die Toleranz davon entfernt sind. */
 function fassung(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel" | "situation"> {
+  if (props.nah) return fassungNah(props, next);
   const situation = props.situationen?.length ? eines(props.situationen, next) : undefined;
   const ziel = situation?.stufe ?? eines(props.ziele ?? [1, 3, STUFEN], next);
   const passend = botschaften(props.fassungen).filter((b) => {
@@ -173,6 +181,28 @@ function fassung(props: ReglerProps, next: () => number): Pick<Task, "items" | "
     next,
   ).slice(0, 2);
   return { items: mischen([richtig, ...falsch], next), ziel, situation: situation?.text };
+}
+
+/** Die Stufe, die neben `stufe` liegt und mit ihr verglichen wird. */
+const NACHBARN: Readonly<Record<number, number>> = { 2: 3, 3: 2, 4: 5, 5: 4 };
+
+/** `fassung` mit `nah`: die gesuchte Fassung, ihre Nachbarstufe und eine weit entfernte. */
+function fassungNah(props: ReglerProps, next: () => number): Pick<Task, "items" | "ziel"> {
+  const ziel = eines(props.ziele ?? [2, 3, 4, 5], next);
+  const nachbar = NACHBARN[ziel] ?? 1;
+  const passend = botschaften(props.fassungen).filter((b) =>
+    [ziel, nachbar].every((s) => props.fassungen.some((f) => f.botschaft === b && f.stufe === s)),
+  );
+  const b = eines(passend, next);
+  const gruppe = props.fassungen.filter((f) => f.botschaft === b);
+  const weit = gruppe.filter((f) => Math.abs(f.stufe - ziel) > TOLERANZ && f.stufe !== nachbar);
+  const items = [ziel, nachbar].map((s) =>
+    eines(
+      gruppe.filter((f) => f.stufe === s),
+      next,
+    ),
+  );
+  return { items: mischen([...items, eines(weit, next)], next), ziel };
 }
 
 /** Ob die Stufen der Folge nie kleiner werden. */
@@ -198,7 +228,8 @@ function reihe(props: ReglerProps, next: () => number): Fassung[] {
 export function generate(seed: number, props: ReglerProps): Task {
   const next = random(seed);
   const paar = paarVon(props);
-  const grund = { modus: props.modus, paar, stufen: STUFEN, schalter: props.schalter };
+  const toleranz = props.modus === "fassung" && props.nah ? 0 : TOLERANZ;
+  const grund = { modus: props.modus, paar, stufen: STUFEN, schalter: props.schalter, toleranz };
   if (props.modus === "fassung") return { ...grund, ...fassung(props, next) };
   if (props.modus === "reihe") return { ...grund, items: reihe(props, next) };
   return { ...grund, items: einordnen(props, paar, next) };
@@ -232,7 +263,7 @@ export function check(task: Task, answer: Answer): boolean {
   const { werte } = answer;
   if (task.modus === "fassung") {
     const gewaehlt = task.items[werte[0] ?? -1];
-    return !!gewaehlt && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) <= TOLERANZ;
+    return !!gewaehlt && Math.abs(gewaehlt.stufe - (task.ziel ?? 0)) <= task.toleranz;
   }
   if (werte.length !== task.items.length) return false;
   if (task.modus === "reihe") return new Set(werte).size === werte.length && geordnet(task.items, werte);
@@ -253,7 +284,7 @@ export function solution(task: Task): Answer {
 export function wrong(task: Task): Answer {
   const richtig = solution(task);
   if (task.modus === "fassung")
-    return { ...richtig, werte: [task.items.findIndex((f) => Math.abs(f.stufe - (task.ziel ?? 0)) > TOLERANZ)] };
+    return { ...richtig, werte: [task.items.findIndex((f) => Math.abs(f.stufe - (task.ziel ?? 0)) > task.toleranz)] };
   if (task.modus === "reihe") return { ...richtig, werte: [...richtig.werte].reverse() };
   return { ...richtig, werte: richtig.werte.map((s) => STUFEN + 1 - s) };
 }
