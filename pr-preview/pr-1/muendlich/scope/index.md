@@ -7,6 +7,12 @@ Gesprochene und geschriebene Sprache unterscheiden sich im Bau der Sätze. Gespr
 Geschrieben heißt: ganze Sätze, jedes Wort nur einmal, genaue Wörter und längere Satzgefüge mit „weil“ oder „da“.
 Es zählt, wie der Satz gebaut ist, nicht, ob er auf Papier steht. Dazwischen liegen Stufen.
 
+## Stufen dazwischen
+
+Zwischen „gesprochen“ und „geschrieben“ liegen Stufen. Eine Äußerung kann ein Merkmal von jeder Seite haben, zum
+Beispiel „glaub ich“ in einem ganzen Satz. Entscheidend ist der Bau, nicht das Medium: Eine Nachricht im Handy kann
+wie gesprochen klingen, ein vorgelesener Bericht klingt geschrieben.
+
 ## Gehört nicht dazu
 
 - Wortfamilie, Wortstamm und Ableitung

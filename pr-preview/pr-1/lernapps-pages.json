@@ -9,6 +9,27 @@
       "competencies": [
         "muendlich-und-schriftlich"
       ]
+    },
+    {
+      "path": "muendlich/regler/",
+      "title": "Stufen dazwischen",
+      "competencies": [
+        "muendlich-und-schriftlich"
+      ]
+    },
+    {
+      "path": "ebenen/drei-ebenen/",
+      "title": "Drei Sprachebenen",
+      "competencies": [
+        "standard-und-bildungssprache"
+      ]
+    },
+    {
+      "path": "ebenen/situation/",
+      "title": "Welche Fassung passt wohin?",
+      "competencies": [
+        "standard-und-bildungssprache"
+      ]
     }
   ]
 }
