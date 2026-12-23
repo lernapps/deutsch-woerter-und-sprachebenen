@@ -47,11 +47,11 @@ blocks:
         explanation: "Standardsprache, die besonders dicht und genau ist. Du findest sie in Schulbüchern und Sachtexten."
       - type: table
         caption: "Woran erkennst du die Ebene?"
-        header: ["Ebene", "Merkmale", "Beispiel"]
+        header: ["Ebene", "Merkmale und Beispiel"]
         rows:
-          - ["Alltagssprache", "locker, Umgangssprache", "Das Wasser wird ja mega heiß!"]
-          - ["Standardsprache", "richtig gebaut, schlicht", "Das Wasser wird schnell heiß."]
-          - ["Bildungssprache", "Fachwörter, Nomen statt Verben", "Die Temperatur des Wassers steigt."]
+          - ["Alltagssprache", "locker: „Das Wasser wird ja mega heiß!“"]
+          - ["Standardsprache", "schlicht: „Das Wasser wird schnell heiß.“"]
+          - ["Bildungssprache", "dicht: „Die Temperatur des Wassers steigt.“"]
       - type: table
         caption: "Die fünf Stufen auf dem Regler"
         header: ["Stufe", "So sieht es aus"]

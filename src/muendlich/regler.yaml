@@ -29,11 +29,11 @@ blocks:
         text: "**Medium** heißt: auf welchem Weg eine Äußerung ankommt, laut oder auf Papier. Der **Bau** ist, wie der Satz gemacht ist. Beides geht meist zusammen, aber nicht immer."
       - type: table
         caption: "Zwei Fragen an jede Äußerung"
-        header: ["Äußerung", "Medium", "Bau"]
+        header: ["Äußerung", "Medium, Bau"]
         rows:
-          - ["Sprachnachricht: „Äh, ich komm gleich, ne?“", "laut", "gesprochen"]
-          - ["Nachricht im Handy: „komm gleich, äh, ne?“", "Schrift", "gesprochen"]
-          - ["Bericht, vorgelesen: „Der Zug fällt aus.“", "laut", "geschrieben"]
+          - ["Sprachnachricht: „Äh, ich komm gleich, ne?“", "laut, gesprochen"]
+          - ["Nachricht im Handy: „komm gleich, äh, ne?“", "Schrift, gesprochen"]
+          - ["Bericht, vorgelesen: „Der Zug fällt aus.“", "laut, geschrieben"]
       - type: note
         title: "Merke"
         blocks:

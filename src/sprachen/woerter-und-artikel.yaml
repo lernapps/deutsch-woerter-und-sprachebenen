@@ -34,13 +34,21 @@ blocks:
           Manche Wörter sehen in vielen Sprachen **ähnlich** aus. Oft stammen sie von einem gemeinsamen alten Wort.
           Vergleiche immer die Buchstaben und den Klang. Ähnlich heißt aber noch nicht, dass die Bedeutung gleich ist.
       - type: table
-        caption: "Wörter nebeneinander"
-        header: ["Deutsch", "Englisch", "Französisch", "Spanisch", "Italienisch", "Türkisch"]
+        caption: "Wörter nebeneinander: Deutsch, Englisch, Französisch"
+        header: ["Deutsch", "Englisch", "Französisch"]
         rows:
-          - ["die Nacht", "the night", "la nuit", "la noche", "la notte", "gece"]
-          - ["die Milch", "the milk", "le lait", "la leche", "il latte", "süt"]
-          - ["die Sonne", "the sun", "le soleil", "el sol", "il sole", "güneş"]
-          - ["das Buch", "the book", "le livre", "el libro", "il libro", "kitap"]
+          - ["die Nacht", "the night", "la nuit"]
+          - ["die Milch", "the milk", "le lait"]
+          - ["die Sonne", "the sun", "le soleil"]
+          - ["das Buch", "the book", "le livre"]
+      - type: table
+        caption: "Dieselben Wörter: Spanisch, Italienisch, Türkisch"
+        header: ["Spanisch", "Italienisch", "Türkisch"]
+        rows:
+          - ["la noche", "la notte", "gece"]
+          - ["la leche", "il latte", "süt"]
+          - ["el sol", "il sole", "güneş"]
+          - ["el libro", "il libro", "kitap"]
       - type: text
         text: |
           Auch andere Sprachen gehören dazu. Polnisch heißt Nacht „noc“ und Milch „mleko“. Russisch schreibt mit
@@ -50,14 +58,14 @@ blocks:
         explanation: "Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel."
       - type: table
         caption: "Welcher Artikel zeigt welches Genus?"
-        header: ["Sprache", "männlich", "weiblich", "sächlich"]
+        header: ["Sprache", "Artikel und Genus"]
         rows:
-          - ["Deutsch", "der", "die", "das"]
-          - ["Französisch", "le", "la", "gibt es nicht"]
-          - ["Spanisch", "el", "la", "gibt es nicht"]
-          - ["Italienisch", "il", "la", "gibt es nicht"]
-          - ["Englisch", "the", "the", "the"]
-          - ["Türkisch", "kein Genus", "kein Genus", "kein Genus"]
+          - ["Deutsch", "der = männlich, die = weiblich, das = sächlich"]
+          - ["Französisch", "le = männlich, la = weiblich"]
+          - ["Spanisch", "el = männlich, la = weiblich"]
+          - ["Italienisch", "il = männlich, la = weiblich"]
+          - ["Englisch", "the für alle"]
+          - ["Türkisch", "kein Genus"]
       - type: example
         title: "Beispiel"
         blocks:
