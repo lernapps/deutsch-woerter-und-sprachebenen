@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 5 }
+failedChecks: { checks-pass: 6 }
 ---
 
 # Plan: deutsch-woerter-und-sprachebenen, first version
@@ -224,7 +224,7 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 - [x] Wortnetz von E06 kopieren (Commit kommt vom Orchestrator), wortfeld, bedeutung und einsetzen ergänzen, wortschatz.yaml, Tests.
 - [x] Kapitel wortfeld: drei Seiten inkl. Regler langsam-schnell.
 - [x] Kapitel bedeutungen: zwei Seiten.
-- [ ] Kapitel redewendungen: zwei Seiten, jede Wendung an DWDS oder Duden geprüft.
+- [x] Kapitel redewendungen: zwei Seiten, jede Wendung an DWDS oder Duden geprüft.
 - [ ] Prüfer: Kind der Klasse 5-6 und fachlich, dann Fable-Prüfer (Nachtrag 4); Funde beheben, in den PR schreiben.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
