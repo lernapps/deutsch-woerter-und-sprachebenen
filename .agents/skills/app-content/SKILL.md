@@ -49,7 +49,10 @@ das dem Kind.
   Ein Netz zum Verbinden braucht mindestens fünf passende und vier fremde Wörter; je Satz ein passendes, drei falsche.
 - `Sprachvergleich`: geprüfte Aufgaben in `sprachen.yaml` (`markieren` oder `waehlen`, Glosse Wort für Wort).
 - `generated` für Redewendungen und Sprichwörter (`redewendungen.yaml`, `redewendung-situationen.yaml`,
-  `sprichwoerter.yaml`): vier Antworten `a`–`d`, je Ablenker eine eigene Meldung, die Stelle der richtigen wechselt.
+  `sprichwoerter.yaml`, `bedeutungssaetze.yaml` mit Signalwort): vier Antworten `a`–`d`, je Ablenker eine eigene
+  Meldung, die Stelle der richtigen wechselt.
+- Regler, Ergänzungen: Situationen nennen mit `botschaften`, welche Botschaften passen; im Wortfeld nennt die Frage
+  das Feld; bei `nah` kommen die Meldungen `nah-2` und `nah-4` aus `regler-texte.yaml`.
 - Offene Aufgabe (`open-task`): eigener Satz oder eigene Fassung, Checkliste, Musterlösung.
 - Feste Fragen: richtige Option wechselt die Stelle; gleiche Zahl Optionen; Ablenker aus demselben Satz oder Wort.
 
@@ -70,4 +73,10 @@ Ordner mit `chapter.yaml` und Seiten anlegen, in `src/app.yaml` unter `chapters`
 
 ## Rules learned from mistakes
 
-None yet.
+- Wortnetze und Lückensätze: kein strittiges Wort (etwa „stolpern“ als Fortbewegung), Fremde eindeutig fremd.
+- Kein Ablenker darf auch richtig sein; jede Rückmeldung nennt einen Grund, der stimmt.
+- Die Länge darf die richtige Antwort nicht verraten: falsche Antworten ähnlich lang, ohne „alle“ und „jede“.
+- Reihenfolgen auf dem Regler nur mit Wörtern, deren Abstand ein Kind erklären kann (nicht „zockeln“ und „tuckern“).
+- Stufen und Merkmale: Was die Stufentabelle verspricht, muss jede Fassung der Stufe zeigen.
+- Tabellen höchstens so breit, dass sie bei 360 px nicht seitlich rollen.
+- Nach Änderungen an Daten eines Netzes die `examples` der Blöcke neu aus `solution(generate(1, props))` bestimmen.

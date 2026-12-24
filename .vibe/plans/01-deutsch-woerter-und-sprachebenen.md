@@ -225,7 +225,7 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 - [x] Kapitel wortfeld: drei Seiten inkl. Regler langsam-schnell.
 - [x] Kapitel bedeutungen: zwei Seiten.
 - [x] Kapitel redewendungen: zwei Seiten, jede Wendung an DWDS oder Duden geprüft.
-- [ ] Prüfer: Kind der Klasse 5-6 und fachlich, dann Fable-Prüfer (Nachtrag 4); Funde beheben, in den PR schreiben.
+- [x] Prüfer: Kind der Klasse 5-6 und fachlich, dann Fable-Prüfer (Nachtrag 4); Funde beheben, in den PR schreiben.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
