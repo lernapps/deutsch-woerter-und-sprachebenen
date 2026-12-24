@@ -2,3 +2,11 @@
 title: Sprachen vergleichen
 summary: Was andere Sprachen ähnlich machen wie Deutsch und was anders.
 pages: [woerter-und-artikel, saetze-und-freunde]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sprachen/woerter-und-artikel/#artikel
+        - /sprachen/woerter-und-artikel/#folgern
+    - exercises:
+        - /sprachen/saetze-und-freunde/#stellung
+        - /sprachen/saetze-und-freunde/#freunde

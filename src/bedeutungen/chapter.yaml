@@ -2,3 +2,11 @@
 title: Mehrdeutige Wörter
 summary: Ein Wort, zwei Bedeutungen. Der Satz verrät, welche gemeint ist.
 pages: [zwei-bedeutungen, netz-und-artikel]
+selfAssessment:
+  pages:
+    - exercises:
+        - /bedeutungen/zwei-bedeutungen/#netz
+        - /bedeutungen/zwei-bedeutungen/#signalwort
+    - exercises:
+        - /bedeutungen/netz-und-artikel/#artikel-bedeutung
+        - /bedeutungen/netz-und-artikel/#form-einsetzen

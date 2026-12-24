@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 11 }
 ---
@@ -31,6 +31,7 @@ geschrieben, alltäglich oder gebildet klingt.
 - Ein Kapitel je Baustein, 2 bis 3 Seiten je Kapitel (guess): intensives Üben, kleine Schritte.
 - Keine `recap`-Seiten: Die im Issue genannten Wiederholungen (Kapitel 2, 3, 6) wiederholen Bausteine derselben App; die Regeln der Vorlage sehen dafür keine Wiederholungsseite vor. Stattdessen ein kurzer Rückblick im Einstieg der Seite (guess).
 - Keine Klassenstufe in Titeln und Texten (Nachtrag 1).
+- Selbsteinschätzung in jedem Kapitel, 4 bis 6 Übungen, zusammen 26. Das liegt über den empfohlenen 15 bis 20, damit jede Seite mit 2 Übungen ein Ergebnis bekommen kann (guess).
 
 ## Notes
 
@@ -239,7 +240,7 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 

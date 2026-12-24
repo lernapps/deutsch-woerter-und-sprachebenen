@@ -80,3 +80,5 @@ Ordner mit `chapter.yaml` und Seiten anlegen, in `src/app.yaml` unter `chapters`
 - Stufen und Merkmale: Was die Stufentabelle verspricht, muss jede Fassung der Stufe zeigen.
 - Tabellen höchstens so breit, dass sie bei 360 px nicht seitlich rollen.
 - Nach Änderungen an Daten eines Netzes die `examples` der Blöcke neu aus `solution(generate(1, props))` bestimmen.
+
+Selbsteinschätzung: Jedes Kapitel hat in `chapter.yaml` `selfAssessment` mit 4 bis 6 Übungen (2 oder 3 je Seite). Bei einer neuen oder umbenannten Seite oder Übung dort mitpflegen (Skill `lernapps-explainer-self-assessment`).

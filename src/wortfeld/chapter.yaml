@@ -2,3 +2,13 @@
 title: Wortfeld
 summary: Wörter mit ähnlicher Bedeutung sammeln, unterscheiden und treffend einsetzen.
 pages: [wortfeld, langsam-schnell, synonym-gegenwort]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wortfeld/wortfeld/#netz
+        - /wortfeld/wortfeld/#sagen-feld
+        - /wortfeld/langsam-schnell/#reihe
+    - exercises:
+        - /wortfeld/langsam-schnell/#einsetzen
+        - /wortfeld/synonym-gegenwort/#synonym
+        - /wortfeld/synonym-gegenwort/#ober
