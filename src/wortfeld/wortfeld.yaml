@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ein Wortfeld sammeln"
+description: "Wörter sammeln, die eine Art derselben Sache bedeuten, und Fremde aussortieren."
+competencies: ["wortfeld-und-synonyme"]
+scope: |
+  Ein Wortfeld ist eine Gruppe von Wörtern derselben Wortart, die etwas Ähnliches bedeuten, zum Beispiel verschiedene
+  Arten, sich zu bewegen: gehen, rennen, schleichen. Wörter, die nur zum selben Thema passen (Schuh, warten), gehören
+  nicht dazu. Probe: Ist „X“ eine Art von „Fortbewegung“?
+blocks:
+  - type: section
+    id: einstieg
+    title: "Wer gehört dazu?"
+    blocks:
+      - type: single-choice
+        id: einstieg-feld
+        text: "„gehen, rennen, Schuh, schleichen“: Welches Wort tanzt aus der Reihe?"
+        options:
+          - text: rennen
+            correct: false
+            info: Rennen ist eine Art, sich zu bewegen.
+          - text: Schuh
+            correct: true
+            info: Schuhe gehören zum Thema, sind aber keine Art der Bewegung.
+          - text: schleichen
+            correct: false
+            info: Schleichen ist eine leise Art zu gehen.
+        explanation: Gleiches Thema reicht nicht.
+  - type: section
+    id: erklaerung
+    title: "Das Wortfeld"
+    blocks:
+      - type: definition
+        term: "Wortfeld"
+        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, zum Beispiel: gehen, laufen, schlendern, rennen."
+      - type: text
+        text: |
+          Ein Wortfeld sammelt **Arten** derselben Sache. „rennen“ und „schleichen“ sind beides Arten, sich
+          fortzubewegen. „warten“ passt auch zum Unterwegssein, ist aber keine Art der Fortbewegung.
+
+          Die **Probe**: Sag laut: „X ist eine Art von …“. Klingt das richtig, gehört das Wort ins Feld.
+      - type: table
+        caption: "Die Probe"
+        header: ["Wort", "Eine Art von Fortbewegung?"]
+        rows:
+          - ["hüpfen", "Ja, in Sprüngen. Es gehört ins Wortfeld."]
+          - ["sitzen", "Nein, man bleibt an einem Ort."]
+          - ["ankommen", "Nein, es sagt nur, dass der Weg endet."]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "Wortfeld **sprechen**: flüstern, rufen, murmeln, stottern. Nicht dabei: lauschen, weil man dabei zuhört."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in derselben Wortart."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: netz
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [wortfeld, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["wortfeld", "wortfeld", "wortfeld", "keine", "keine", "keine"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: multiple-choice
+        id: sagen-feld
+        text: "Welche Wörter gehören zum Wortfeld „sprechen“?"
+        options:
+          - text: "murmeln"
+            correct: true
+            info: "Murmeln ist leises, undeutliches Sprechen."
+          - text: "Stimme"
+            correct: false
+            info: "„Stimme“ ist ein Nomen, kein Verb. Im Wortfeld steht dieselbe Wortart."
+          - text: "flüstern"
+            correct: true
+            info: "Flüstern ist ganz leises Sprechen."
+          - text: "zuhören"
+            correct: false
+            info: "Beim Zuhören spricht man nicht."
+        explanation: "Gleiche Wortart und eine Art zu sprechen: murmeln, flüstern."
+      - type: single-choice
+        id: fremdes-wort
+        text: "Welches Wort passt nicht zum Wortfeld „gehen“?"
+        options:
+          - text: humpeln
+            correct: false
+            info: Humpeln ist eine Art zu gehen, wenn ein Bein wehtut.
+          - text: sich verspäten
+            correct: true
+            info: Es sagt, wann jemand kommt, nicht wie er geht.
+          - text: trippeln
+            correct: false
+            info: Trippeln ist Gehen mit kleinen, schnellen Schritten.
+        explanation: "Nur „sich verspäten“ ist keine Art zu gehen."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: eigenes-feld
+        task: "Sammle ein Wortfeld zu „lachen“ oder zu „essen“: mindestens vier Wörter. Schreib zu zwei davon in einem Satz, worin sie sich unterscheiden."
+        points:
+          - text: "Alle Wörter sind Verben."
+            source: /wortfeld/wortfeld/#erklaerung
+          - text: "Jedes Wort besteht die Probe: Es ist eine Art zu lachen oder zu essen."
+            source: /wortfeld/wortfeld/#erklaerung
+          - text: "Du erklärst bei zwei Wörtern, was sie unterscheidet, zum Beispiel laut oder leise, schnell oder langsam."
+            source: /wortfeld/wortfeld/#erklaerung
+        solution: |
+          lachen: kichern, glucksen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.

@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Drei Sprachebenen"
+description: "Alltagssprache, Standardsprache und Bildungssprache an ihren Merkmalen unterscheiden."
+competencies: ["standard-und-bildungssprache"]
+scope: |
+  Alltagssprache ist locker und oft umgangssprachlich („krass“, „kriegen“). Standardsprache folgt den Regeln der
+  Grammatik und Rechtschreibung und wird überall verstanden. Bildungssprache ist auch Standardsprache, aber dichter und
+  genauer: Fachwörter, Nomen statt Verben, lange genaue Sätze. Auf dem Regler liegt die Standardsprache in der Mitte.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein Drache und Brokkoli"
+    blocks:
+      - type: text
+        text: |
+          Zuletzt hast du gesprochen und geschrieben verglichen. Jetzt geht es darum, wie fein die Wörter gewählt sind.
+
+          **A:** „Der Drache hat voll keinen Bock auf Brokkoli.“
+
+          **B:** „Der Drache lehnt den Verzehr von Brokkoli entschieden ab.“
+      - type: single-choice
+        id: drache
+        text: "Was macht B gebildeter als A?"
+        options:
+          - text: "„Verzehr“ und „entschieden“ sind genaue, seltene Wörter."
+            correct: true
+            info: "Richtig. So redet man eher nicht mit Freunden, so schreibt man in Sachtexten."
+          - text: "B handelt von einem anderen Thema."
+            correct: false
+            info: "Beide sagen dasselbe: Der Drache will keinen Brokkoli."
+          - text: "B hat mehr Wörter, deshalb ist es gebildeter."
+            correct: false
+            info: "Länge allein macht nichts gebildet. „Äh, also, der Drache, der will nicht“ ist auch lang."
+        explanation: "Es kommt auf die Wörter und den Bau an, nicht auf die Länge."
+  - type: section
+    id: erklaerung
+    title: "Drei Ebenen"
+    blocks:
+      - type: definition
+        term: "Alltagssprache"
+        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „kriegen“ oder „mega“."
+      - type: definition
+        term: "Standardsprache"
+        explanation: "Sie folgt den Regeln der Grammatik und Rechtschreibung. Überall wird sie verstanden."
+      - type: definition
+        term: "Bildungssprache"
+        explanation: "Standardsprache, die besonders dicht und genau ist. Du findest sie in Schulbüchern und Sachtexten."
+      - type: table
+        caption: "Woran erkennst du die Ebene?"
+        header: ["Ebene", "Merkmale und Beispiel"]
+        rows:
+          - ["Alltagssprache", "locker: „Das Wasser wird ja mega heiß!“"]
+          - ["Standardsprache", "schlicht: „Das Wasser wird schnell heiß.“"]
+          - ["Bildungssprache", "dicht: „Die Temperatur des Wassers steigt.“"]
+      - type: table
+        caption: "Die fünf Stufen auf dem Regler"
+        header: ["Stufe", "So sieht es aus"]
+        rows:
+          - ["1", "viel Umgangssprache auf einmal"]
+          - ["2", "ein Rest davon, etwa „echt“"]
+          - ["3 Standard", "schlichte Wörter"]
+          - ["4", "gehobene, genaue Wörter"]
+          - ["5", "Fachwörter, Nomen statt Verben"]
+      - type: text
+        text: "Nomen statt Verben heißt: Aus „wir essen“ wird „der Verzehr“. Das steht oft in Sachtexten."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Bildungssprache ist auch Standardsprache. Alltagssprache ist nicht falsch: Sie passt nur nicht überall."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: multiple-choice
+        id: umgang
+        text: "Welche Wörter gehören zur Alltagssprache?"
+        options:
+          - text: "kriegen"
+            correct: true
+            info: "Locker. In der Standardsprache sagst du „bekommen“."
+          - text: "benötigen"
+            correct: false
+            info: "„benötigen“ ist gehoben, eher Bildungssprache."
+          - text: "krass"
+            correct: true
+            info: "Umgangssprache, etwa für „erstaunlich“."
+          - text: "betrachten"
+            correct: false
+            info: "„betrachten“ ist genau und gehört zur Standard- oder Bildungssprache."
+        explanation: "Prüf: Würdest du das Wort in einem Brief an eine fremde Person schreiben?"
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: alltag-bildung
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-alltag-bildung }
+          texte: { data: regler-texte }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { "werte": [5, 1, 4, 2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [3, 3, 3, 3] }
+      - type: vue-component
+        id: regler-reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: alltag-bildung
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-alltag-bildung }
+          texte: { data: regler-texte }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { "werte": [0, 2, 3, 1] }
+              seed: 1
+          rejected:
+            - answer: { werte: [0, 0, 1, 2] }
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: in-standard
+        task: "Bring diesen Satz in Standardsprache, mit „weil“ oder „da“: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“"
+        points:
+          - text: "Kein „ey“, „voll“ und „Zeug“."
+            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "„in die Hose gegangen“ ist durch „misslungen“ oder „nicht gelungen“ ersetzt."
+            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "Ganze Sätze mit einem Satzgefüge mit „weil“ oder „da“."
+            source: /ebenen/drei-ebenen/#erklaerung
+        solution: |
+          „Das Experiment ist misslungen, weil wir die Stoffe nicht genau abgemessen haben.“
+
+          Noch genauer (Bildungssprache): „Aufgrund einer ungenauen Messung ist das Experiment misslungen.“

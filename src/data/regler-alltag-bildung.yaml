@@ -1,0 +1,146 @@
+# K-13: Fassungen für „Alltagssprache – Bildungssprache“. Stufe 3 ist die schlichte Standardsprache.
+- botschaft: "drache"
+  stufe: 1
+  text: "Der Drache hat voll keinen Bock auf Brokkoli."
+  zuLinks: "„voll keinen Bock“ ist Umgangssprache"
+  zuRechts: "-"
+- botschaft: "drache"
+  stufe: 2
+  text: "Der Drache hat echt keine Lust auf Brokkoli."
+  zuLinks: "„echt“ ist locker"
+  zuRechts: "ein Satz nach den Regeln"
+- botschaft: "drache"
+  stufe: 3
+  text: "Der Drache mag keinen Brokkoli."
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: "drache"
+  stufe: 4
+  text: "Der Drache verzichtet lieber auf Brokkoli."
+  zuLinks: "-"
+  zuRechts: "das gehobene „verzichtet auf“"
+- botschaft: "drache"
+  stufe: 5
+  text: "Der Drache lehnt den Verzehr von Brokkoli entschieden ab."
+  zuLinks: "-"
+  zuRechts: "das Nomen „Verzehr“ statt „essen“ und „entschieden ablehnen“"
+- botschaft: "wasser"
+  stufe: 1
+  text: "Boah, das Wasser wird ja mega heiß!"
+  zuLinks: "„Boah“ und „mega heiß“"
+  zuRechts: "-"
+- botschaft: "wasser"
+  stufe: 2
+  text: "Das Wasser wird echt schnell heiß."
+  zuLinks: "das lockere „echt“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "wasser"
+  stufe: 3
+  text: "Das Wasser wird schnell heiß."
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: "wasser"
+  stufe: 4
+  text: "Das Wasser erwärmt sich rasch."
+  zuLinks: "-"
+  zuRechts: "die genauen Wörter „erwärmt sich“ und „rasch“"
+- botschaft: "wasser"
+  stufe: 5
+  text: "Die Temperatur des Wassers steigt rasch an."
+  zuLinks: "-"
+  zuRechts: "das Fachwort „Temperatur“ und die Form „des Wassers“"
+- botschaft: "pflanze"
+  stufe: 1
+  text: "Die Blume hat’s voll nötig, dass sie Wasser kriegt!"
+  zuLinks: "„hat’s“, „voll nötig“ und „kriegt“"
+  zuRechts: "-"
+- botschaft: "pflanze"
+  stufe: 2
+  text: "Die Blume braucht echt mal Wasser."
+  zuLinks: "„echt mal“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "pflanze"
+  stufe: 3
+  text: "Die Blume braucht Wasser."
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: "pflanze"
+  stufe: 4
+  text: "Die Pflanze benötigt Wasser."
+  zuLinks: "-"
+  zuRechts: "das gehobene „benötigt“ und „Pflanze“ statt „Blume“"
+- botschaft: "pflanze"
+  stufe: 5
+  text: "Für das Wachstum der Pflanze ist eine ausreichende Wasserzufuhr erforderlich."
+  zuLinks: "-"
+  zuRechts: "die Nomen „Wachstum“ und „Wasserzufuhr“ und das Wort „erforderlich“"
+- botschaft: "sieg"
+  stufe: 1
+  text: "Wir haben die anderen voll abgehängt, Alter!"
+  zuLinks: "„voll abgehängt“ und die Anrede „Alter“"
+  zuRechts: "-"
+- botschaft: "sieg"
+  stufe: 2
+  text: "Wir haben echt locker gewonnen."
+  zuLinks: "„echt locker“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "sieg"
+  stufe: 3
+  text: "Wir haben das Spiel klar gewonnen."
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: "sieg"
+  stufe: 4
+  text: "Unsere Mannschaft hat das Spiel deutlich für sich entschieden."
+  zuLinks: "-"
+  zuRechts: "„für sich entscheiden“ statt „gewinnen“"
+- botschaft: "sieg"
+  stufe: 5
+  text: "Der Sieg unserer Mannschaft war aufgrund ihrer überlegenen Spielweise eindeutig."
+  zuLinks: "-"
+  zuRechts: "das Nomen „Sieg“ statt „gewinnen“ und „aufgrund ihrer überlegenen Spielweise“"
+- botschaft: "eis"
+  stufe: 1
+  text: "Boah nee, mein Eis ist voll zerlaufen!"
+  zuLinks: "„Boah nee“ und „voll“"
+  zuRechts: "-"
+- botschaft: "eis"
+  stufe: 2
+  text: "Mein Eis ist total zerlaufen."
+  zuLinks: "das lockere „total“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "eis"
+  stufe: 3
+  text: "Mein Eis ist geschmolzen."
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: "eis"
+  stufe: 4
+  text: "Mein Eis ist in der Sonne vollständig geschmolzen."
+  zuLinks: "-"
+  zuRechts: "das genaue „vollständig“ und die Angabe „in der Sonne“"
+- botschaft: "eis"
+  stufe: 5
+  text: "Durch die starke Sonneneinstrahlung kam es zum Schmelzen des Speiseeises."
+  zuLinks: "-"
+  zuRechts: "die Nomen „Sonneneinstrahlung“ und „Schmelzen“ und das Fachwort „Speiseeis“"
+- botschaft: wasser
+  stufe: 5
+  text: Die Wassertemperatur steigt.
+  zuLinks: "-"
+  zuRechts: das Fachwort „Wassertemperatur“
+- botschaft: pflanze
+  stufe: 5
+  text: Pflanzen benötigen Wasserzufuhr.
+  zuLinks: "-"
+  zuRechts: das Nomen „Wasserzufuhr“
+- botschaft: wasser
+  stufe: 3
+  text: Das Wasser in dem kleinen Topf wird jetzt ziemlich schnell heiß.
+  zuLinks: "-"
+  zuRechts: "-"
+- botschaft: pflanze
+  stufe: 3
+  text: Die Blume auf der Fensterbank braucht heute noch etwas Wasser.
+  zuLinks: "-"
+  zuRechts: "-"

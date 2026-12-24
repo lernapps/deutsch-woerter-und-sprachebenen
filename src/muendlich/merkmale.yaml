@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Wie man redet, wie man schreibt"
+description: "Die Merkmale gesprochener und geschriebener Sprache erkennen und Äußerungen auf Stufen von 1 bis 5 einordnen."
+competencies: ["muendlich-und-schriftlich"]
+scope: |
+  Gesprochene und geschriebene Sprache unterscheiden sich im Bau der Sätze. Gesprochen heißt: Füllwörter wie „äh“ und
+  „halt“, abgebrochene Sätze, Wiederholungen, ein Anhängsel wie „ne?“ und doppelte Wörter wie „der Hamster, der“.
+  Geschrieben heißt: ganze Sätze, kein Wort ohne Grund doppelt, genaue Wörter und längere Satzgefüge mit „weil“ oder „da“.
+  Es zählt, wie der Satz gebaut ist, nicht, ob er auf Papier steht. Dazwischen liegen Stufen.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Zwei Nachrichten"
+    blocks:
+      - type: text
+        text: |
+          Zwei Nachrichten sagen dasselbe.
+
+          **A:** „Äh, der Hamster, der ist, ne, der ist weg.“
+
+          **B:** „Der Hamster ist weggelaufen.“
+      - type: single-choice
+        id: einstieg-nachricht
+        text: "A klingt wie geredet, B wie geschrieben. Woran liegt das?"
+        options:
+          - text: "A handelt von einem Haustier."
+            correct: false
+            info: "Worum es geht, ändert nichts am Klang. Über einen Hamster kann man reden und schreiben."
+          - text: "A hat mehr Wörter als B."
+            correct: false
+            info: "Auch beim Schreiben gibt es lange Sätze. Schau, welche Wörter A länger machen."
+          - text: "In A stehen „äh“ und „ne“, und „der ist“ kommt doppelt."
+            correct: true
+            info: "Richtig. So stockt ein Satz, wenn man ihn beim Reden erst baut."
+        explanation: "Beim Reden baut man den Satz, während man spricht. Deshalb stockt er und wiederholt sich."
+  - type: section
+    id: erklaerung
+    title: "Die Merkmale"
+    blocks:
+      - type: text
+        text: |
+          Wie klingt ein Satz? Das siehst du an **Merkmalen**: Dingen, die du im Satz zeigen kannst. Eine **Äußerung** ist, was jemand sagt oder schreibt.
+
+          Füllwörter sind Wörter ohne Information wie „äh“, „halt“ und „also“. Ein Anhängsel ist ein Zusatz wie „ne?“. Ein **Satzgefüge** hat einen Hauptsatz (er kann allein stehen) und einen Nebensatz. Im Nebensatz steht das Verb am Ende: „Er bleibt hier, weil es **regnet**.“
+      - type: definition
+        term: "Gesprochene Sprache"
+        explanation: "So redet man: Man baut den Satz, während man spricht."
+      - type: definition
+        term: "Geschriebene Sprache"
+        explanation: "So schreibt man: Man hat Zeit, den Satz zu planen."
+      - type: table
+        caption: "Woran erkennst du es?"
+        header: ["gesprochen", "geschrieben"]
+        rows:
+          - ["Füllwörter, Anhängsel", "keine Füllwörter"]
+          - ["Sätze brechen ab, Wörter doppelt", "ganze Sätze"]
+          - ["verkürzte Wörter: heut, ’nen", "vollständige Wörter"]
+          - ["ungenaue Wörter: Dings, so", "genaue Wörter: nennen die Sache"]
+          - ["kurze Sätze hintereinander", "Satzgefüge mit weil, da, obwohl"]
+      - type: table
+        caption: "Die fünf Stufen"
+        header: ["Stufe", "So sieht es aus"]
+        rows:
+          - ["1 gesprochen", "viele Merkmale vom Reden auf einmal"]
+          - ["2", "ganzer Satz, aber zwei Dinge wie beim Reden"]
+          - ["3", "ganzer Satz mit einem kleinen Zeichen vom Reden"]
+          - ["4", "ganze Sätze mit „weil“ oder „obwohl“, nichts vom Reden"]
+          - [
+              "5 geschrieben",
+              "Nomen statt Verben („die Ankunft“ statt „ankommen“) oder Fachwörter, auch in kurzen Sätzen",
+            ]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Ich komm heut nich, äh, weil, also, mein Rad ist kaputt.“ Du findest Füllwörter, „komm“ ohne -e und nach „weil“ das Verb nicht am Ende. Stufe 1."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Es zählt, wie der Satz gebaut ist. Auch eine Nachricht im Handy kann wie geredet klingen, obwohl du sie tippst."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: multiple-choice
+        id: merkmale-finden
+        text: "„Also, wir, wir gehen dann halt los, ne?“ Welche Merkmale findest du?"
+        options:
+          - text: "Füllwörter"
+            correct: true
+            info: "„Also“ und „halt“ sind Füllwörter."
+          - text: "ein Satzgefüge mit Nebensatz"
+            correct: false
+            info: "Es gibt keinen Nebensatz. Ein Nebensatz beginnt zum Beispiel mit „weil“ oder „dass“."
+          - text: "eine Wiederholung"
+            correct: true
+            info: "„wir, wir“ wiederholt das Wort."
+          - text: "ein Anhängsel am Ende"
+            correct: true
+            info: "„ne?“ hängt hinten am Satz."
+        explanation: "Füllwörter, Wiederholung und Anhängsel kommen vor."
+      - type: vue-component
+        id: regler-einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: gesprochen-geschrieben
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-gesprochen-geschrieben }
+          texte: { data: regler-texte }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { "werte": [5, 1, 4, 2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [3, 3, 3, 3] }
+      - type: vue-component
+        id: regler-fassung-genau
+        component: Regler
+        props:
+          modus: fassung
+          polpaar: gesprochen-geschrieben
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-gesprochen-geschrieben }
+          texte: { data: regler-texte }
+          nah: true
+        examples:
+          accepted:
+            - answer: { "werte": [2] }
+              seed: 1
+          rejected:
+            - answer: { werte: [-1] }
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: umschreiben
+        task: "Schreib diesen Satz so um, wie man ihn in einem Bericht liest (Stufe 4): „Also, der Hamster, der ist, äh, weg, ne, weil der Käfig, der war halt offen.“"
+        points:
+          - text: "Keine Füllwörter wie „also“, „äh“, „halt“ oder „ne“."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "„der Hamster“ steht nur einmal, nicht „der Hamster, der“."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "Ein Satzgefüge mit „weil“ oder „da“, das Verb steht im Nebensatz am Ende."
+            source: /muendlich/merkmale/#erklaerung
+          - text: "Ganze Sätze mit Punkt."
+            source: /muendlich/merkmale/#erklaerung
+        solution: |
+          „Der Hamster lief weg, weil der Käfig offen stand.“
+
+          Auch richtig: „Da der Käfig offen war, lief der Hamster weg.“

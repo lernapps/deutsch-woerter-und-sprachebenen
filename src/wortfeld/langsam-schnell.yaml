@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Treffende Wörter wählen"
+description: "Wörter eines Wortfelds nach dem Tempo ordnen und das genau passende Wort in einen Satz setzen."
+competencies: ["wortfeld-und-synonyme"]
+scope: |
+  Die Wörter eines Wortfelds bedeuten nicht ganz dasselbe: sich schleppen ist mühsam und ganz langsam, schlendern gemütlich,
+  rennen so schnell wie möglich. Man ordnet sie zum Beispiel von langsam nach schnell und setzt in einen Satz das Wort,
+  das zu den anderen Wörtern im Satz passt.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Ein komischer Satz"
+    blocks:
+      - type: single-choice
+        id: einstieg-satz
+        text: "„Die Feuerwehr schlendert zum Brand.“ Warum klingt das komisch?"
+        options:
+          - text: "Feuerwehrleute gehen nie zu Fuß."
+            correct: false
+            info: "Sie gehen oft zu Fuß. Schau auf das Verb."
+          - text: "„schlendern“ heißt gemütlich gehen, bei einem Brand eilt es."
+            correct: true
+            info: "Richtig. Das Wort sagt, wie man geht."
+          - text: "Der Satz hat zu wenige Wörter."
+            correct: false
+            info: "Er ist kurz, aber vollständig."
+        explanation: "Wörter eines Wortfelds unterscheiden sich. Deshalb passt nicht jedes in jeden Satz."
+  - type: section
+    id: erklaerung
+    title: "Fein unterscheiden"
+    blocks:
+      - type: text
+        text: |
+          Ordnen geht mit vielen Wortfeldern. Hier siehst du es am Sprechen, von leise nach laut. Danach ordnest du
+          selbst: Wörter für das Gehen und das Fahren, von langsam nach schnell.
+      - type: table
+        caption: "Sprechen: oben leise, unten laut"
+        header: ["Wort", "Das bedeutet es"]
+        rows:
+          - ["flüstern", "ganz leise, ohne Stimme"]
+          - ["murmeln", "leise und undeutlich"]
+          - ["sagen", "das einfache Wort"]
+          - ["rufen", "laut, damit man es weit hört"]
+          - ["brüllen", "sehr laut, so laut man kann"]
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Der Bus ___ durch die Fußgängerzone.“ Er fährt im Schritttempo: **kriecht** passt, **rast** wäre gefährlich und falsch."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leise, gemütlich, schnell."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: einordnen
+        component: Regler
+        props:
+          modus: einordnen
+          polpaar: langsam-schnell
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-langsam-schnell }
+          texte: { data: regler-texte-wortfeld }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { "werte": [4, 1, 3, 5] }
+              seed: 1
+          rejected:
+            - answer: { werte: [] }
+      - type: vue-component
+        id: reihe
+        component: Regler
+        props:
+          modus: reihe
+          polpaar: langsam-schnell
+          polpaare: { data: regler-polpaare }
+          fassungen: { data: regler-langsam-schnell }
+          texte: { data: regler-texte-wortfeld }
+          anzahl: 4
+        examples:
+          accepted:
+            - answer: { "werte": [3, 0, 2, 1] }
+              seed: 1
+          rejected:
+            - answer: { werte: [] }
+      - type: vue-component
+        id: einsetzen
+        component: Wortnetz
+        props:
+          modus: einsetzen
+          verbindungen: [wortfeld]
+          auswahl: [fortbewegung, sprechen, sehen]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["kriecht"]
+              seed: 1
+          rejected:
+            - answer: []
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: schnecke-satz
+        task: "Schreib zwei Sätze über dasselbe Tier, das sich bewegt: einmal ganz langsam, einmal ganz schnell. Nimm verschiedene Wörter aus dem Wortfeld „Fortbewegung“."
+        points:
+          - text: "Jeder Satz hat ein eigenes Verb der Fortbewegung, nicht zweimal „gehen“ oder „laufen“."
+            source: /wortfeld/langsam-schnell/#erklaerung
+          - text: "Das Verb passt zum Tempo des Satzes."
+            source: /wortfeld/langsam-schnell/#erklaerung
+          - text: "Ein weiteres Wort im Satz zeigt das Tempo, zum Beispiel „gemütlich“ oder „wie der Blitz“."
+            source: /wortfeld/langsam-schnell/#erklaerung
+        solution: |
+          „Der Dackel schlendert gemütlich durch den Garten.“ „Der Dackel rennt wie der Blitz zum Futternapf.“

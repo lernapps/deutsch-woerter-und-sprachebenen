@@ -1,0 +1,35 @@
+# K-13: Wortfelder auf dem Regler. botschaft = Wortfeld, stufe 1 (ganz langsam) bis 5 (ganz schnell).
+# Die Bedeutungen sind nach DWDS in eigenen Worten.
+- {
+    botschaft: gehen,
+    stufe: 1,
+    text: "sich schleppen",
+    zuLinks: "es heißt, mühsam und ganz langsam voranzukommen",
+    zuRechts: "-",
+  }
+- {
+    botschaft: gehen,
+    stufe: 2,
+    text: "schlendern",
+    zuLinks: "es heißt, gemütlich und ohne Eile zu gehen",
+    zuRechts: "-",
+  }
+- { botschaft: gehen, stufe: 3, text: "gehen", zuLinks: "-", zuRechts: "-" }
+- {
+    botschaft: gehen,
+    stufe: 4,
+    text: "eilen",
+    zuLinks: "-",
+    zuRechts: "es heißt, sich zu beeilen, aber nicht so schnell, wie man nur kann",
+  }
+- { botschaft: gehen, stufe: 5, text: "rennen", zuLinks: "-", zuRechts: "es heißt, so schnell zu laufen, wie man kann" }
+- { botschaft: fahren, stufe: 1, text: "zockeln", zuLinks: "es heißt, langsam dahinzufahren", zuRechts: "-" }
+- { botschaft: fahren, stufe: 3, text: "fahren", zuLinks: "-", zuRechts: "-" }
+- {
+    botschaft: fahren,
+    stufe: 5,
+    text: "rasen",
+    zuLinks: "-",
+    zuRechts: "es heißt, mit viel zu hoher Geschwindigkeit zu fahren",
+  }
+- { botschaft: fahren, stufe: 4, text: "zügig fahren", zuLinks: "-", zuRechts: "„zügig“ heißt flott und ohne Trödeln" }

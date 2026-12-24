@@ -1,0 +1,23 @@
+# Wortnetz (K-14)
+- { id: netz.auftrag.verbinden, text: "Wie hängen die Wörter mit „{kern}“ zusammen? Tipp ein Wort an und wähl unten." }
+- {
+    id: netz.auftrag.verbinden.wortfeld,
+    text: "Welche Wörter gehören zum Wortfeld „{kern}“? Tipp ein Wort an und wähl unten. Passt es nicht, wähl „passt nicht“.",
+  }
+- { id: netz.auftrag.verbinden.synonym, text: "Was ist jedes Wort für „{kern}“: Synonym, Gegenwort oder keins davon?" }
+- {
+    id: netz.auftrag.verbinden.oberbegriff,
+    text: "Was ist jedes Wort für „{kern}“: Oberbegriff, Unterbegriff oder keins davon?",
+  }
+- {
+    id: netz.auftrag.bedeutung,
+    text: "„{kern}“ hat mehr als eine Bedeutung. Zu welcher passt jedes Wort? Passt es zu keiner, wähl „passt nicht“.",
+  }
+- { id: netz.auftrag.einsetzen, text: Welches Wort passt am besten in den Satz? }
+- { id: netz.einsetzen.fehlt, text: Wähl zuerst ein Wort. }
+- { id: netz.name, text: "Wörter um „{kern}“" }
+- { id: netz.erst, text: Wähl zuerst ein Wort. }
+- { id: netz.zu, text: "Was passt für „{wort}“?" }
+- { id: netz.fehlt, text: "Entscheide bei jedem Wort." }
+- { id: netz.mehrere, text: "{anzahl} Wörter stimmen noch nicht. Zum Beispiel:" }
+- { id: netz.kandidaten, text: Wörter }

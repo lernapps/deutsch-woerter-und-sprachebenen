@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Alltags-, Standard- und Bildungssprache"
+summary: Dieselbe Botschaft klingt locker, für alle verständlich oder gebildet.
+pages: [drei-ebenen, situation]
+selfAssessment:
+  pages:
+    - exercises:
+        - /ebenen/drei-ebenen/#umgang
+        - /ebenen/drei-ebenen/#regler-einordnen
+    - exercises:
+        - /ebenen/situation/#regler-situation
+        - /ebenen/situation/#ebene-situation

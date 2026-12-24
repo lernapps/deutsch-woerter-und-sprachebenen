@@ -1,0 +1,140 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Artikel und Mehrzahl verraten die Bedeutung"
+description: "Bei manchen Wörtern zeigen Artikel oder Mehrzahl, welche Bedeutung gemeint ist."
+competencies: ["mehrdeutige-woerter"]
+scope: |
+  Bei manchen mehrdeutigen Wörtern unterscheiden sich Artikel oder Mehrzahl: der Kiefer (Knochen im Mund) und die
+  Kiefer (Nadelbaum), die Bänke (zum Sitzen) und die Banken (für Geld).
+blocks:
+  - type: section
+    id: einstieg
+    title: "Gleich und doch nicht gleich"
+    blocks:
+      - type: single-choice
+        id: einstieg-kiefer
+        text: "Beim Zahnarzt: „Mein ___ tut weh.“ Was gehört in die Lücke?"
+        options:
+          - text: "Kiefer (der)"
+            correct: true
+            info: "„Mein“ passt zu „der Kiefer“: der Knochen mit den Zähnen."
+          - text: "Kiefer (die)"
+            correct: false
+            info: "„die Kiefer“ ist ein Baum, und dann hieße es „meine Kiefer“."
+          - text: "Kiefern (die)"
+            correct: false
+            info: "„Kiefern“ ist die Mehrzahl vom Baum, dann hieße es „tun weh“."
+        explanation: "Der Artikel verändert die Bedeutung."
+  - type: section
+    id: erklaerung
+    title: "Artikel und Mehrzahl"
+    blocks:
+      - type: figure
+        image: images/zwei-schloesser.svg
+        alt: "Links ein Vorhängeschloss mit Schlüsselloch, rechts ein Schloss mit zwei Türmen."
+        caption: "Zweimal „das Schloss“: Hier hilft nur der Satz"
+        source: "eigene Zeichnung"
+        licence: CC0-1.0
+      - type: table
+        caption: "Wenn Artikel oder Mehrzahl sich unterscheiden"
+        header: ["Wort", "Bedeutung", "Mehrzahl"]
+        rows:
+          - ["**der** Kiefer", "Knochen, in dem die Zähne sitzen", "die Kiefer"]
+          - ["**die** Kiefer", "Nadelbaum", "die Kiefern"]
+          - ["die Bank", "Sitzbank", "die **Bänke**"]
+          - ["die Bank", "Geldinstitut", "die **Banken**"]
+          - ["**die** Leiter / **der** Leiter", "zum Klettern / Person, die leitet", "die Leitern / die Leiter"]
+          - ["die Mutter", "Frau mit Kind / Teil zur Schraube", "die **Mütter** / die **Muttern**"]
+      - type: text
+        text: |
+          Bei „Schloss“ ist der Artikel gleich (**das** Schloss) und die Mehrzahl auch (die Schlösser). Dann hilft nur
+          der **Zusammenhang** im Satz.
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Im Wald stehen viele Kiefern.“ Die Mehrzahl „Kiefern“ gibt es nur beim Baum."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: matching
+        id: artikel-bedeutung
+        text: "Ordne jeder Form die Bedeutung zu."
+        pairs:
+          - left: "die Bänke"
+            right: "Möbel zum Sitzen"
+          - left: "die Banken"
+            right: "Häuser für Geld"
+          - left: "der Kiefer"
+            right: "Knochen im Mund"
+          - left: "die Kiefer im Garten"
+            right: "ein Nadelbaum"
+        explanation: "Mehrzahl und Artikel trennen die Bedeutungen."
+      - type: multiple-choice
+        id: baenke-saetze
+        text: "In welchen Sätzen ist die Mehrzahl richtig?"
+        options:
+          - text: "„Im Park stehen drei Bänke.“"
+            correct: true
+            info: "Sitzbänke heißen in der Mehrzahl „Bänke“."
+          - text: "„In der Stadt gibt es zwei Bänke, bei denen man ein Konto eröffnen kann.“"
+            correct: false
+            info: "Für Geld heißt die Mehrzahl „Banken“."
+          - text: "„Beide Banken zahlen Zinsen.“"
+            correct: true
+            info: "Geldinstitute heißen „Banken“."
+          - text: "„Wir streichen die Banken auf dem Schulhof grün.“"
+            correct: false
+            info: "Auf dem Schulhof stehen „Bänke“."
+        explanation: "Bänke zum Sitzen, Banken für Geld."
+      - type: single-choice
+        id: kiefer-wald
+        text: "„Die Kiefer verliert ihre Nadeln.“ Was ist gemeint?"
+        options:
+          - text: "ein Knochen"
+            correct: false
+            info: "Ein Knochen hat keine Nadeln, und er heißt „der Kiefer“."
+          - text: "mehrere Knochen im Mund"
+            correct: false
+            info: "Bei mehreren hieße es „Die Kiefer verlieren“."
+          - text: "ein Baum"
+            correct: true
+            info: "„die Kiefer“ und „Nadeln“ zeigen den Nadelbaum."
+        explanation: "Artikel und Nachbarwort passen zusammen."
+      - type: vue-component
+        id: form-einsetzen
+        component: Wortnetz
+        props:
+          modus: einsetzen
+          verbindungen: [keine]
+          auswahl: [artikel]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["Bänke"]
+              seed: 1
+          rejected:
+            - answer: []
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: zwei-saetze
+        task: "Wähl „Kiefer“, „Bank“, „Leiter“ oder „Mutter“. Schreib zwei Sätze, in denen der Artikel oder die Mehrzahl die Bedeutung zeigt, und schreib die verräterische Form dazu."
+        points:
+          - text: Beide Sätze nutzen dasselbe Wort in verschiedener Bedeutung.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
+          - text: In jedem Satz steht ein Artikel oder eine Mehrzahlform, die nur zu dieser Bedeutung passt.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
+          - text: Du hast die Form zu jedem Satz genannt.
+            source: /bedeutungen/netz-und-artikel/#erklaerung
+        solution: |
+          „Im Park stehen zwei Bänke.“ (die Bänke: Sitzbank) „Beide Banken haben heute zu.“ (die Banken: Geldinstitut)

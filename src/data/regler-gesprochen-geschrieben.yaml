@@ -1,0 +1,166 @@
+# K-13: Fassungen für das Polpaar „gesprochen – geschrieben“. zuLinks/zuRechts: Merkmale, die zum Pol ziehen; "-" für keine.
+- botschaft: "kaenguru"
+  stufe: 1
+  text: "Äh, das Känguru, das kommt halt später, ne?"
+  zuLinks: "die Füllwörter „äh“ und „halt“, „das“ doppelt und „ne?“ am Ende"
+  zuRechts: "-"
+- botschaft: "kaenguru"
+  stufe: 2
+  text: "Du, das Känguru kommt später, glaub ich."
+  zuLinks: "die Anrede „Du,“ und das angehängte, verkürzte „glaub ich“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "kaenguru"
+  stufe: 3
+  text: "Das Känguru kommt heute halt etwas später."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "kaenguru"
+  stufe: 4
+  text: "Das Känguru wird heute später ankommen, weil es noch bei der Post wartet."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „weil“, das Verb im Nebensatz steht am Ende"
+- botschaft: "kaenguru"
+  stufe: 5
+  text: "Da das Känguru noch am Schalter der Post warten muss, ist mit seiner Ankunft erst am Nachmittag zu rechnen."
+  zuLinks: "-"
+  zuRechts: "ein langer Satz mit „Da“ und das Nomen „Ankunft“ statt „ankommen“"
+- botschaft: "bus"
+  stufe: 1
+  text: "Der Bus, der Bus, der kommt heut nich, echt jetzt!"
+  zuLinks: "die Wiederholung, „heut“ und „nich“ und der Ausruf „echt jetzt“"
+  zuRechts: "-"
+- botschaft: "bus"
+  stufe: 2
+  text: "Der Bus kommt heut nicht, weißt du?"
+  zuLinks: "„heut“ ist verkürzt und „weißt du?“ hängt am Ende"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "bus"
+  stufe: 3
+  text: "Der Bus fällt heut leider aus."
+  zuLinks: "„heut“ ist verkürzt"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "bus"
+  stufe: 4
+  text: "Der Bus fällt heute aus, weil die Hauptstraße gesperrt ist."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „weil“"
+- botschaft: "bus"
+  stufe: 5
+  text: "Wegen einer Sperrung der Hauptstraße entfällt am heutigen Tag die Fahrt der Linie 7."
+  zuLinks: "-"
+  zuRechts: "die Nomen „Sperrung“ und „Fahrt“ statt ganzer Sätze mit Verben"
+- botschaft: "rad"
+  stufe: 1
+  text: "Mein Rad, also, das hat voll den Platten, ey."
+  zuLinks: "„also“ und „ey“, das Subjekt doppelt und „voll den Platten“"
+  zuRechts: "-"
+- botschaft: "rad"
+  stufe: 2
+  text: "Du, mein Rad hat ’nen Platten."
+  zuLinks: "die Anrede „Du,“ und das verkürzte „’nen“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "rad"
+  stufe: 3
+  text: "Mein Fahrrad hat halt einen Platten."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "rad"
+  stufe: 4
+  text: "Weil an meinem Fahrrad der Hinterreifen platt ist, komme ich zu Fuß."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „Weil“ und das genaue Wort „Hinterreifen“"
+- botschaft: "rad"
+  stufe: 5
+  text: "Da eine Beschädigung am Hinterreifen meines Fahrrads vorliegt, werde ich den Weg zu Fuß zurücklegen."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „Da“ und das Nomen „Beschädigung“ statt „kaputt sein“"
+- botschaft: "katze"
+  stufe: 1
+  text: "Guck mal! Da, die Katze, die sitzt, die sitzt auf’m Schrank!"
+  zuLinks: "der Ausruf, die Wiederholung und „auf’m“"
+  zuRechts: "-"
+- botschaft: "katze"
+  stufe: 2
+  text: "Guck mal, die Katze sitzt auf’m Schrank."
+  zuLinks: "„Guck mal“ und das zusammengezogene „auf’m“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "katze"
+  stufe: 3
+  text: "Die Katze sitzt halt auf dem Schrank."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "katze"
+  stufe: 4
+  text: "Die Katze sitzt auf dem Schrank, weil sie von dort den Wellensittich beobachten will."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „weil“"
+- botschaft: "katze"
+  stufe: 5
+  text: "Vom Schrank aus, den sie mit einem einzigen Sprung erreicht hat, widmet die Katze dem Wellensittich ihre ganze Aufmerksamkeit."
+  zuLinks: "-"
+  zuRechts: "ein Nebensatz mit „den“ mitten im Satz und das Nomen „Aufmerksamkeit“ statt „aufpassen“"
+- botschaft: "ausflug"
+  stufe: 1
+  text: "Ausflug? Nee, äh, der ist, der ist abgesagt, wegen Regen und so."
+  zuLinks: "„Nee“, „äh“, die Wiederholung und „und so“"
+  zuRechts: "-"
+- botschaft: "ausflug"
+  stufe: 2
+  text: "Der Ausflug ist abgesagt, wegen dem Regen halt."
+  zuLinks: "„wegen dem“ und das Füllwort „halt“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "ausflug"
+  stufe: 3
+  text: "Der Ausflug ist halt abgesagt, es regnet zu stark."
+  zuLinks: "das Füllwort „halt“"
+  zuRechts: "ganze Sätze"
+- botschaft: "ausflug"
+  stufe: 4
+  text: "Der Ausflug findet nicht statt, weil für den ganzen Tag starker Regen angesagt ist."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „weil“"
+- botschaft: "ausflug"
+  stufe: 5
+  text: "Aufgrund der angekündigten starken Regenfälle sieht sich die Klassenleitung zu einer Absage des Ausflugs gezwungen."
+  zuLinks: "-"
+  zuRechts: "die Nomen „Regenfälle“ und „Absage“ statt „regnen“ und „absagen“"
+- botschaft: "pudding"
+  stufe: 1
+  text: "Öh, der Pudding, der wackelt, wackelt voll komisch, siehste?"
+  zuLinks: "„Öh“, die Wiederholung, „voll“ und „siehste?“"
+  zuRechts: "-"
+- botschaft: "pudding"
+  stufe: 2
+  text: "Siehste, der Pudding wackelt voll komisch."
+  zuLinks: "„Siehste“ und „voll komisch“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "pudding"
+  stufe: 3
+  text: "Der Pudding wackelt irgendwie komisch."
+  zuLinks: "das ungenaue „irgendwie“"
+  zuRechts: "ein ganzer Satz"
+- botschaft: "pudding"
+  stufe: 4
+  text: "Der Pudding wackelt seltsam, obwohl niemand den Tisch berührt."
+  zuLinks: "-"
+  zuRechts: "ein Satzgefüge mit „obwohl“"
+- botschaft: "pudding"
+  stufe: 5
+  text: "Obwohl niemand den Tisch oder die Schüssel berührt, gerät der Pudding in eine merkwürdige, gleichmäßige Bewegung."
+  zuLinks: "-"
+  zuRechts: "ein langer Satz mit „Obwohl“ und das Nomen „Bewegung“ statt „sich bewegen“"
+- botschaft: kaenguru
+  stufe: 5
+  text: Die Ankunft des Kängurus verzögert sich.
+  zuLinks: "-"
+  zuRechts: das Nomen „Ankunft“ statt „ankommen“
+- botschaft: bus
+  stufe: 5
+  text: Die Linie 7 entfällt wegen einer Sperrung.
+  zuLinks: "-"
+  zuRechts: das Nomen „Sperrung“ und das Amtswort „entfällt“
+- botschaft: rad
+  stufe: 5
+  text: Mein Fahrrad weist eine Reifenbeschädigung auf.
+  zuLinks: "-"
+  zuRechts: das Nomen „Reifenbeschädigung“ und „weist auf“

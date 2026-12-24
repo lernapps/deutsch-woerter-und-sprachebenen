@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Redewendungen
+summary: Bilder in der Sprache verstehen und passend benutzen.
+pages: [woertlich-uebertragen, sprichwort]
+selfAssessment:
+  pages:
+    - exercises:
+        - /redewendungen/woertlich-uebertragen/#bedeutung
+        - /redewendungen/woertlich-uebertragen/#situation
+    - exercises:
+        - /redewendungen/sprichwort/#bedeutung-sprichwort
+        - /redewendungen/sprichwort/#welche-sprichwoerter

@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Synonym, Gegenwort, Oberbegriff"
+description: "Wörter mit gleicher, gegenteiliger oder übergeordneter Bedeutung unterscheiden."
+competencies: ["wortfeld-und-synonyme"]
+scope: |
+  Ein Synonym bedeutet fast dasselbe (fröhlich, heiter), ein Gegenwort das Gegenteil (fröhlich, traurig). Ein
+  Oberbegriff fasst mehrere Dinge zusammen (Tier), ein Unterbegriff ist eine Art davon (Dackel). Teile eines Dings
+  (Ast beim Baum) sind keine Unterbegriffe.
+blocks:
+  - type: section
+    id: einstieg
+    title: "Gleich oder gegen?"
+    blocks:
+      - type: single-choice
+        id: einstieg-tausch
+        text: „Der Hund ist groß.“ Welches Wort kehrt den Sinn um?
+        options:
+          - text: riesig
+            correct: false
+            info: Riesig heißt sehr groß, der Sinn bleibt ähnlich.
+          - text: braun
+            correct: false
+            info: Braun sagt etwas über die Farbe.
+          - text: klein
+            correct: true
+            info: Das Gegenteil von groß.
+        explanation: Wörter können ähnlich, gegenteilig oder ohne Verbindung sein.
+  - type: section
+    id: erklaerung
+    title: "Vier Verbindungen"
+    blocks:
+      - type: definition
+        term: "Synonym"
+        explanation: "Ein Wort, das fast dasselbe bedeutet."
+      - type: definition
+        term: "Gegenwort"
+        explanation: "Ein Wort, das das Gegenteil bedeutet."
+      - type: definition
+        term: "Oberbegriff"
+        explanation: "Ein Sammelname für mehrere Arten, zum Beispiel „Tier“."
+      - type: definition
+        term: "Unterbegriff"
+        explanation: "Eine Art davon, zum Beispiel „Dackel“."
+      - type: table
+        caption: "Wie Wörter zusammenhängen"
+        header: ["Verbindung", "Probe", "Beispiel"]
+        rows:
+          - ["**Synonym**", "Man kann tauschen, der Sinn bleibt fast gleich.", "mutig und tapfer"]
+          - ["**Gegenwort**", "Es sagt das Gegenteil.", "mutig und feige"]
+          - ["**Oberbegriff**", "Jeder Dackel ist ein Hund.", "Hund zu Dackel"]
+          - ["**Unterbegriff**", "Eine Art davon.", "Dackel zu Hund"]
+      - type: text
+        text: |
+          Zum gleichen **Thema** zu gehören reicht nicht: „Leine“ gehört zum Hund, ist aber weder Synonym noch Art.
+          Ein **Teil** ist keine Art: Der Ast ist ein Teil vom Baum, die Eiche ist eine Art Baum.
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Der Held ist **mutig**.“ Setz „tapfer“ ein: Der Sinn bleibt. Setz „feige“ ein: Der Sinn kehrt sich um."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff: eine Art davon."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: synonym
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [synonym, gegenwort, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["gegenwort", "keine", "keine", "gegenwort", "keine", "keine"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: vue-component
+        id: ober
+        component: Wortnetz
+        props:
+          modus: verbinden
+          verbindungen: [oberbegriff, unterbegriff, keine]
+          arten: { data: verbindungsarten }
+          netze: { data: wortschatz }
+          texte: { data: meldungen }
+        examples:
+          accepted:
+            - answer: ["unterbegriff", "unterbegriff", "oberbegriff", "keine", "keine", "keine"]
+              seed: 1
+          rejected:
+            - answer: []
+      - type: matching
+        id: paare
+        text: "Wie hängen die Wörter zusammen?"
+        pairs:
+          - left: "leise und laut"
+            right: "Gegenwörter"
+          - left: "anfangen und beginnen"
+            right: "Synonyme"
+          - left: "Obst zu Apfel"
+            right: "Oberbegriff zu Unterbegriff"
+          - left: "Lenker zu Fahrrad"
+            right: "Teil zum Ganzen"
+        explanation: "Der Lenker ist ein Teil, keine Art von Fahrrad."
+      - type: single-choice
+        id: ersatz
+        text: "Welches Wort kann in „Sie ist froh.“ an die Stelle von „froh“ treten, ohne den Sinn zu ändern?"
+        options:
+          - text: "vergnügt"
+            correct: true
+            info: "Fast die gleiche Bedeutung."
+          - text: "fleißig"
+            correct: false
+            info: "Fleißig sagt, wie jemand arbeitet."
+          - text: "traurig"
+            correct: false
+            info: "Das ist das Gegenwort."
+        explanation: "Die Probe ist der Tausch im Satz."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: wortstern
+        task: "Such dir ein Nomen oder Adjektiv und schreib auf: bei einem Adjektiv ein Synonym und ein Gegenwort, bei einem Nomen einen Oberbegriff und einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst."
+        points:
+          - text: "Jede Verbindung hast du mit ihrem Namen genannt."
+            source: /wortfeld/synonym-gegenwort/#erklaerung
+          - text: "Jede Verbindung besteht ihre Probe."
+            source: /wortfeld/synonym-gegenwort/#erklaerung
+          - text: "Der Satz klingt nach dem Tausch noch richtig."
+            source: /wortfeld/synonym-gegenwort/#erklaerung
+        solution: |
+          „schnell“: Synonym „flink“, Gegenwort „langsam“. Satz: „Die flinke Katze fängt die Maus.“ statt „Die schnelle Katze …“.

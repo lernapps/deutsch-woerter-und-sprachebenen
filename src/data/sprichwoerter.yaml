@@ -1,0 +1,105 @@
+# Sprichwörter: in DWDS oder Wiktionary belegt, Bedeutungen in eigenen Worten.
+- {
+    "wendung": "Morgenstund hat Gold im Mund.",
+    "richtig": "Wer früh anfängt, schafft viel.",
+    "a": "Am Morgen soll man die Zähne putzen.",
+    "b": "Gold findet man am besten früh.",
+    "c": "Wer früh anfängt, schafft viel.",
+    "d": "Wer lange schläft, ist klug.",
+    "f1": "Am Morgen soll man die Zähne putzen.",
+    "w1": "So wörtlich ist es nicht gemeint.",
+    "f2": "Gold findet man am besten früh.",
+    "w2": "So wörtlich ist es nicht gemeint.",
+    "f3": "Wer lange schläft, ist klug.",
+    "w3": "Das Sprichwort lobt das frühe Aufstehen, nicht das lange Schlafen.",
+  }
+- {
+    "wendung": "Übung macht den Meister.",
+    "richtig": "Wer etwas oft übt, wird darin gut.",
+    "a": "Nur ein Meister darf üben.",
+    "b": "Wer etwas oft übt, wird darin gut.",
+    "c": "Ein Meister muss nie mehr üben.",
+    "d": "Wer übt, macht keinen Fehler.",
+    "f1": "Nur ein Meister darf üben.",
+    "w1": "Es ist umgekehrt: Durch Üben wird man gut.",
+    "f2": "Ein Meister muss nie mehr üben.",
+    "w2": "Davon sagt das Sprichwort nichts.",
+    "f3": "Wer übt, macht keinen Fehler.",
+    "w3": "Beim Üben macht man Fehler und wird mit der Zeit besser.",
+  }
+- {
+    "wendung": "Lügen haben kurze Beine.",
+    "richtig": "Eine Lüge kommt bald heraus.",
+    "a": "Eine Lüge kommt bald heraus.",
+    "b": "Wer lügt, ist klein.",
+    "c": "Lügner können nicht schnell laufen.",
+    "d": "Kurze Lügen sind erlaubt.",
+    "f1": "Wer lügt, ist klein.",
+    "w1": "So wörtlich ist es nicht gemeint.",
+    "f2": "Lügner können nicht schnell laufen.",
+    "w2": "So wörtlich ist es nicht gemeint.",
+    "f3": "Kurze Lügen sind erlaubt.",
+    "w3": "Das Sprichwort warnt vor dem Lügen.",
+  }
+- {
+    "wendung": "Aller Anfang ist schwer.",
+    "richtig": "Etwas Neues fällt am Anfang nicht leicht.",
+    "a": "Man soll gar nicht erst anfangen.",
+    "b": "Am Ende wird alles schwerer.",
+    "c": "Wer anfängt, hat schon gewonnen.",
+    "d": "Etwas Neues fällt am Anfang nicht leicht.",
+    "f1": "Man soll gar nicht erst anfangen.",
+    "w1": "Das Sprichwort macht Mut: Die Mühe am Anfang ist normal.",
+    "f2": "Am Ende wird alles schwerer.",
+    "w2": "Es geht um den Anfang.",
+    "f3": "Wer anfängt, hat schon gewonnen.",
+    "w3": "Vom Gewinnen ist nicht die Rede.",
+  }
+- wendung: Ohne Fleiß kein Preis.
+  richtig: Wer etwas erreichen will, muss sich anstrengen.
+  a: Wer etwas erreichen will, muss sich anstrengen.
+  b: Fleißige Leute bezahlen im Laden weniger.
+  c: Einen Preis bekommt man auch durch bloßes Warten.
+  d: Wer zu viel arbeitet, verliert am Ende alles.
+  f1: Fleißige Leute bezahlen im Laden weniger.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Einen Preis bekommt man auch durch bloßes Warten.
+  w2: "Das Sprichwort sagt das Gegenteil: Ohne Mühe bekommt man nichts."
+  f3: Wer zu viel arbeitet, verliert am Ende alles.
+  w3: Vom Verlieren ist nicht die Rede.
+- wendung: Wer anderen eine Grube gräbt, fällt selbst hinein.
+  richtig: Wer anderen schaden will, schadet oft sich selbst.
+  a: Beim Graben im Garten soll man vorsichtig sein.
+  b: Wer anderen schaden will, schadet oft sich selbst.
+  c: Wer anderen hilft, bekommt auch selbst Hilfe.
+  d: Gemeinsam schafft man jede schwere Arbeit.
+  f1: Beim Graben im Garten soll man vorsichtig sein.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Wer anderen hilft, bekommt auch selbst Hilfe.
+  w2: Es geht um Schaden, nicht um Hilfe.
+  f3: Gemeinsam schafft man jede schwere Arbeit.
+  w3: Vom Zusammenarbeiten ist nicht die Rede.
+- wendung: Der Apfel fällt nicht weit vom Stamm.
+  richtig: Kinder sind ihren Eltern oft ähnlich.
+  a: Reifes Obst soll man rasch aufsammeln.
+  b: Kinder sollen nie weit von zu Hause weggehen.
+  c: Kinder sind ihren Eltern oft ähnlich.
+  d: Jeder macht einmal einen kleinen Fehler.
+  f1: Reifes Obst soll man rasch aufsammeln.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Kinder sollen nie weit von zu Hause weggehen.
+  w2: Es geht nicht um den Ort, sondern um Ähnlichkeit.
+  f3: Jeder macht einmal einen kleinen Fehler.
+  w3: Von Fehlern ist nicht die Rede.
+- wendung: Reden ist Silber, Schweigen ist Gold.
+  richtig: Manchmal ist es klüger, nichts zu sagen.
+  a: Wer viel redet, verdient damit viel Geld.
+  b: Man soll immer sofort seine Meinung sagen.
+  c: Schmuck aus Gold ist schöner als der aus Silber.
+  d: Manchmal ist es klüger, nichts zu sagen.
+  f1: Wer viel redet, verdient damit viel Geld.
+  w1: So wörtlich ist es nicht gemeint.
+  f2: Man soll immer sofort seine Meinung sagen.
+  w2: Das Sprichwort lobt das Schweigen, nicht das sofortige Reden.
+  f3: Schmuck aus Gold ist schöner als der aus Silber.
+  w3: So wörtlich ist es nicht gemeint.

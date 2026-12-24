@@ -1,0 +1,130 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sätze und falsche Freunde"
+description: "Die Stellung des Verbs in mehreren Sprachen vergleichen und Wörter erkennen, die nur gleich aussehen."
+competencies: ["sprachen-vergleichen"]
+scope: |
+  Sprachen bauen Sätze verschieden. Deutsch setzt das Verb im Aussagesatz an die zweite Stelle, Englisch stellt meist
+  das Subjekt vor das Verb, Türkisch stellt das Verb ans Ende. Falsche Freunde sind Wörter, die wie deutsche Wörter
+  aussehen, aber etwas anderes bedeuten, zum Beispiel englisch „gift“ (Geschenk) und „become“ (werden).
+blocks:
+  - type: section
+    id: einstieg
+    title: "Wo steht das Verb?"
+    blocks:
+      - type: vue-component
+        id: verb
+        component: Sprachvergleich
+        props:
+          gruppe: verb
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer: { "auswahl": ["0:1", "1:2", "2:2"] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+  - type: section
+    id: erklaerung
+    title: "Satzbau und falsche Freunde"
+    blocks:
+      - type: table
+        caption: "Derselbe Satz in drei Sprachen"
+        header: ["Sprache", "Satz", "Wo steht das Verb?"]
+        rows:
+          - ["Deutsch", "Gestern **spielte** ich Fußball.", "an zweiter Stelle"]
+          - ["Englisch", "Yesterday I **played** football.", "nach „I“ (wer etwas tut)"]
+          - ["Türkisch", "Dün futbol **oynadım**.", "am Ende"]
+      - type: text
+        text: |
+          Das **Subjekt** sagt, wer etwas tut, hier „ich“. Im Deutschen darf auch etwas anderes vorn stehen. Dann folgt trotzdem das Verb, und erst danach
+          kommt „ich“. Im Türkischen steckt „ich“ im Verb: „oynadım“ heißt „ich spielte“.
+      - type: definition
+        term: "Falscher Freund"
+        explanation: "Ein Wort, das wie ein deutsches Wort aussieht, aber etwas anderes bedeutet."
+      - type: table
+        caption: "Aufgepasst"
+        header: ["Englisch", "bedeutet", "nicht"]
+        rows:
+          - ["gift", "Geschenk", "Gift"]
+          - ["become", "werden", "bekommen"]
+          - ["brave", "mutig", "brav"]
+          - ["chef", "Koch, Köchin", "Chef"]
+          - ["map", "Landkarte", "Mappe"]
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täuschen."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: vue-component
+        id: stellung
+        component: Sprachvergleich
+        props:
+          gruppe: stellung
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer:
+                {
+                  "auswahl":
+                    [
+                      "Nach „Gestern“ folgt im Deutschen sofort das Verb, im Englischen erst „I“; im Türkischen steht es am Ende.",
+                    ],
+                }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+      - type: vue-component
+        id: freunde
+        component: Sprachvergleich
+        props:
+          gruppe: freunde
+          aufgaben: { data: sprachen }
+          texte: { data: sprachen-texte }
+        examples:
+          accepted:
+            - answer: { "auswahl": ["Mein Onkel ist Koch."] }
+              seed: 1
+          rejected:
+            - answer: { auswahl: [] }
+      - type: ordering
+        id: satz-bauen-de
+        text: "Bau den deutschen Satz. Fang mit „Am Montag“ an."
+        items: ["Am Montag", "kauft", "mein Vater", "frisches Brot"]
+        explanation: "Das Verb „kauft“ steht an zweiter Stelle, danach kommt das Subjekt."
+      - type: single-choice
+        id: tuerkisch-satz
+        text: Türkisch „Ayşe ekmek alır.“ heißt Wort für Wort „Ayşe Brot kauft“. Wie stehen die Wörter im deutschen Satz?
+        options:
+          - text: Ayşe Brot kauft.
+            correct: false
+            info: So steht es im Türkischen. In einem deutschen Satz, der etwas mitteilt (Aussagesatz), steht das Verb an zweiter Stelle.
+          - text: Ayşe kauft Brot.
+            correct: true
+            info: "Richtig: Das Verb rückt an die zweite Stelle."
+          - text: Kauft Ayşe Brot.
+            correct: false
+            info: Mit dem Verb ganz vorn klingt es wie eine Frage.
+        explanation: Jede Sprache hat ihre eigene Stellung des Verbs.
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: meine-sprache
+        task: "Wie heißt das Wort in einer Sprache, die du kennst? Nimm „Nacht“, „Milch“ oder ein eigenes Wort. Schreib auch einen kurzen Satz mit dem Wort in dieser Sprache, darunter Wort für Wort auf Deutsch, und sag, wo das Verb steht. Du kennst keine andere Sprache? Dann nimm Englisch oder eine Sprache von dieser Seite."
+        points:
+          - text: "Du hast das Wort und den Namen der Sprache genannt."
+            source: /sprachen/saetze-und-freunde/#erklaerung
+          - text: "Unter deinem Satz steht Wort für Wort, was er auf Deutsch heißt."
+            source: /sprachen/saetze-und-freunde/#erklaerung
+          - text: "Du sagst, wo das Verb steht: wie im Deutschen oder anders."
+            source: /sprachen/saetze-und-freunde/#erklaerung
+        solution: |
+          Englisch, „milk“: „Today I drink milk.“ Wort für Wort: heute ich trinke Milch. Das Verb steht nach „ich“,
+          anders als im Deutschen: „Heute trinke ich Milch.“

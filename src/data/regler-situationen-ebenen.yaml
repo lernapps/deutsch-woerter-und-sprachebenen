@@ -1,0 +1,18 @@
+# K-13, Erweiterung: Situationen für den Modus fassung. Sie legen die Zielstufe fest. botschaften: nur diese
+# Botschaften passen inhaltlich (ohne Angabe: alle).
+- text: "Du rufst es deiner besten Freundin auf dem Pausenhof zu."
+  stufe: 1
+- text: "Du schreibst es in einem Brief an die Schulleitung."
+  stufe: 3
+  botschaften: "wasser pflanze sieg"
+- text: "Es steht in einem Sachbuch über Naturwissenschaften."
+  stufe: 5
+  botschaften: "wasser pflanze eis"
+- text: "Du erklärst es einem Kind, das noch nicht lesen kann."
+  stufe: 3
+  botschaften: "wasser pflanze sieg eis"
+- text: "Du schickst es deinem besten Freund als Sprachnachricht."
+  stufe: 1
+- text: "Es steht in einem Fachtext für Erwachsene."
+  stufe: 5
+  botschaften: "wasser pflanze eis"

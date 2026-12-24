@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Wörtlich oder übertragen?"
+description: "Erkennen, was eine Redewendung wirklich meint, und sie zu einer Situation wählen."
+competencies: ["redewendungen"]
+scope: |
+  Eine Redewendung ist eine feste Wortgruppe, die etwas anderes meint, als die einzelnen Wörter sagen, zum Beispiel
+  „Tomaten auf den Augen haben“ (etwas nicht sehen), „auf dem Schlauch stehen“ (etwas nicht verstehen), „Schwein haben“
+  (Glück haben).
+blocks:
+  - type: section
+    id: einstieg
+    title: "Tomaten im Gesicht?"
+    blocks:
+      - type: figure
+        image: images/tomaten-auf-den-augen.svg
+        alt: "Ein Gesicht, auf dessen Augen zwei rote Tomaten liegen."
+        caption: "So sähe es wörtlich aus"
+        source: "eigene Zeichnung"
+        licence: CC0-1.0
+      - type: single-choice
+        id: einstieg-tomaten
+        text: "„Du hast wohl Tomaten auf den Augen!“ Was meint die Person?"
+        options:
+          - text: "Du sollst dein Gesicht waschen."
+            correct: false
+            info: "Niemand hat wirklich Gemüse im Gesicht."
+          - text: "Du übersiehst etwas, das gut zu sehen ist."
+            correct: true
+            info: "Richtig: So ist es gemeint."
+          - text: "Du hast rote Augen vom Lesen."
+            correct: false
+            info: "Die Farbe der Tomaten ist hier nicht gemeint."
+        explanation: "Die Wörter malen ein Bild, gemeint ist etwas anderes."
+  - type: section
+    id: erklaerung
+    title: "Zwei Arten, etwas zu verstehen"
+    blocks:
+      - type: definition
+        term: "Redewendung"
+        explanation: "Eine feste Wortgruppe mit übertragener Bedeutung: Man meint etwas anderes, als die Wörter sagen."
+      - type: table
+        caption: "Wörtlich und übertragen"
+        header: ["Redewendung", "Bild → gemeint"]
+        rows:
+          - - die Daumen drücken
+            - auf die Daumen pressen → Glück wünschen
+          - - Schwein haben
+            - ein Tier besitzen → Glück haben
+          - - den Faden verlieren
+            - ein Garn verlegen → nicht weiterwissen
+      - type: text
+        text: |
+          Wie „Bank“ zwei Bedeutungen hat, so kann man eine Wortgruppe wörtlich und übertragen verstehen.
+          Kennst du eine Redewendung nicht, hilft dir oft die **Situation**: Was passiert gerade? Was passt dazu?
+          Die Wörter einer Redewendung sind **fest**. Man sagt „die Daumen drücken“, nicht „die Finger pressen“.
+      - type: example
+        title: "Beispiel"
+        blocks:
+          - type: text
+            text: "„Beim Test stand ich auf dem Schlauch.“ Es gab keinen Schlauch. Gemeint ist: Ich habe die Aufgabe nicht verstanden."
+      - type: note
+        title: "Merke"
+        blocks:
+          - type: text
+            text: "Frag dich: Kann das hier wirklich passiert sein? Wenn nicht, ist es vermutlich übertragen gemeint."
+  - type: section
+    id: uebung
+    title: "Übung"
+    blocks:
+      - type: generated
+        id: bedeutung
+        given:
+          r: { pick: 1, from: { data: redewendungen } }
+        task: { text: "Was bedeutet „{{r.wendung}}“?" }
+        answer: { value: "r.richtig", compare: { choice: "[r.a, r.b, r.c, r.d]" } }
+        mistakes:
+          - { value: "r.f1", message: "{{r.w1}}" }
+          - { value: "r.f2", message: "{{r.w2}}" }
+          - { value: "r.f3", message: "{{r.w3}}" }
+        examples:
+          accepted: ["r.richtig"]
+          rejected: ["r.f1"]
+      - type: generated
+        id: situation
+        given:
+          r: { pick: 1, from: { data: redewendung-situationen } }
+        task: { text: "{{r.wendung}} Welche Redewendung passt dazu?" }
+        answer: { value: "r.richtig", compare: { choice: "[r.a, r.b, r.c, r.d]" } }
+        mistakes:
+          - { value: "r.f1", message: "{{r.w1}}" }
+          - { value: "r.f2", message: "{{r.w2}}" }
+          - { value: "r.f3", message: "{{r.w3}}" }
+        examples:
+          accepted: ["r.richtig"]
+          rejected: ["r.f1"]
+      - type: multiple-choice
+        id: woertlich-oder-nicht
+        text: "In welchen Sätzen ist es wörtlich gemeint?"
+        options:
+          - text: "„Der Bauer hat ein Schwein im Stall.“"
+            correct: true
+            info: "Hier gibt es wirklich ein Tier."
+          - text: "„Da hast du aber Schwein gehabt!“"
+            correct: false
+            info: "Gemeint ist: Glück gehabt."
+          - text: "„Beim Nähen habe ich den Faden verloren, er liegt unter dem Tisch.“"
+            correct: true
+            info: "Der Faden liegt wirklich dort."
+          - text: "„Mitten in der Erklärung habe ich den Faden verloren.“"
+            correct: false
+            info: "Beim Erklären gibt es keinen Faden."
+        explanation: "Die Situation entscheidet."
+  - type: section
+    id: offen
+    title: "Jetzt du"
+    blocks:
+      - type: open-task
+        id: bild-und-meinung
+        task: "Wähl eine Redewendung. Beschreib zuerst das Bild, das die Wörter malen, und dann, was wirklich gemeint ist. Schreib dazu einen Satz, in dem sie passt."
+        points:
+          - text: "Du beschreibst das wörtliche Bild."
+            source: /redewendungen/woertlich-uebertragen/#erklaerung
+          - text: "Du sagst die übertragene Bedeutung in eigenen Worten."
+            source: /redewendungen/woertlich-uebertragen/#erklaerung
+          - text: "Dein Satz zeigt eine Situation, in der die Redewendung passt, und die Wörter stehen in der festen Form."
+            source: /redewendungen/woertlich-uebertragen/#erklaerung
+        solution: |
+          „Die Katze im Sack kaufen.“ Bild: Jemand kauft einen Sack, darin eine Katze. Gemeint: etwas kaufen, ohne es
+          zu prüfen. Satz: „Ich bestelle das Zelt nicht ohne Bilder, sonst kaufe ich die Katze im Sack.“

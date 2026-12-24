@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: deutsch/sprache
+title: Wörter und Sprachebenen
+intro: |
+  Wörter hängen zusammen, und Sätze klingen verschieden. Hier lernst du, wie ein Wort mit anderen Wörtern verbunden
+  ist. Und du hörst, ob ein Satz gesprochen oder geschrieben, alltäglich oder gebildet klingt.
+languages: [de]
+chapters: [wortfeld, bedeutungen, redewendungen, sprachen, muendlich, ebenen]
+scope:
+  text: |
+    Die App übt, wie Wörter miteinander verbunden sind (Wortfeld, Synonym, Gegenwort, Ober- und Unterbegriff,
+    mehrere Bedeutungen, Redewendungen), wie sich Sprachen vergleichen lassen und woran man gesprochene und
+    geschriebene Sprache, Alltagssprache, Standardsprache und Bildungssprache erkennt.
+  out:
+    - Wortfamilie, Wortstamm und Ableitung
+    - Herkunft von Wörtern und Bedeutungswandel
+    - Dialekt, Fachsprache und Jugendsprache
+tutor:
+  rules: |
+    Die App fragt nach Merkmalen, die man an einer Äußerung zeigen kann. Hilf dem Kind, das Merkmal selbst zu finden,
+    statt den Platz auf dem Regler zu verraten.
