@@ -366,7 +366,7 @@
             [
               { "wort": "Banken", "grund": "„Banken“ sind Häuser für Geld." },
               { "wort": "Bank", "grund": "Vor dem Wort steht „zwei“, du brauchst die Mehrzahl." },
-              { "wort": "Bänken", "grund": "So sagt man nur nach Wörtern wie „auf den Bänken“." },
+              { "wort": "Bänken", "grund": "„Bänken“ steht nur nach Wörtern wie „auf den“ oder „mit den“." },
             ],
         },
         {
@@ -386,7 +386,7 @@
             [
               { "wort": "Der", "grund": "„der Kiefer“ ist der Knochen im Mund. Ein Knochen wächst nicht im Garten." },
               { "wort": "Das", "grund": "„Kiefer“ ist nie sächlich." },
-              { "wort": "Den", "grund": "Am Satzanfang steht hier das Subjekt, nicht „den“." },
+              { "wort": "Den", "grund": "Frag „Wer oder was?“: Die Antwort beginnt nicht mit „den“." },
             ],
         },
         {
@@ -396,7 +396,7 @@
             [
               { "wort": "Die", "grund": "„die Kiefer“ ist der Baum." },
               { "wort": "Das", "grund": "„Kiefer“ ist nie sächlich." },
-              { "wort": "Den", "grund": "Wer tut weh? Dafür passt „den“ nicht." },
+              { "wort": "Den", "grund": "Was tut weh? Die Antwort beginnt nicht mit „den“." },
             ],
         },
         {

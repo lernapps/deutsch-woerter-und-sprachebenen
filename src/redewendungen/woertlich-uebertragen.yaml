@@ -40,11 +40,14 @@ blocks:
         explanation: "Eine feste Wortgruppe mit übertragener Bedeutung: Man meint etwas anderes, als die Wörter sagen."
       - type: table
         caption: "Wörtlich und übertragen"
-        header: ["Redewendung", "wörtlich (das Bild)", "übertragen (gemeint)"]
+        header: ["Redewendung", "Bild → gemeint"]
         rows:
-          - ["die Daumen drücken", "auf die Daumen pressen", "Glück wünschen"]
-          - ["Schwein haben", "ein Tier besitzen", "Glück haben"]
-          - ["den Faden verlieren", "ein Garn verlegen", "nicht mehr weiterwissen"]
+          - - die Daumen drücken
+            - auf die Daumen pressen → Glück wünschen
+          - - Schwein haben
+            - ein Tier besitzen → Glück haben
+          - - den Faden verlieren
+            - ein Garn verlegen → nicht weiterwissen
       - type: text
         text: |
           Wie „Bank“ zwei Bedeutungen hat, so kann man eine Wortgruppe wörtlich und übertragen verstehen.

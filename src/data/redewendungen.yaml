@@ -29,10 +29,10 @@
   }
 - {
     wendung: ins Fettnäpfchen treten,
-    richtig: etwas Unpassendes sagen und jemanden verärgern,
+    richtig: etwas Unpassendes sagen oder tun und jemanden verärgern,
     a: sich beim Essen mit Fett die Schuhe verschmutzen,
     b: bei jemandem heimlich etwas vom Teller naschen,
-    c: etwas Unpassendes sagen und jemanden verärgern,
+    c: etwas Unpassendes sagen oder tun und jemanden verärgern,
     d: einen Streit zwischen zwei Freunden schlichten und beenden,
     f1: sich beim Essen mit Fett die Schuhe verschmutzen,
     w1: So wörtlich ist es nicht gemeint.,
@@ -132,7 +132,7 @@
   f1: jemanden hochheben und tragen
   w1: So wörtlich ist es nicht gemeint.
   f2: jemanden liebevoll trösten
-  w2: Trösten ist nicht gemeint. Man führt jemanden an der Nase herum.
+  w2: Trösten ist nicht gemeint. Man macht einen Scherz mit ihm.
   f3: jemandem bei der Arbeit helfen
   w3: Es geht nicht um Hilfe, sondern um einen Scherz.
 - wendung: Hals über Kopf

@@ -131,8 +131,8 @@ blocks:
           - left: "deutsch „das Buch“"
             right: "sächlich"
           - left: "türkisch „ay“"
-            right: "am Wort nicht zu sehen"
-        explanation: "Schau auf den Artikel. Türkisch hat keinen, an dem du das Genus sehen kannst."
+            right: "hat kein Genus"
+        explanation: "Schau auf den Artikel. Türkische Nomen haben kein Genus."
   - type: section
     id: offen
     title: "Jetzt du"

@@ -311,7 +311,8 @@ export function stufenName(props: Pick<ReglerProps, "texte">, paar: Polpaar, stu
 function zug(props: ReglerProps, paar: Polpaar, f: Fassung, nachLinks: boolean): string {
   const merkmale = nachLinks ? f.zuLinks : f.zuRechts;
   const pol = nachLinks ? paar.links : paar.rechts;
-  if (merkmale === "-") return meldung(props, "ohne-merkmal", { text: f.text, pol });
+  if (merkmale === "-")
+    return meldung(props, "ohne-merkmal", { text: f.text, pol, gegenpol: nachLinks ? paar.rechts : paar.links });
   return meldung(props, "zieht", { text: f.text, pol, merkmale });
 }
 

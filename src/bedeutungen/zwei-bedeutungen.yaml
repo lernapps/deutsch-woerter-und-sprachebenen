@@ -89,7 +89,7 @@ blocks:
             from:
               data: bedeutungssaetze
         task:
-          text: „{{r.wendung}}“ Welches Wort verrät, welche Bedeutung gemeint ist?
+          text: „{{r.wendung}}“ Welches Wort verrät, welche Bedeutung von „{{r.wort}}“ gemeint ist?
         answer:
           value: r.richtig
           compare:

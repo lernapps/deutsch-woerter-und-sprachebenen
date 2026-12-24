@@ -24,13 +24,6 @@
   }
 - { botschaft: gehen, stufe: 5, text: "rennen", zuLinks: "-", zuRechts: "es heißt, so schnell zu laufen, wie man kann" }
 - { botschaft: fahren, stufe: 1, text: "zockeln", zuLinks: "es heißt, langsam dahinzufahren", zuRechts: "-" }
-- {
-    botschaft: fahren,
-    stufe: 2,
-    text: "tuckern",
-    zuLinks: "es heißt, gemächlich mit knatterndem Motor zu fahren",
-    zuRechts: "-",
-  }
 - { botschaft: fahren, stufe: 3, text: "fahren", zuLinks: "-", zuRechts: "-" }
 - {
     botschaft: fahren,
@@ -39,3 +32,4 @@
     zuLinks: "-",
     zuRechts: "es heißt, mit viel zu hoher Geschwindigkeit zu fahren",
   }
+- { botschaft: fahren, stufe: 4, text: "zügig fahren", zuLinks: "-", zuRechts: "„zügig“ heißt flott und ohne Trödeln" }

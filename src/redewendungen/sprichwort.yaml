@@ -33,11 +33,16 @@ blocks:
         explanation: "Ein ganzer, fester Satz mit einem Rat oder einer Erfahrung."
       - type: table
         caption: "So unterscheidest du sie"
-        header: ["Merkmal", "Redewendung", "Sprichwort"]
+        header:
+          - Merkmal
+          - Redewendung / Sprichwort
         rows:
-          - ["Form", "Teil eines Satzes", "ganzer Satz"]
-          - ["ändert sich?", "Person und Zeit passen sich an", "bleibt fast immer gleich"]
-          - ["Zweck", "etwas bildhaft sagen", "Rat oder Erfahrung weitergeben"]
+          - - Form
+            - Teil eines Satzes / ganzer Satz
+          - - ändert sich?
+            - passt sich an / bleibt fast gleich
+          - - Zweck
+            - bildhaft sagen / Rat geben
       - type: text
         text: |
           Probe: Kannst du „ich“, „du“ oder „gestern“ einsetzen? „Du **drückst** mir die Daumen.“ Das ist eine

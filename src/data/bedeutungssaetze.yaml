@@ -12,6 +12,7 @@
     "w2": "„Meine“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "auf",
     "w3": "„auf“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Bank,
   }
 - {
     "wendung": "Mein Bruder bringt sein Erspartes zur Bank.",
@@ -26,34 +27,37 @@
     "w2": "„bringt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "Mein",
     "w3": "„Mein“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Bank,
   }
 - {
     "wendung": "Der König lebt mit dreißig Dienern im Schloss.",
     "richtig": "König",
-    "a": "lebt",
+    "a": "mit",
     "b": "dreißig",
     "c": "König",
     "d": "Der",
-    "f1": "lebt",
-    "w1": "„lebt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    "f1": "mit",
+    "w1": "„mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f2": "dreißig",
     "w2": "„dreißig“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "Der",
     "w3": "„Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Schloss,
   }
 - {
     "wendung": "Der Schlüssel steckt noch im Schloss.",
     "richtig": "Schlüssel",
-    "a": "steckt",
+    "a": "im",
     "b": "noch",
     "c": "Der",
     "d": "Schlüssel",
-    "f1": "steckt",
-    "w1": "„steckt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    "f1": "Der",
+    "w1": "„Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f2": "noch",
     "w2": "„noch“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
-    "f3": "Der",
-    "w3": "„Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    "f3": "im",
+    "w3": "„im“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    "wort": "Schloss",
   }
 - {
     "wendung": "Die Maus knabbert nachts an unserem Käse.",
@@ -68,6 +72,7 @@
     "w2": "„unserem“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "Die",
     "w3": "„Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Maus,
   }
 - {
     "wendung": "Mit der Maus klickt Emil auf das Bild.",
@@ -82,6 +87,7 @@
     "w2": "„Bild“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "Mit",
     "w3": "„Mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Maus,
   }
 - {
     "wendung": "Die Birne in der Lampe ist durchgebrannt.",
@@ -96,6 +102,7 @@
     "w2": "„ist“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "in",
     "w3": "„in“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Birne,
   }
 - {
     "wendung": "Diese Birne schmeckt süß und saftig.",
@@ -110,4 +117,5 @@
     "w2": "„und“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
     "f3": "Birne",
     "w3": "„Birne“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt.",
+    wort: Birne,
   }

@@ -17,7 +17,7 @@
 - id: "zieht"
   text: "Schau auf „{text}“: {merkmale}. Das zieht ein Stück zu „{pol}“."
 - id: "ohne-merkmal"
-  text: "Schau auf „{text}“: Nichts darin klingt besonders nach „{pol}“."
+  text: "Schau auf „{text}“: Darin fehlt ein deutliches Merkmal für „{gegenpol}“ und auch für „{pol}“."
 - id: "gesucht-anders"
   text: "Gesucht ist eine andere Stufe."
 - id: "reihe"
