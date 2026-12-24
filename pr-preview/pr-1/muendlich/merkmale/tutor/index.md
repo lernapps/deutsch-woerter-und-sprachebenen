@@ -82,7 +82,7 @@ Die fünf Stufen:
 - 2 | ganzer Satz, aber zwei Dinge wie beim Reden
 - 3 | ganzer Satz mit einem kleinen Zeichen vom Reden
 - 4 | ganze Sätze mit „weil“ oder „obwohl“, nichts vom Reden
-- 5 geschrieben | langer Satz mit Nomen statt Verben („die Ankunft“ statt „ankommen“) oder Fachwörtern
+- 5 geschrieben | Nomen statt Verben („die Ankunft“ statt „ankommen“) oder Fachwörter, auch in kurzen Sätzen
 
 **Beispiel: Beispiel**
 

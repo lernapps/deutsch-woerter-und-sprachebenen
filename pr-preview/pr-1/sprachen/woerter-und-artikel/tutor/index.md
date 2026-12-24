@@ -186,8 +186,8 @@ Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache s
 
 - Aufgabe: Ordne jedem Nomen das Genus zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: französisch „la lune“ – weiblich; italienisch „il latte“ – männlich; deutsch „das Buch“ – sächlich; türkisch „ay“ – am Wort nicht zu sehen
-- Erklärung: Schau auf den Artikel. Türkisch hat keinen, an dem du das Genus sehen kannst.
+- Lösung: französisch „la lune“ – weiblich; italienisch „il latte“ – männlich; deutsch „das Buch“ – sächlich; türkisch „ay“ – hat kein Genus
+- Erklärung: Schau auf den Artikel. Türkische Nomen haben kein Genus.
 - Link: [../?via=tutor#artikel-zuordnen](../?via=tutor#artikel-zuordnen)
 
 ### Aufgabe eigene-reihe

@@ -187,7 +187,7 @@ Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.</p>
 </ul>
 <h3>Aufgabe signalwort</h3>
 <ul>
-<li>Aufgabe: „„{r.wendung}“ Welches Wort verrät, welche Bedeutung gemeint ist?“</li>
+<li>Aufgabe: „„{r.wendung}“ Welches Wort verrät, welche Bedeutung von „{r.wort}“ gemeint ist?“</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Typische Fehler und was die App sagt:<ul>
 <li>F1: „{r.w1}“</li>
@@ -198,15 +198,15 @@ Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.</p>
 <li>Link zu Nummer n: <code>../?signalwort=n&amp;via=tutor#signalwort</code></li>
 <li>Aufgaben nach Nummer: die Werte für <code>{…}</code>, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.</li>
 </ul>
-<pre><code>Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Die Maus knabbert nachts an unserem Käse. | „nachts“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „unserem“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | knabbert; nachts; unserem; Die | knabbert | nachts | unserem | Die
-2 | Mit der Maus klickt Emil auf das Bild. | „Emil“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Bild“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Emil; klickt; Bild; Mit | klickt | Emil | Bild | Mit
-3 | Meine Oma setzt sich im Park auf die Bank. | „Oma“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Meine“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „auf“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Park; Oma; Meine; auf | Park | Oma | Meine | auf
-4 | Der König lebt mit dreißig Dienern im Schloss. | „lebt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „dreißig“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | lebt; dreißig; König; Der | König | lebt | dreißig | Der
-5 | Mein Bruder bringt sein Erspartes zur Bank. | „Bruder“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „bringt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mein“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Bruder; Erspartes; bringt; Mein | Erspartes | Bruder | bringt | Mein
-6 | Der Schlüssel steckt noch im Schloss. | „steckt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „noch“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | steckt; noch; Der; Schlüssel | Schlüssel | steckt | noch | Der
-7 | Diese Birne schmeckt süß und saftig. | „Diese“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „und“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Birne“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Diese; und; Birne; schmeckt | schmeckt | Diese | und | Birne
-8 | Die Birne in der Lampe ist durchgebrannt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „ist“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „in“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Die; ist; Lampe; in | Lampe | Die | ist | in
+<pre><code>Nr. | r.wendung | r.wort | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
+1 | Die Maus knabbert nachts an unserem Käse. | Maus | „nachts“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „unserem“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | knabbert; nachts; unserem; Die | knabbert | nachts | unserem | Die
+2 | Mit der Maus klickt Emil auf das Bild. | Maus | „Emil“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Bild“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Emil; klickt; Bild; Mit | klickt | Emil | Bild | Mit
+3 | Meine Oma setzt sich im Park auf die Bank. | Bank | „Oma“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Meine“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „auf“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Park; Oma; Meine; auf | Park | Oma | Meine | auf
+4 | Der König lebt mit dreißig Dienern im Schloss. | Schloss | „mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „dreißig“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | mit; dreißig; König; Der | König | mit | dreißig | Der
+5 | Mein Bruder bringt sein Erspartes zur Bank. | Bank | „Bruder“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „bringt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mein“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Bruder; Erspartes; bringt; Mein | Erspartes | Bruder | bringt | Mein
+6 | Der Schlüssel steckt noch im Schloss. | Schloss | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „noch“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „im“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | im; noch; Der; Schlüssel | Schlüssel | Der | noch | im
+7 | Diese Birne schmeckt süß und saftig. | Birne | „Diese“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „und“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Birne“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Diese; und; Birne; schmeckt | schmeckt | Diese | und | Birne
+8 | Die Birne in der Lampe ist durchgebrannt. | Birne | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „ist“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „in“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Die; ist; Lampe; in | Lampe | Die | ist | in
 </code></pre>
 <h3>Aufgabe schloss-satz</h3>
 <ul>
