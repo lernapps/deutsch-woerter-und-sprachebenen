@@ -76,6 +76,13 @@ gesprochener Sprache und Bildungssprache noch ohne eigene Zweitquelle.
 
 **Offen:** Wortfeld-Verbindung im Wortnetz (K-14, offener Punkt 3).
 
+**Prüfungen am Ende von Code:** Kind (Klasse 5-6) und Fach, je ein eigener Prüfer über alle Seiten, danach ein
+Fable-Prüfer und eine Nachprüfung der geänderten Seiten. Behoben: unter anderem vertretbare zweite Antworten,
+strittige Wörter, Rückmeldungen ohne Grund, Länge als Lösungshinweis, breite Tabellen. Offen: Netze markieren nicht
+jedes falsche Wort einzeln; einige Aufgaben bleiben durch Ausschließen lösbar; im Sprachvergleich gibt es kein freies
+Feld (stattdessen offene Aufgabe am Seitenende); manche Aufgabenpools sind klein. Nicht geprüft: Tastatur und
+Vorleseprogramm, dunkle Darstellung.
+
 ## Explore
 
 <!--
@@ -227,11 +234,11 @@ Jede Seite hat mindestens vier Übungen, davon höchstens drei Viertel Auswahlfr
 - [x] Kapitel redewendungen: zwei Seiten, jede Wendung an DWDS oder Duden geprüft.
 - [x] Prüfer: Kind der Klasse 5-6 und fachlich, dann Fable-Prüfer (Nachtrag 4); Funde beheben, in den PR schreiben.
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
