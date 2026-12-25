@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Wie man redet, wie man schreibt"
 description: "Die Merkmale gesprochener und geschriebener Sprache erkennen und Äußerungen auf Stufen von 1 bis 5 einordnen."
 competencies: ["muendlich-und-schriftlich"]
@@ -8,14 +9,17 @@ scope: |
   Geschrieben heißt: ganze Sätze, kein Wort ohne Grund doppelt, genaue Wörter und längere Satzgefüge mit „weil“ oder „da“.
   Es zählt, wie der Satz gebaut ist, nicht, ob er auf Papier steht. Dazwischen liegen Stufen.
 blocks:
+  - type: text
+    text: |
+      Du hast Sätze in verschiedenen Sprachen verglichen. Auch im Deutschen klingen Sätze verschieden, je nachdem, ob man
+      sie redet oder schreibt. Das brauchst du, wenn eine Zeitung abdruckt, was du gesagt hast, oder wenn du an deine
+      Lehrerin schreibst.
   - type: section
     id: einstieg
     title: "Zwei Nachrichten"
     blocks:
       - type: text
         text: |
-          Zwei Nachrichten sagen dasselbe.
-
           **A:** „Äh, der Hamster, der ist, ne, der ist weg.“
 
           **B:** „Der Hamster ist weggelaufen.“
@@ -25,38 +29,30 @@ blocks:
         options:
           - text: "A handelt von einem Haustier."
             correct: false
-            info: "Worum es geht, ändert nichts am Klang. Über einen Hamster kann man reden und schreiben."
+            info: "Worum es geht, ändert nichts am Klang."
           - text: "A hat mehr Wörter als B."
             correct: false
             info: "Auch beim Schreiben gibt es lange Sätze. Schau, welche Wörter A länger machen."
           - text: "In A stehen „äh“ und „ne“, und „der ist“ kommt doppelt."
             correct: true
             info: "Richtig. So stockt ein Satz, wenn man ihn beim Reden erst baut."
-        explanation: "Beim Reden baut man den Satz, während man spricht. Deshalb stockt er und wiederholt sich."
+        explanation: "Beim Reden baut man den Satz, während man spricht."
   - type: section
     id: erklaerung
     title: "Die Merkmale"
     blocks:
-      - type: text
-        text: |
-          Wie klingt ein Satz? Das siehst du an **Merkmalen**: Dingen, die du im Satz zeigen kannst. Eine **Äußerung** ist, was jemand sagt oder schreibt.
-
-          Füllwörter sind Wörter ohne Information wie „äh“, „halt“ und „also“. Ein Anhängsel ist ein Zusatz wie „ne?“. Ein **Satzgefüge** hat einen Hauptsatz (er kann allein stehen) und einen Nebensatz. Im Nebensatz steht das Verb am Ende: „Er bleibt hier, weil es **regnet**.“
       - type: definition
         term: "Gesprochene Sprache"
         explanation: "So redet man: Man baut den Satz, während man spricht."
       - type: definition
         term: "Geschriebene Sprache"
         explanation: "So schreibt man: Man hat Zeit, den Satz zu planen."
-      - type: table
-        caption: "Woran erkennst du es?"
-        header: ["gesprochen", "geschrieben"]
-        rows:
-          - ["Füllwörter, Anhängsel", "keine Füllwörter"]
-          - ["Sätze brechen ab, Wörter doppelt", "ganze Sätze"]
-          - ["verkürzte Wörter: heut, ’nen", "vollständige Wörter"]
-          - ["ungenaue Wörter: Dings, so", "genaue Wörter: nennen die Sache"]
-          - ["kurze Sätze hintereinander", "Satzgefüge mit weil, da, obwohl"]
+      - type: text
+        text: |
+          A stockt, weil Sprechen keine Zeit zum Planen lässt. Das siehst du an **Merkmalen**: an Füllwörtern wie „äh“ und
+          „halt“, an Anhängseln wie „ne?“, an doppelten Wörtern, verkürzten Wörtern („heut“) und ungenauen („Dings“). B hat
+          nichts davon. Geschriebene Sätze sind oft ein **Satzgefüge**: ein Hauptsatz und ein Nebensatz, in dem das Verb am
+          Ende steht („weil es **regnet**“). Zwischen beiden liegen Stufen:
       - type: table
         caption: "Die fünf Stufen"
         header: ["Stufe", "So sieht es aus"]
@@ -65,20 +61,9 @@ blocks:
           - ["2", "ganzer Satz, aber zwei Dinge wie beim Reden"]
           - ["3", "ganzer Satz mit einem kleinen Zeichen vom Reden"]
           - ["4", "ganze Sätze mit „weil“ oder „obwohl“, nichts vom Reden"]
-          - [
-              "5 geschrieben",
-              "Nomen statt Verben („die Ankunft“ statt „ankommen“) oder Fachwörter, auch in kurzen Sätzen",
-            ]
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "„Ich komm heut nich, äh, weil, also, mein Rad ist kaputt.“ Du findest Füllwörter, „komm“ ohne -e und nach „weil“ das Verb nicht am Ende. Stufe 1."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Es zählt, wie der Satz gebaut ist. Auch eine Nachricht im Handy kann wie geredet klingen, obwohl du sie tippst."
+          - ["5 geschrieben", "Nomen statt Verben („Ankunft“ statt „ankommen“) oder Fachwörter"]
+      - type: text
+        text: "**Merke: Es zählt, wie der Satz gebaut ist.**"
   - type: section
     id: uebung
     title: "Übung"
@@ -132,23 +117,41 @@ blocks:
               seed: 1
           rejected:
             - answer: { werte: [-1] }
+      - type: single-choice
+        id: warum-geschrieben
+        text: "Warum klingt „Da der Bus ausfällt, komme ich später.“ wie geschrieben?"
+        options:
+          - text: "Es ist ein ganzer, geplanter Satz mit „Da“, ohne Füllwörter."
+            correct: true
+            info: "Das Verb im Nebensatz steht am Ende, nichts stockt."
+          - text: "Er ist sehr kurz, und kurze Sätze sind immer geschrieben."
+            correct: false
+            info: "Kurz sein kann auch ein Zuruf."
+          - text: "Er handelt von einem Bus, also von etwas Offiziellem."
+            correct: false
+            info: "Das Thema entscheidet nicht."
+        explanation: "Auf den Bau kommt es an."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Emil für die Schülerzeitung"
     blocks:
       - type: open-task
         id: umschreiben
-        task: "Schreib diesen Satz so um, wie man ihn in einem Bericht liest (Stufe 4): „Also, der Hamster, der ist, äh, weg, ne, weil der Käfig, der war halt offen.“"
+        task: |
+          Die Schülerzeitung hat Emil nach seiner AG gefragt und aufgeschrieben, was er sagte: „**Also, die AG, die ist
+          halt, äh, mega, ne, weil, da baut man so Dinger, Roboter.**“ Die Redaktion bittet dich, das druckfertig zu
+          machen. Schreib den Satz neu (Stufe 4) und erkläre Emil in einem Satz, was du geändert hast.
         points:
-          - text: "Keine Füllwörter wie „also“, „äh“, „halt“ oder „ne“."
+          - text: "„Also“, „halt“, „äh“ und „ne“ sind gestrichen."
             source: /muendlich/merkmale/#erklaerung
-          - text: "„der Hamster“ steht nur einmal, nicht „der Hamster, der“."
+          - text: "„die AG“ steht nur einmal, nicht „die AG, die“."
             source: /muendlich/merkmale/#erklaerung
-          - text: "Ein Satzgefüge mit „weil“ oder „da“, das Verb steht im Nebensatz am Ende."
+          - text: "Statt „so Dinger“ steht das genaue Wort „Roboter“."
             source: /muendlich/merkmale/#erklaerung
-          - text: "Ganze Sätze mit Punkt."
+          - text: "Im Nebensatz mit „weil“ steht das Verb am Ende: „weil man dort Roboter baut“."
             source: /muendlich/merkmale/#erklaerung
         solution: |
-          „Der Hamster lief weg, weil der Käfig offen stand.“
+          „Die AG ist toll, weil man dort Roboter baut.“
 
-          Auch richtig: „Da der Käfig offen war, lief der Hamster weg.“
+          „Emil, ich habe die Füllwörter gestrichen, ‚die AG‘ nur einmal genommen, ‚Dinger‘ durch ‚Roboter‘ ersetzt und das
+          Verb ans Ende des ‚weil‘-Satzes gestellt.“

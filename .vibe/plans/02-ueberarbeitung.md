@@ -149,7 +149,7 @@ page, which a link. -->
 - [x] Kapitel bedeutungen: zwei Seiten.
 - [x] Kapitel redewendungen: zwei Seiten.
 - [x] Kapitel sprachen: zwei Seiten.
-- [ ] Kapitel muendlich: zwei Seiten.
+- [x] Kapitel muendlich: zwei Seiten.
 - [ ] Kapitel ebenen: zwei Seiten, Startseitentext in app.yaml.
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
