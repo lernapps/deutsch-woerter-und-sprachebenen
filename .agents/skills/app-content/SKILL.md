@@ -28,9 +28,18 @@ Reihenfolge in `app.yaml` (nach `requires`): wortfeld, bedeutungen, redewendunge
 
 ## Content structure
 
-Eine Seite: Abschnitte `einstieg` (kleine Aufgabe zuerst), `erklaerung` (Prinzip, Beispiel, Gegenbeispiel, typischer
-Fehler), `uebung` (leicht nach schwer), `offen` (offene Aufgabe mit Checkliste und Musterlösung). Jede Seite: höchstens
-350 Wörter Text, mindestens vier Übungen, eine feste Frage als Pflichtübung, `scope`.
+Aufbau jeder Seite (Nachtrag 7 der Epic-Regeln, Vorbild Kapitel „Wandel“ in deutsch-sprache-und-wirkung):
+
+1. Erster Textblock ohne Abschnitt: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben des Kindes, wozu
+   es das lernt. Nie „Hier lernst du …“.
+2. `einstieg`: ein Fund (Sätze, Nachricht, Bild) und eine Aufgabe, an der das Kind selbst etwas bemerkt.
+3. `erklaerung`: eine zusammenhängende Erklärung im Fließtext, die diesen Fund erklärt, höchstens ein Merksatz. Keine
+   zweite Box mit demselben Inhalt. `definition` nur für ein neues Fachwort, Tabelle nur, wenn sie das Material ist.
+4. `uebung`: begründen und anwenden (warum, was stimmt, verbessern), keine Etiketten-Zuordnung, leicht nach schwer.
+5. `offen`: echte Lage mit Adressat und abgedrucktem Material, verlangt mehr als die Übungen davor. Checkliste mit 3
+   bis 4 Punkten, die den Inhalt an diesem Material nennen (nicht die Form); Musterlösung erfüllt genau diese Punkte.
+
+Jede Seite: höchstens 350 Wörter Text, mindestens vier Übungen, eine feste Frage als Pflichtübung, `scope`.
 
 ## Terminology
 
@@ -53,7 +62,8 @@ das dem Kind.
   Meldung, die Stelle der richtigen wechselt.
 - Regler, Ergänzungen: Situationen nennen mit `botschaften`, welche Botschaften passen; im Wortfeld nennt die Frage
   das Feld; bei `nah` kommen die Meldungen `nah-2` und `nah-4` aus `regler-texte.yaml`.
-- Offene Aufgabe (`open-task`): eigener Satz oder eigene Fassung, Checkliste, Musterlösung.
+- Offene Aufgabe (`open-task`): siehe Aufbau Punkt 5. Eine eigene Sprache oder Familie abzufragen ist immer freiwillig
+  und nie Teil der Checkliste.
 - Feste Fragen: richtige Option wechselt die Stelle; gleiche Zahl Optionen; Ablenker aus demselben Satz oder Wort.
 
 ## Figures
@@ -72,6 +82,8 @@ Ordner mit `chapter.yaml` und Seiten anlegen, in `src/app.yaml` unter `chapters`
 `src/data/wortschatz.yaml` oder Botschaften in der Regler-Datei ergänzen, `npx --no -- lernapps check`, committen.
 
 ## Rules learned from mistakes
+
+- Eine Erklärung oder Tabelle darf den Beispielsatz einer Übung nicht vorwegnehmen.
 
 - Wortnetze und Lückensätze: kein strittiges Wort (etwa „stolpern“ als Fortbewegung), Fremde eindeutig fremd.
 - Kein Ablenker darf auch richtig sein; jede Rückmeldung nennt einen Grund, der stimmt.

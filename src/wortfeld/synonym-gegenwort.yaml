@@ -48,11 +48,8 @@ blocks:
         term: "Gegenwort"
         explanation: "Ein Wort, das das Gegenteil bedeutet."
       - type: definition
-        term: "Oberbegriff"
-        explanation: "Ein Sammelname für mehrere Arten, zum Beispiel „Tier“."
-      - type: definition
-        term: "Unterbegriff"
-        explanation: "Eine Art davon, zum Beispiel „Dackel“."
+        term: "Oberbegriff und Unterbegriff"
+        explanation: "Der Oberbegriff ist ein Sammelname („Tier“), der Unterbegriff eine Art davon („Dackel“)."
       - type: text
         text: |
           Tausch A war ein **Synonym**, Tausch B ein **Gegenwort**, Tausch C ein **Oberbegriff**. Oberbegriff und
