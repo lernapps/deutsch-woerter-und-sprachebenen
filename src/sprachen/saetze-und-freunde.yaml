@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Sätze und falsche Freunde"
 description: "Die Stellung des Verbs in mehreren Sprachen vergleichen und Wörter erkennen, die nur gleich aussehen."
 competencies: ["sprachen-vergleichen"]
@@ -7,6 +8,10 @@ scope: |
   das Subjekt vor das Verb, Türkisch stellt das Verb ans Ende. Falsche Freunde sind Wörter, die wie deutsche Wörter
   aussehen, aber etwas anderes bedeuten, zum Beispiel englisch „gift“ (Geschenk) und „become“ (werden).
 blocks:
+  - type: text
+    text: |
+      Nicht nur Wörter und Artikel unterscheiden sich, auch der Bau der Sätze. Das merkst du, wenn du eine Nachricht aus
+      einer anderen Sprache übersetzt: Übersetzt du Wort für Wort, klingt es schief oder bedeutet etwas anderes.
   - type: section
     id: einstieg
     title: "Wo steht das Verb?"
@@ -28,34 +33,30 @@ blocks:
     id: erklaerung
     title: "Satzbau und falsche Freunde"
     blocks:
-      - type: table
-        caption: "Derselbe Satz in drei Sprachen"
-        header: ["Sprache", "Satz", "Wo steht das Verb?"]
-        rows:
-          - ["Deutsch", "Gestern **spielte** ich Fußball.", "an zweiter Stelle"]
-          - ["Englisch", "Yesterday I **played** football.", "nach „I“ (wer etwas tut)"]
-          - ["Türkisch", "Dün futbol **oynadım**.", "am Ende"]
       - type: text
         text: |
-          Das **Subjekt** sagt, wer etwas tut, hier „ich“. Im Deutschen darf auch etwas anderes vorn stehen. Dann folgt trotzdem das Verb, und erst danach
-          kommt „ich“. Im Türkischen steckt „ich“ im Verb: „oynadım“ heißt „ich spielte“.
+          Im Deutschen steht das Verb im Aussagesatz an **zweiter Stelle**: „Jeden Tag **trinke** ich Milch.“ Steht etwas
+          anderes vorn als „ich“, rutscht „ich“ hinter das Verb. Im Englischen steht zuerst, wer handelt, dann das Verb:
+          „Every day **I drink** milk.“ Im Türkischen steht das Verb am Ende, und „ich“ steckt mit darin: „süt
+          **içerim**“, wörtlich „Milch trinke-ich“. Wer etwas tut, heißt **Subjekt**.
+
+          Auch einzelne Wörter führen in die Irre.
       - type: definition
         term: "Falscher Freund"
         explanation: "Ein Wort, das wie ein deutsches Wort aussieht, aber etwas anderes bedeutet."
       - type: table
-        caption: "Aufgepasst"
+        caption: "Englische Wörter, die nur deutsch aussehen"
         header: ["Englisch", "bedeutet", "nicht"]
         rows:
           - ["gift", "Geschenk", "Gift"]
           - ["become", "werden", "bekommen"]
-          - ["brave", "mutig", "brav"]
           - ["chef", "Koch, Köchin", "Chef"]
+          - ["brave", "mutig", "brav"]
           - ["map", "Landkarte", "Mappe"]
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Vergleiche immer den ganzen Satz. Ein Wort, das bekannt aussieht, kann dich täuschen."
+          - ["also", "auch", "also"]
+          - ["handy", "praktisch", "Handy"]
+      - type: text
+        text: "**Merke: Übersetze den ganzen Satz nach den Regeln der neuen Sprache, nicht Wort für Wort.**"
   - type: section
     id: uebung
     title: "Übung"
@@ -103,28 +104,34 @@ blocks:
         options:
           - text: Ayşe Brot kauft.
             correct: false
-            info: So steht es im Türkischen. In einem deutschen Satz, der etwas mitteilt (Aussagesatz), steht das Verb an zweiter Stelle.
-          - text: Ayşe kauft Brot.
-            correct: true
-            info: "Richtig: Das Verb rückt an die zweite Stelle."
+            info: So steht es im Türkischen. In einem deutschen Aussagesatz steht das Verb an zweiter Stelle.
           - text: Kauft Ayşe Brot.
             correct: false
             info: Mit dem Verb ganz vorn klingt es wie eine Frage.
+          - text: Ayşe kauft Brot.
+            correct: true
+            info: "Richtig: Das Verb rückt an die zweite Stelle."
         explanation: Jede Sprache hat ihre eigene Stellung des Verbs.
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Max übersetzt"
     blocks:
       - type: open-task
         id: meine-sprache
-        task: "Wie heißt das Wort in einer Sprache, die du kennst? Nimm „Nacht“, „Milch“ oder ein eigenes Wort. Schreib auch einen kurzen Satz mit dem Wort in dieser Sprache, darunter Wort für Wort auf Deutsch, und sag, wo das Verb steht. Du kennst keine andere Sprache? Dann nimm Englisch oder eine Sprache von dieser Seite."
+        task: |
+          Sam schreibt an Max: „**Yesterday I played football. I want to become a chef. I have a gift for you.**“ Max
+          übersetzt: „**Gestern ich spielte Fußball. Ich will einen Chef bekommen. Ich habe ein Gift für dich.**“
+          Verbessere Max und erkläre ihm, was schiefging.
+
+          Wenn du magst, schreib zusätzlich einen kurzen Satz in einer anderen Sprache, die du kennst, und sag, wo das
+          Verb steht. Das ist freiwillig.
         points:
-          - text: "Du hast das Wort und den Namen der Sprache genannt."
+          - text: "„Gestern spielte ich Fußball“: Das Verb steht an zweiter Stelle, „ich“ kommt danach."
             source: /sprachen/saetze-und-freunde/#erklaerung
-          - text: "Unter deinem Satz steht Wort für Wort, was er auf Deutsch heißt."
+          - text: "„become a chef“ heißt „Koch werden“: „become“ ist nicht „bekommen“ und „chef“ nicht „Chef“."
             source: /sprachen/saetze-und-freunde/#erklaerung
-          - text: "Du sagst, wo das Verb steht: wie im Deutschen oder anders."
+          - text: "„gift“ heißt „Geschenk“: „Ich habe ein Geschenk für dich.“"
             source: /sprachen/saetze-und-freunde/#erklaerung
         solution: |
-          Englisch, „milk“: „Today I drink milk.“ Wort für Wort: heute ich trinke Milch. Das Verb steht nach „ich“,
-          anders als im Deutschen: „Heute trinke ich Milch.“
+          „Gestern spielte ich Fußball. Ich will Koch werden. Ich habe ein Geschenk für dich.“ Im Deutschen kommt das Verb
+          an zweiter Stelle. ‚become‘ heißt werden, ‚chef‘ ist ein Koch, und ‚gift‘ ist ein Geschenk.

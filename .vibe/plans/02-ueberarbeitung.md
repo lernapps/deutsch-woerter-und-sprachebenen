@@ -148,7 +148,7 @@ page, which a link. -->
 - [x] Kapitel wortfeld: drei Seiten nach Nachtrag 7 umbauen.
 - [x] Kapitel bedeutungen: zwei Seiten.
 - [x] Kapitel redewendungen: zwei Seiten.
-- [ ] Kapitel sprachen: zwei Seiten.
+- [x] Kapitel sprachen: zwei Seiten.
 - [ ] Kapitel muendlich: zwei Seiten.
 - [ ] Kapitel ebenen: zwei Seiten, Startseitentext in app.yaml.
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
