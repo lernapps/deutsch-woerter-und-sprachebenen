@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Welche Fassung passt wohin?"
 description: "Zu einer Situation die passende Ebene erkennen: Pausenhof, Brief an die Schulleitung, Sachbuch."
 competencies: ["standard-und-bildungssprache"]
@@ -6,12 +7,14 @@ scope: |
   Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und für
   kleine Kinder Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt drei Ebenen. Welche die richtige ist, hängt davon ab, **wem** du schreibst und **was** er damit tun
+      soll. Bei einem Brief an Erwachsene, die dich nicht kennen, entscheidet das, ob sie dir helfen.
   - type: section
     id: einstieg
-    title: "Pausenhof und Brief"
+    title: "Ein Brief an die Schulleitung"
     blocks:
-      - type: text
-        text: "Du kennst jetzt drei Ebenen. Welche passt, hängt davon ab, **wo** und **zu wem** du sprichst."
       - type: single-choice
         id: brief
         text: "Du schreibst an die Schulleitung, weil die Turnhalle zu kalt ist. Welche Fassung passt?"
@@ -30,18 +33,14 @@ blocks:
     id: erklaerung
     title: "Wer hört zu?"
     blocks:
-      - type: table
-        caption: "Welche Ebene passt?"
-        header: ["Situation", "passt"]
-        rows:
-          - ["Pausenhof, unter Freunden", "Alltagssprache"]
-          - ["Brief an die Schulleitung, Erklärung für ein kleines Kind", "Standardsprache"]
-          - ["Sachbuch, Fachtext", "Bildungssprache"]
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Die gebildetste Fassung ist nicht immer die beste. Frag: Wer liest oder hört das, und was soll er verstehen?"
+      - type: text
+        text: |
+          Die Schulleitung soll rasch verstehen, was los ist, und etwas tun. Deshalb passt die Standardsprache: klar, ohne
+          „ey“ und ohne geschraubte Wörter. Auch ein kleines Kind versteht Standardsprache am besten. Unter Freunden ist
+          Alltagssprache richtig, denn dort kennt man sich. Im Sachbuch oder Fachtext steht Bildungssprache, weil man dort
+          sehr genau sein will.
+
+          **Merke: Die gebildetste Fassung ist nicht immer die beste. Frag, wer liest oder hört und was er verstehen soll.**
   - type: section
     id: uebung
     title: "Übung"
@@ -62,17 +61,20 @@ blocks:
               seed: 1
           rejected:
             - answer: { werte: [-1] }
-      - type: matching
+      - type: single-choice
         id: ebene-situation
-        text: "Ordne jeder Äußerung die Situation zu, in der sie am besten passt."
-        pairs:
-          - left: "„Boah, ich hab voll Hunger!“"
-            right: "auf dem Heimweg zur besten Freundin"
-          - left: "„Bitte bringen Sie das Essen um zwölf Uhr.“"
-            right: "bei einer Bestellung bei Fremden"
-          - left: "„Die Nahrungsaufnahme erfolgt durch den Mund.“"
-            right: "in einem Biologiebuch"
-        explanation: "Frag jedes Mal: Kennt man sich? Soll es genau sein wie im Fachbuch?"
+        text: "Ein Biologiebuch schreibt: „Die Nahrungsaufnahme erfolgt durch den Mund.“ Warum passt das dort?"
+        options:
+          - text: "Weil man im Sachbuch sehr genau und knapp sein will."
+            correct: true
+            info: "Die Form mit „Nahrungsaufnahme“ ist dicht und genau."
+          - text: "Weil Bücher immer lange Wörter brauchen."
+            correct: false
+            info: "Nicht die Länge zählt, sondern die Genauigkeit."
+          - text: "Weil man beim Essen so redet."
+            correct: false
+            info: "Beim Essen redet man locker: „Iss mit dem Mund zu!“"
+        explanation: "Frag, wo der Satz steht und wer ihn liest."
       - type: ordering
         id: ebenen-reihe
         text: "Ordne von Alltagssprache (oben) nach Bildungssprache (unten)."
@@ -81,25 +83,40 @@ blocks:
           - "„Das Gerät ist kaputt.“"
           - "„Das Gerät weist einen Defekt auf.“"
         explanation: "„Ding“ und „total“ sind locker, „weist einen Defekt auf“ ist Bildungssprache."
+      - type: single-choice
+        id: kind-erklaeren
+        text: "Deine kleine Schwester fragt, warum Eis schmilzt. Welche Antwort passt?"
+        options:
+          - text: "„Durch Wärmezufuhr erfolgt der Phasenübergang.“"
+            correct: false
+            info: "Zu dicht: Ein kleines Kind versteht das nicht."
+          - text: "„Weil es warm ist, wird das Eis zu Wasser.“"
+            correct: true
+            info: "Standardsprache, einfach und klar."
+          - text: "„Boah, das Teil geht halt kaputt, ey.“"
+            correct: false
+            info: "Locker und ungenau, es erklärt nichts."
+        explanation: "Wähl, was der Zuhörer verstehen kann."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Ein kaputtes Fenster"
     blocks:
       - type: open-task
         id: drei-fassungen
-        task: "Dein Fahrrad ist kaputt. Sag es dreimal: zum Freund auf dem Pausenhof, im Brief an den Hausmeister und wie in einem Sachbuch."
+        task: |
+          Im Klassenraum ist ein Fenster kaputt, es zieht. Schreib **eine** Nachricht an deinen besten Freund und **eine**
+          an die Hausmeisterin. Ein Mitschüler schlägt für die Hausmeisterin vor: „**Die defekte Verglasung bedingt eine
+          Kälteexposition.**“ Beurteile seinen Vorschlag.
         points:
-          - text: "Die erste Fassung ist locker und darf Umgangssprache haben."
-            source: /ebenen/drei-ebenen/#erklaerung
-          - text: "Die zweite steht in Standardsprache: ganze Sätze, keine Umgangssprache."
-            source: /ebenen/drei-ebenen/#erklaerung
-          - text: "Die dritte nutzt ein genaues Wort oder ein Nomen statt eines Verbs."
-            source: /ebenen/drei-ebenen/#erklaerung
-          - text: "Alle drei sagen dasselbe."
-            source: /ebenen/drei-ebenen/#erklaerung
+          - text: "Die Nachricht an den Freund darf locker sein, zum Beispiel mit „voll“ oder „ey“."
+            source: /ebenen/situation/#erklaerung
+          - text: "Die Nachricht an die Hausmeisterin ist Standardsprache und sagt, was kaputt ist und wo."
+            source: /ebenen/situation/#erklaerung
+          - text: "Der Vorschlag ist geschwollen: Die Hausmeisterin soll schnell verstehen und helfen, deshalb passt er nicht."
+            source: /ebenen/situation/#erklaerung
         solution: |
-          Freund: „Mein Rad ist voll im Eimer!“
+          Freund: „Ey, bei uns zieht's voll, das Fenster ist hin!“
 
-          Hausmeister: „Guten Tag, mein Fahrrad ist kaputt. Können Sie mir helfen?“
+          Hausmeisterin: „Guten Morgen, in Raum 12 ist ein Fenster kaputt, es zieht. Können Sie bitte helfen?“
 
-          Sachbuch: „Ein Defekt am Fahrrad verhindert die Weiterfahrt.“
+          Zum Vorschlag: „Er klingt geschwollen. Sie soll schnell verstehen, dass ein Fenster kaputt ist.“
