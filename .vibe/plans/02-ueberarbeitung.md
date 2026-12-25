@@ -158,7 +158,7 @@ page, which a link. -->
 - [x] (skipped: Lerner-Check läuft als nächster Schritt) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] Lerner-Check und Fach-Check über alle geänderten Seiten (ersetzt die versehentlich übersprungene Aufgabe); Funde beheben.
+- [x] Lerner-Check und Fach-Check über alle geänderten Seiten (ersetzt die versehentlich übersprungene Aufgabe); Funde beheben.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
