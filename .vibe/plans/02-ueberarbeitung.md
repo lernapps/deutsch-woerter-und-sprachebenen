@@ -147,7 +147,7 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel wortfeld: drei Seiten nach Nachtrag 7 umbauen.
 - [x] Kapitel bedeutungen: zwei Seiten.
-- [ ] Kapitel redewendungen: zwei Seiten.
+- [x] Kapitel redewendungen: zwei Seiten.
 - [ ] Kapitel sprachen: zwei Seiten.
 - [ ] Kapitel muendlich: zwei Seiten.
 - [ ] Kapitel ebenen: zwei Seiten, Startseitentext in app.yaml.
