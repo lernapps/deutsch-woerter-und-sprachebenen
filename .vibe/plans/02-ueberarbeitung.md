@@ -146,7 +146,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel wortfeld: drei Seiten nach Nachtrag 7 umbauen.
-- [ ] Kapitel bedeutungen: zwei Seiten.
+- [x] Kapitel bedeutungen: zwei Seiten.
 - [ ] Kapitel redewendungen: zwei Seiten.
 - [ ] Kapitel sprachen: zwei Seiten.
 - [ ] Kapitel muendlich: zwei Seiten.
