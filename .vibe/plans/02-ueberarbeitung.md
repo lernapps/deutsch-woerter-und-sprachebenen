@@ -137,15 +137,15 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] (skipped: Branch ueberarbeitung wie im Auftrag, schon angelegt) `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kapitel wortfeld: drei Seiten nach Nachtrag 7 umbauen.
+- [x] Kapitel wortfeld: drei Seiten nach Nachtrag 7 umbauen.
 - [ ] Kapitel bedeutungen: zwei Seiten.
 - [ ] Kapitel redewendungen: zwei Seiten.
 - [ ] Kapitel sprachen: zwei Seiten.

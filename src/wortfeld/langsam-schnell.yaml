@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Treffende Wörter wählen"
 description: "Wörter eines Wortfelds nach dem Tempo ordnen und das genau passende Wort in einen Satz setzen."
 competencies: ["wortfeld-und-synonyme"]
@@ -7,6 +8,11 @@ scope: |
   rennen so schnell wie möglich. Man ordnet sie zum Beispiel von langsam nach schnell und setzt in einen Satz das Wort,
   das zu den anderen Wörtern im Satz passt.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, welche Wörter in ein Wortfeld gehören. Aber darfst du einfach irgendeines nehmen? Wenn du erzählst,
+      warum du zu spät warst, macht es einen Unterschied, ob du „gerannt“ oder „getrödelt“ bist. Deine Zuhörer glauben
+      dir nur, wenn das Wort zu dem passt, was passiert ist.
   - type: section
     id: einstieg
     title: "Ein komischer Satz"
@@ -18,40 +24,28 @@ blocks:
           - text: "Feuerwehrleute gehen nie zu Fuß."
             correct: false
             info: "Sie gehen oft zu Fuß. Schau auf das Verb."
-          - text: "„schlendern“ heißt gemütlich gehen, bei einem Brand eilt es."
+          - text: "„schlendern“ heißt gemütlich gehen, aber bei einem Brand eilt es."
             correct: true
             info: "Richtig. Das Wort sagt, wie man geht."
-          - text: "Der Satz hat zu wenige Wörter."
+          - text: "„schlendern“ ist gar kein Wort für das Gehen."
             correct: false
-            info: "Er ist kurz, aber vollständig."
-        explanation: "Wörter eines Wortfelds unterscheiden sich. Deshalb passt nicht jedes in jeden Satz."
+            info: "Doch: Schlendern ist eine Art zu gehen."
+        explanation: "Die Wörter eines Wortfelds unterscheiden sich. Deshalb passt nicht jedes in jeden Satz."
   - type: section
     id: erklaerung
-    title: "Fein unterscheiden"
+    title: "Ordnen auf einem Regler"
     blocks:
       - type: text
         text: |
-          Ordnen geht mit vielen Wortfeldern. Hier siehst du es am Sprechen, von leise nach laut. Danach ordnest du
-          selbst: Wörter für das Gehen und das Fahren, von langsam nach schnell.
-      - type: table
-        caption: "Sprechen: oben leise, unten laut"
-        header: ["Wort", "Das bedeutet es"]
-        rows:
-          - ["flüstern", "ganz leise, ohne Stimme"]
-          - ["murmeln", "leise und undeutlich"]
-          - ["sagen", "das einfache Wort"]
-          - ["rufen", "laut, damit man es weit hört"]
-          - ["brüllen", "sehr laut, so laut man kann"]
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "„Der Bus ___ durch die Fußgängerzone.“ Er fährt im Schritttempo: **kriecht** passt, **rast** wäre gefährlich und falsch."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leise, gemütlich, schnell."
+          Im Feld „gehen“ stehen Wörter, die sich im **Tempo** unterscheiden. Du kannst sie auf einen **Regler** legen:
+          eine Leiste mit fünf Stufen zwischen zwei Gegensätzen, hier „langsam“ und „schnell“. „sich schleppen“ liegt ganz
+          links, denn man kommt nur mühsam voran. „rennen“ liegt ganz rechts. Andere Felder lassen sich anders ordnen,
+          das Sprechen zum Beispiel von leise nach laut: flüstern, sagen, brüllen.
+
+          Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemütlich“, „wie der Blitz“,
+          „auf Zehenspitzen“.
+
+          **Merke: Lies den ganzen Satz, bevor du ein Wort wählst.**
   - type: section
     id: uebung
     title: "Übung"
@@ -88,6 +82,20 @@ blocks:
               seed: 1
           rejected:
             - answer: { werte: [] }
+      - type: single-choice
+        id: gemuetlich-rasen
+        text: "Jonas schreibt: „Oma raste gemütlich zum Bäcker.“ Warum passt das nicht zusammen?"
+        options:
+          - text: "„rasen“ sagt, dass es sehr schnell geht, „gemütlich“ sagt das Gegenteil."
+            correct: true
+            info: "Zwei Wörter im selben Satz widersprechen sich."
+          - text: "„rasen“ darf man nur für Autos sagen, nicht für Menschen."
+            correct: false
+            info: "Auch Menschen können rasen, wenn sie sehr schnell laufen."
+          - text: "Ein Bäcker ist zu nah, um dorthin zu rasen."
+            correct: false
+            info: "Wie weit es ist, steht nicht im Satz."
+        explanation: "Ein Verb und ein anderes Wort im Satz dürfen sich nicht widersprechen."
       - type: vue-component
         id: einsetzen
         component: Wortnetz
@@ -106,17 +114,30 @@ blocks:
             - answer: []
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Der Wandertag in der Zeitung"
     blocks:
       - type: open-task
         id: schnecke-satz
-        task: "Schreib zwei Sätze über dasselbe Tier, das sich bewegt: einmal ganz langsam, einmal ganz schnell. Nimm verschiedene Wörter aus dem Wortfeld „Fortbewegung“."
+        task: |
+          Lea schreibt für die Schülerzeitung: „**Wir gingen durch den Wald. Später gingen wir den Berg hoch. Am Ende
+          gingen alle zum Bus.**“ Sie findet das langweilig. Ihre Notizen:
+
+          - Wald: tiefer Matsch, jeder Schritt war schwer.
+          - Berg: Alle waren erschöpft.
+          - Bus: Er hupte und wollte abfahren.
+
+          Schreib die drei Sätze neu, jedes Mal mit einem anderen Wort statt „gingen“. Erkläre Lea bei einem Satz, warum
+          dein Wort zur Notiz passt.
         points:
-          - text: "Jeder Satz hat ein eigenes Verb der Fortbewegung, nicht zweimal „gehen“ oder „laufen“."
+          - text: "Im Wald steht ein Wort für schwere Schritte, zum Beispiel „stapfen“, nicht „schlendern“."
             source: /wortfeld/langsam-schnell/#erklaerung
-          - text: "Das Verb passt zum Tempo des Satzes."
+          - text: "Am Berg steht ein langsames Wort für Müde, zum Beispiel „sich schleppen“, nicht „rennen“."
             source: /wortfeld/langsam-schnell/#erklaerung
-          - text: "Ein weiteres Wort im Satz zeigt das Tempo, zum Beispiel „gemütlich“ oder „wie der Blitz“."
+          - text: "Am Bus steht ein schnelles Wort wie „rennen“ oder „eilen“, weil der Bus abfahren wollte."
+            source: /wortfeld/langsam-schnell/#erklaerung
+          - text: "Deine Erklärung nennt etwas aus der Notiz, zum Beispiel den Matsch oder den hupenden Bus."
             source: /wortfeld/langsam-schnell/#erklaerung
         solution: |
-          „Der Dackel schlendert gemütlich durch den Garten.“ „Der Dackel rennt wie der Blitz zum Futternapf.“
+          „Wir stapften durch den Wald. Später schleppten wir uns den Berg hoch. Am Ende rannten alle zum Bus.“
+
+          Zum Wald: „stapfen“ passt, weil im tiefen Matsch jeder Schritt schwer war.

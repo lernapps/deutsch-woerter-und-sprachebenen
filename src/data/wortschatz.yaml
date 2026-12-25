@@ -68,7 +68,7 @@
   }
 - {
     "id": "sprechen",
-    "kern": { "wort": "sprechen", "art": "nomen" },
+    "kern": { "wort": "sprechen", "art": "verb" },
     "nachbarn":
       [
         { "wort": "flüstern", "art": "verb", "verbindungen": ["wortfeld"] },
@@ -127,7 +127,7 @@
   }
 - {
     "id": "sehen",
-    "kern": { "wort": "sehen", "art": "nomen" },
+    "kern": { "wort": "sehen", "art": "verb" },
     "nachbarn":
       [
         { "wort": "blicken", "art": "verb", "verbindungen": ["wortfeld"] },
