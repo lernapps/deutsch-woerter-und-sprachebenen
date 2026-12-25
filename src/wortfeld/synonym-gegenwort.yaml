@@ -57,9 +57,9 @@ blocks:
           Unterbegriff zu „Hund“. Die Probe dafür: „Jeder Dackel ist ein Hund.“
 
           Nicht alles, was zusammengehört, ist verbunden: „Leine“ gehört zum Hund, ist aber weder Synonym noch Art. Auch
-          ein Teil ist keine Art: Der Ast ist ein Teil vom Baum, die Eiche ist eine Art Baum.
+          ein Teil ist keine Art: Die Seite ist ein Teil vom Buch, der Comic ist eine Art Buch.
 
-          **Merke: Setz das neue Wort in den Satz und schau, was mit dem Sinn passiert.**
+          **Merke: Setz das neue Wort in den Satz und schau, was passiert. Nur ein Synonym lässt den Sinn gleich.**
   - type: section
     id: uebung
     title: "Übung"
@@ -129,18 +129,18 @@ blocks:
       - type: open-task
         id: wortstern
         task: |
-          Ole schreibt am Plakat für das Tierheim. Zuerst stand dort: „**Bello ist ein mutiger Dackel. Auch bei Gewitter
-          bleibt er ganz ruhig.**“ Dann hat er geändert: „**Bello ist ein feiger Hund. Auch bei Gewitter bleibt er ganz
-          ruhig.**“ Er fragt dich: „Klingt doch gleich, oder?“ Antworte ihm und schlag eine bessere Fassung vor, die
-          nicht „mutig“ benutzt.
+          Ole schreibt am Plakat für das Tierheim. Zuerst stand dort: „**Minka ist eine muntere Katze. Den ganzen Tag
+          springt sie durchs Zimmer.**“ Dann hat er geändert: „**Minka ist ein träges Tier. Den ganzen Tag springt sie
+          durchs Zimmer.**“ Er fragt dich: „Klingt doch gleich, oder?“ Antworte ihm und schlag eine bessere Fassung vor,
+          die nicht „munter“ benutzt.
         points:
-          - text: "„feige“ ist das Gegenwort zu „mutig“: Der Satz sagt jetzt das Gegenteil und passt nicht zum Gewittersatz."
+          - text: "„träge“ ist das Gegenwort zu „munter“: Der Satz sagt das Gegenteil und passt nicht zum Springen."
             source: /wortfeld/synonym-gegenwort/#erklaerung
-          - text: "„Hund“ ist der Oberbegriff zu „Dackel“: Der Satz bleibt wahr, verrät aber die Art nicht mehr."
+          - text: "„Tier“ ist der Oberbegriff zu „Katze“: Der Satz bleibt wahr, verrät aber weniger."
             source: /wortfeld/synonym-gegenwort/#erklaerung
-          - text: "Die bessere Fassung nimmt ein Synonym für „mutig“, zum Beispiel „tapfer“, und behält „Dackel“."
+          - text: "Die bessere Fassung nimmt ein Synonym wie „lebhaft“ und sagt wieder „Katze“."
             source: /wortfeld/synonym-gegenwort/#erklaerung
         solution: |
-          „Nein, Ole. ‚feige‘ ist das Gegenteil von ‚mutig‘, und dann passt das ruhige Verhalten bei Gewitter nicht mehr.
-          ‚Hund‘ stimmt zwar, aber niemand weiß, dass Bello ein Dackel ist. Besser: ‚Bello ist ein tapferer Dackel. Auch
-          bei Gewitter bleibt er ganz ruhig.‘“
+          „Nein, Ole. ‚träge‘ ist das Gegenteil von ‚munter‘, das passt nicht zum Springen. ‚Tier‘ stimmt zwar, aber
+          niemand weiß, dass Minka eine Katze ist. Besser: ‚Minka ist eine lebhafte Katze. Den ganzen Tag springt sie
+          durchs Zimmer.‘“

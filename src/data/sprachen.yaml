@@ -20,7 +20,7 @@
     "id": "milch",
     "gruppe": "aehnlich",
     "modus": "markieren",
-    "frage": "Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an.",
+    "frage": "Welche Wörter haben m und l wie das deutsche Wort „Milch“? Tippe alle an.",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Milch", "fest": "ja" },
@@ -213,7 +213,7 @@
     "id": "milch-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
+    "frage": "Tippe in jedem Satz das Verb an. Darunter steht Wort für Wort auf Deutsch, was der Satz heißt.",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch.", "ziel": ["trinke"] },
@@ -221,14 +221,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Every day I drink milk.",
-          "glosse": "jeden Tag ich … Milch",
+          "glosse": "jeden Tag ich trinke Milch",
           "ziel": ["drink"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Her gün süt içerim.",
-          "glosse": "jeden Tag Milch …",
+          "glosse": "jeden Tag Milch trinke-ich",
           "ziel": ["içerim"],
         },
       ],
@@ -238,7 +238,7 @@
     "id": "ball-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
+    "frage": "Tippe in jedem Satz das Verb an. Darunter steht Wort für Wort auf Deutsch, was der Satz heißt.",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Gestern spielte ich Fußball.", "ziel": ["spielte"] },
@@ -246,14 +246,14 @@
           "sprache": "Englisch",
           "code": "en",
           "worte": "Yesterday I played football.",
-          "glosse": "gestern ich … Fußball",
+          "glosse": "gestern ich spielte Fußball",
           "ziel": ["played"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Dün futbol oynadım.",
-          "glosse": "gestern Fußball …",
+          "glosse": "gestern Fußball spielte-ich",
           "ziel": ["oynadım"],
         },
       ],
@@ -263,7 +263,7 @@
     "id": "buch-s",
     "gruppe": "verb",
     "modus": "markieren",
-    "frage": "Tippe in jedem Satz das Verb an. Unter den anderen Wörtern steht, was sie bedeuten: Welches Wort bleibt übrig?",
+    "frage": "Tippe in jedem Satz das Verb an. Darunter steht Wort für Wort auf Deutsch, was der Satz heißt.",
     "zeilen":
       [
         { "sprache": "Deutsch", "code": "de", "worte": "Am Abend liest Oma ein Buch.", "ziel": ["liest"] },
@@ -271,14 +271,14 @@
           "sprache": "Italienisch",
           "code": "it",
           "worte": "La sera la nonna legge un libro.",
-          "glosse": "der Abend die Oma … ein Buch",
+          "glosse": "der Abend die Oma liest ein Buch",
           "ziel": ["legge"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
           "worte": "Akşam büyükannem kitap okur.",
-          "glosse": "abends meine-Oma Buch …",
+          "glosse": "abends meine-Oma Buch liest",
           "ziel": ["okur"],
         },
       ],

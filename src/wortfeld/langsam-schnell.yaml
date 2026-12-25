@@ -37,15 +37,15 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Feld „gehen“ stehen Wörter, die sich im **Tempo** unterscheiden. Du kannst sie auf einen **Regler** legen:
-          eine Leiste mit fünf Stufen zwischen zwei Gegensätzen, hier „langsam“ und „schnell“. „sich schleppen“ liegt ganz
-          links, denn man kommt nur mühsam voran. „rennen“ liegt ganz rechts. Andere Felder lassen sich anders ordnen,
-          das Sprechen zum Beispiel von leise nach laut: flüstern, sagen, brüllen.
+          Im Feld „gehen“ stehen Wörter, die sich im **Tempo** unterscheiden. Du kannst sie auf einen **Regler** legen: eine
+          Leiste mit fünf Stufen zwischen zwei Gegensätzen, hier „langsam“ und „schnell“. Was am langsamsten ist, liegt
+          ganz links, was am schnellsten ist, ganz rechts. Andere Felder lassen sich anders ordnen, das Sprechen zum
+          Beispiel von leise nach laut: flüstern, sagen, brüllen.
 
           Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemütlich“, „wie der Blitz“,
           „auf Zehenspitzen“.
 
-          **Merke: Lies den ganzen Satz, bevor du ein Wort wählst.**
+          **Merke: Die Wörter eines Felds sind nicht gleich. Der ganze Satz entscheidet, welches passt.**
   - type: section
     id: uebung
     title: "Übung"

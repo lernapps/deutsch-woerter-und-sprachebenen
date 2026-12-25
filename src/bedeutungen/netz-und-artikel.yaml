@@ -25,9 +25,9 @@ blocks:
           - text: "Meine"
             correct: false
             info: "„die Kiefer“ ist ein Baum. Bäume tun nicht weh."
-          - text: "Meiner"
+          - text: "Meinen"
             correct: false
-            info: "Vor „Kiefer“ passt „Meiner“ nicht. Frag, was weh tut: der Kiefer, also „Mein Kiefer“."
+            info: "„Meinen“ passt nicht zu „Wer oder was tut weh?“. Frag, was weh tut: der Kiefer, also „Mein Kiefer“."
         explanation: "Am Artikel oder Begleiter erkennst du, welcher Kiefer gemeint ist."
   - type: section
     id: erklaerung
@@ -43,18 +43,18 @@ blocks:
           - ["die Bank", "Geldinstitut", "die **Banken**"]
           - ["**die** Leiter / **der** Leiter", "zum Klettern / Person, die leitet", "die Leitern / die Leiter"]
           - ["die Mutter", "Frau mit Kind / Teil zur Schraube", "die **Mütter** / die **Muttern**"]
-      - type: figure
-        image: images/zwei-schloesser.svg
-        alt: "Links ein Vorhängeschloss mit Schlüsselloch, rechts ein Schloss mit zwei Türmen."
-        caption: "Zweimal „das Schloss“: Hier hilft nur der Satz"
-        source: "eigene Zeichnung"
-        licence: CC0-1.0
       - type: text
         text: |
           Nicht bei jedem Wort geht das: „das Schloss“ hat in beiden Bedeutungen denselben Artikel und dieselbe Mehrzahl,
           „die Schlösser“. Dann hilft wieder nur der Satz.
 
           **Merke: Schau zuerst auf Artikel und Mehrzahl, dann auf die anderen Wörter.**
+      - type: figure
+        image: images/zwei-schloesser.svg
+        alt: "Links ein Vorhängeschloss mit Schlüsselloch, rechts ein Schloss mit zwei Türmen."
+        caption: "Zweimal „das Schloss“: Hier hilft nur der Satz"
+        source: "eigene Zeichnung"
+        licence: CC0-1.0
   - type: section
     id: uebung
     title: "Übung"
@@ -66,9 +66,9 @@ blocks:
           - text: "„Banken“ sind Häuser für Geld, die im Park zum Sitzen heißen „Bänke“."
             correct: true
             info: "Die Mehrzahl verrät die Bedeutung."
-          - text: "„Banken“ ist die Mehrzahl von „Kiefer“."
+          - text: "„Banken“ ist nur die vornehmere Form von „Bänke“."
             correct: false
-            info: "Die Mehrzahl von „Kiefer“ ist „Kiefer“ oder „Kiefern“."
+            info: "Beide Formen sind gewöhnlich, sie meinen aber Verschiedenes."
           - text: "„Banken“ ist falsch, es gibt nur die Einzahl „Bank“."
             correct: false
             info: "Es gibt zwei Mehrzahlen: „Bänke“ und „Banken“."
@@ -128,8 +128,7 @@ blocks:
         id: zwei-saetze
         task: |
           Tom malt ein Plakat fürs Schulfest und bittet dich, es zu prüfen: „**Auf den neuen Banken im Hof könnt ihr euch
-          ausruhen. Am Bastelstand fehlen noch zwei Mütter für die Schrauben. Die Leiter steht unter dem Kiefer.**“
-          Verbessere die drei Sätze und erkläre Tom bei jedem, was er sonst gesagt hätte.
+          ausruhen. Am Bastelstand fehlen noch zwei Mütter für die Schrauben. Die Leiter steht unter dem Kiefer. Treffpunkt ist am Schloss.**“ Verbessere, was falsch ist, erkläre Tom, was er sonst gesagt hätte, und mach den letzten Satz eindeutig.
         points:
           - text: "„Banken“ wird „Bänken“: Banken sind Häuser für Geld, sitzen kann man auf Bänken."
             source: /bedeutungen/netz-und-artikel/#erklaerung
@@ -137,9 +136,13 @@ blocks:
             source: /bedeutungen/netz-und-artikel/#erklaerung
           - text: "„unter dem Kiefer“ wird „unter der Kiefer“: Gemeint ist der Baum, „der Kiefer“ ist der Knochen im Mund."
             source: /bedeutungen/netz-und-artikel/#erklaerung
+          - text: "Bei „Schloss“ hilft der Artikel nicht: Du ergänzt Wörter, die zeigen, ob das Gebäude oder das Türschloss gemeint ist."
+            source: /bedeutungen/netz-und-artikel/#erklaerung
         solution: |
-          „Auf den neuen Bänken im Hof könnt ihr euch ausruhen.“ Banken sind Häuser für Geld.
+          „Auf den neuen Bänken im Hof könnt ihr euch ausruhen.“ Banken sind Häuser für Geld, sitzen kann man auf Bänken.
 
           „Am Bastelstand fehlen noch zwei Muttern für die Schrauben.“ Mütter sind Frauen mit Kindern.
 
-          „Die Leiter steht unter der Kiefer.“ Der Kiefer ist der Knochen im Mund.
+          „Die Leiter steht unter der Kiefer.“ Gemeint ist der Baum, der Kiefer ist der Knochen im Mund.
+
+          „Treffpunkt ist am alten Schloss neben dem Park.“ „Schloss“ allein könnte auch ein Türschloss sein.

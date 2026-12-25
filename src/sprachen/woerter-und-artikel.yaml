@@ -11,12 +11,11 @@ scope: |
 blocks:
   - type: text
     text: |
-      Redewendungen musst du in jeder Sprache neu lernen. Einzelne Wörter klingen dagegen oft ähnlich. Wenn du das
-      siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besser, warum deine Mitschüler manchmal
-      „der“ statt „die“ sagen.
+      Wörter gibt es in jeder Sprache, und manche klingen sogar ähnlich wie im Deutschen. Wenn du das
+      siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besser, warum man beim Lernen einer Sprache leicht „der“ statt „die“ sagt.
   - type: section
     id: einstieg
-    title: "Die Nacht in vielen Sprachen"
+    title: "Ein Wort in vielen Sprachen"
     blocks:
       - type: vue-component
         id: aehnlich
@@ -52,9 +51,9 @@ blocks:
         explanation: "Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel."
       - type: text
         text: |
-          Deutsch hat „der“ (männlich), „die“ (weiblich) und „das“ (sächlich). Französisch, Spanisch und Italienisch haben
-          nur männlich („le“, „el“, „il“) und weiblich („la“). Englisch sagt immer „the“, Türkisch hat keinen Artikel und
-          kein Genus. Die Sonne ist auf Deutsch weiblich, in den drei anderen Sprachen männlich. Lern deshalb jedes Nomen
+          Die bestimmten Artikel im Deutschen sind „der“ (männlich), „die“ (weiblich) und „das“ (sächlich). Französisch, Spanisch und Italienisch haben
+          nur männlich („le“, „el“, „il“) und weiblich („la“). Englisch hat als bestimmten Artikel nur „the“, Türkisch hat
+          keinen bestimmten Artikel und kein Genus. Die Sonne ist auf Deutsch weiblich, in den drei anderen Sprachen männlich. Lern deshalb jedes Nomen
           mit seinem Artikel.
 
           **Merke: Vom Artikel in einer Sprache kannst du nicht auf den in einer anderen schließen.**
@@ -123,16 +122,16 @@ blocks:
       - type: open-task
         id: eigene-reihe
         task: |
-          Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el sol, also
-          männlich, und la leche, also weiblich. Bei der Milch stimmt das mit Deutsch: die Milch. Dann heißt es sicher
-          der Sonne, oder?**“ Antworte ihr.
+          Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el puente, die Brücke,
+          also männlich. Und la leche, die Milch, ist weiblich wie bei euch. Dann heißt es sicher der Brücke, oder?**“
+          Antworte ihr.
         points:
-          - text: "Nein: Es heißt „die Sonne“, weiblich, obwohl „el sol“ männlich ist."
+          - text: "Nein: Es heißt „die Brücke“, weiblich, obwohl „el puente“ männlich ist."
             source: /sprachen/woerter-und-artikel/#erklaerung
           - text: "Dass „la leche“ und „die Milch“ beide weiblich sind, ist kein Muster, auf das man sich verlassen kann."
             source: /sprachen/woerter-und-artikel/#erklaerung
           - text: "Rat: Jedes deutsche Nomen mit seinem Artikel lernen."
             source: /sprachen/woerter-und-artikel/#erklaerung
         solution: |
-          „Lucía, deine Idee zu vergleichen ist gut, aber hier klappt sie nicht: Es heißt ‚die Sonne‘. Bei der Milch war es
-          Zufall, dass beide Sprachen weiblich nehmen. Lern am besten jedes Wort gleich mit Artikel: die Sonne, die Milch.“
+          „Lucía, deine Idee zu vergleichen ist gut, aber hier klappt sie nicht: Es heißt ‚die Brücke‘. Bei der Milch
+          passt es zufällig. Lern am besten jedes Wort gleich mit Artikel: die Brücke, die Milch.“

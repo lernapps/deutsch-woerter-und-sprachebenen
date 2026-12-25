@@ -10,9 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Bisher hatte jedes Wort seine Nachbarn. Manche Wörter haben aber **zwei Leben**: Sie klingen gleich und meinen
-      Verschiedenes. Wenn du das übersiehst, reden zwei Menschen aneinander vorbei, so wie beim Essen, wenn jemand etwas
-      ganz anderes versteht, als du meinst.
+      Bisher ging es um verschiedene Wörter, die zusammengehören. Manche einzelne Wörter haben aber **zwei Leben**: Sie klingen gleich und meinen
+      Verschiedenes. Wenn du das übersiehst, reden zwei Menschen aneinander vorbei, weil jeder etwas anderes versteht, als der andere meint.
   - type: section
     id: einstieg
     title: "Ein Missverständnis"
@@ -118,17 +117,17 @@ blocks:
         explanation: "Lies den ganzen Satz."
       - type: single-choice
         id: ersatzprobe
-        text: „Ich hole Geld von der Bank.“ Mit welchem Satz machst du die Ersatzprobe richtig?
+        text: „Der Schlüssel steckt im Schloss.“ Mit welchem Satz machst du die Ersatzprobe richtig?
         options:
-          - text: „Ich hole Geld von der Sitzgelegenheit.“
+          - text: „Der Schlüssel steckt im Palast.“
             correct: false
-            info: "Der Satz klingt schief: Dort gibt es kein Geld zu holen."
-          - text: „Ich hole Geld von der Lehne.“
+            info: "Ein Palast ist ein Bauwerk. In ein Bauwerk steckt man keinen Schlüssel."
+          - text: „Der Schlüssel steckt im Schlüsselbund.“
             correct: false
-            info: Eine Lehne ist nur ein Teil der Sitzbank.
-          - text: „Ich hole Geld von der Sparkasse.“
+            info: Ein Schlüsselbund ist keine Bedeutung von „Schloss“.
+          - text: „Der Schlüssel steckt im Türschloss.“
             correct: true
-            info: Der Sinn bleibt, also ist das Geldinstitut gemeint.
+            info: Der Sinn bleibt, also ist das Türschloss gemeint.
         explanation: "Ersatzprobe: Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint."
   - type: section
     id: offen

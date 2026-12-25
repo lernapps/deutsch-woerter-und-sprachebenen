@@ -71,9 +71,9 @@ blocks:
           - text: "Weil Bücher immer lange Wörter brauchen."
             correct: false
             info: "Nicht die Länge zählt, sondern die Genauigkeit."
-          - text: "Weil man beim Essen so redet."
+          - text: "Weil Biologie ein schweres Fach ist."
             correct: false
-            info: "Beim Essen redet man locker: „Iss mit dem Mund zu!“"
+            info: "Schwer oder leicht ist nicht der Grund."
         explanation: "Frag, wo der Satz steht und wer ihn liest."
       - type: ordering
         id: ebenen-reihe
@@ -108,7 +108,7 @@ blocks:
           an die Hausmeisterin. Ein Mitschüler schlägt für die Hausmeisterin vor: „**Die defekte Verglasung bedingt eine
           Kälteexposition.**“ Beurteile seinen Vorschlag.
         points:
-          - text: "Die Nachricht an den Freund darf locker sein, zum Beispiel mit „voll“ oder „ey“."
+          - text: "Die Nachricht an den Freund sagt, dass das Fenster kaputt ist. Lockere Wörter sind erlaubt."
             source: /ebenen/situation/#erklaerung
           - text: "Die Nachricht an die Hausmeisterin ist Standardsprache und sagt, was kaputt ist und wo."
             source: /ebenen/situation/#erklaerung

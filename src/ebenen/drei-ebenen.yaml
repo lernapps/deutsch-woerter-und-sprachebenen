@@ -23,7 +23,7 @@ blocks:
           **B:** „Der Drache lehnt den Verzehr von Brokkoli entschieden ab.“
       - type: single-choice
         id: drache
-        text: "Was macht B gebildeter als A?"
+        text: "Was macht B anders als A?"
         options:
           - text: "„Verzehr“ und „entschieden“ sind genaue, seltene Wörter."
             correct: true
@@ -41,7 +41,7 @@ blocks:
     blocks:
       - type: definition
         term: "Alltagssprache"
-        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit lockeren Wörtern wie „kriegen“ oder „mega“."
+        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „mega“ oder „cool“."
       - type: definition
         term: "Standardsprache"
         explanation: "Sie folgt den Regeln der Grammatik und Rechtschreibung. Überall wird sie verstanden."
@@ -140,13 +140,13 @@ blocks:
         task: |
           Jonas hat ins Versuchsprotokoll geschrieben: „**Die Bohne hat voll was abgekriegt. Wir haben nix gegossen, da ist
           das Ding total eingegangen.**“ Die Lehrerin schreibt darunter: „Bitte in Standardsprache.“ Jonas bittet dich um
-          Hilfe. Schreib die Sätze neu und erkläre ihm, welche drei Stellen du geändert hast.
+          Hilfe. Schreib die Sätze neu und erkläre ihm, was du geändert hast.
         points:
           - text: "„voll was abgekriegt“ und „total“ sind weg, weil sie Alltagssprache sind."
             source: /ebenen/drei-ebenen/#erklaerung
           - text: "Statt „das Ding“ steht „die Bohne“ oder „die Pflanze“."
             source: /ebenen/drei-ebenen/#erklaerung
-          - text: "Statt „nix“ steht „nicht“ oder „nichts“, und der Grund steht mit „weil“ oder „da“ da."
+          - text: "Statt „nix“ steht „nicht“ oder „nichts“, und der Grund bleibt erhalten: Die Pflanze wurde nicht gegossen."
             source: /ebenen/drei-ebenen/#erklaerung
         solution: |
           „Die Bohne ist vertrocknet, weil wir sie nicht gegossen haben.“

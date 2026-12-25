@@ -58,9 +58,9 @@ blocks:
         header: ["Stufe", "So sieht es aus"]
         rows:
           - ["1 gesprochen", "viele Merkmale vom Reden auf einmal"]
-          - ["2", "ganzer Satz, aber zwei Dinge wie beim Reden"]
-          - ["3", "ganzer Satz mit einem kleinen Zeichen vom Reden"]
-          - ["4", "ganze Sätze mit „weil“ oder „obwohl“, nichts vom Reden"]
+          - ["2", "ganzer Satz, aber zwei Merkmale vom Reden"]
+          - ["3", "ganzer Satz mit einem Merkmal vom Reden"]
+          - ["4", "ganze Sätze, nichts vom Reden, oft mit „weil“ oder „obwohl“"]
           - ["5 geschrieben", "Nomen statt Verben („Ankunft“ statt „ankommen“) oder Fachwörter"]
       - type: text
         text: "**Merke: Es zählt, wie der Satz gebaut ist.**"
@@ -138,8 +138,7 @@ blocks:
       - type: open-task
         id: umschreiben
         task: |
-          Die Schülerzeitung hat Emil nach seiner AG gefragt und aufgeschrieben, was er sagte: „**Also, die AG, die ist
-          halt, äh, mega, ne, weil, da baut man so Dinger, Roboter.**“ Die Redaktion bittet dich, das druckfertig zu
+          Die Schülerzeitung hat Emil nach seiner AG gefragt und aufgeschrieben, was er sagte: „**Also, die AG, die ist halt, äh, gut, ne, weil, da baut man so Dinger, Roboter.**“ Die Redaktion bittet dich, das druckfertig zu
           machen. Schreib den Satz neu (Stufe 4) und erkläre Emil in einem Satz, was du geändert hast.
         points:
           - text: "„Also“, „halt“, „äh“ und „ne“ sind gestrichen."
@@ -151,7 +150,7 @@ blocks:
           - text: "Im Nebensatz mit „weil“ steht das Verb am Ende: „weil man dort Roboter baut“."
             source: /muendlich/merkmale/#erklaerung
         solution: |
-          „Die AG ist toll, weil man dort Roboter baut.“
+          „Die AG ist gut, weil man dort Roboter baut.“
 
           „Emil, ich habe die Füllwörter gestrichen, ‚die AG‘ nur einmal genommen, ‚Dinger‘ durch ‚Roboter‘ ersetzt und das
           Verb ans Ende des ‚weil‘-Satzes gestellt.“

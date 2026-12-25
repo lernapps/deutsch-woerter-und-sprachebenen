@@ -75,15 +75,15 @@ blocks:
             - answer: { werte: [0, 0, 1, 2] }
       - type: single-choice
         id: medium-bau
-        text: "Deine Oma liest dir am Telefon einen Zeitungsbericht vor. Wie ist diese Äußerung?"
+        text: "Dein Freund spricht „äh, komm halt später, ne“ in sein Handy, und das Handy schreibt es auf. Wie ist diese Äußerung?"
         options:
-          - text: "Gesprochen gebaut, weil du sie nur hörst."
+          - text: "Geschrieben gebaut, weil jetzt Buchstaben dastehen."
             correct: false
-            info: "Hören ist das Medium. Der Bau steckt im Satz selbst."
-          - text: "Geschrieben gebaut, aber laut angekommen."
+            info: "Die Buchstaben sind nur das Medium. Der Bau steckt im Satz selbst."
+          - text: "Gesprochen gebaut, aber in Schrift angekommen."
             correct: true
-            info: "Der Bericht wurde geplant geschrieben, die Stimme ist nur der Weg."
-          - text: "Weder noch, weil ein Telefon dazwischen ist."
+            info: "„äh“, „halt“ und „ne“ bleiben, auch wenn das Handy sie aufschreibt."
+          - text: "Weder noch, weil ein Gerät dazwischen ist."
             correct: false
             info: "Jede Äußerung hat einen Bau."
         explanation: "Frag zweimal: Wie kommt es an, und wie ist es gebaut?"
@@ -116,7 +116,7 @@ blocks:
             source: /muendlich/regler/#erklaerung
           - text: "Die Durchsage ist geschrieben gebaut (Nomen „Störung“, ganzer Satz), obwohl man sie hört."
             source: /muendlich/regler/#erklaerung
-          - text: "Deine Fassung für die Trainerin hat einen Nebensatz mit „weil“ oder „da“ und keine Füllwörter."
+          - text: "Deine Fassung für die Trainerin hat ganze Sätze, nennt den Grund (mit „weil“, „da“ oder „denn“) und keine Füllwörter."
             source: /muendlich/merkmale/#erklaerung
         solution: |
           „Die Nachricht ist getippt, klingt aber wie geredet: ‚äh‘, ‚heut‘, ‚nich‘. Die Durchsage hört man, sie ist aber

@@ -25,9 +25,9 @@ blocks:
           - text: "Das erste ist wörtlich gemeint, das zweite benutzt niemand."
             correct: false
             info: "Beide sind gebräuchlich."
-          - text: "Das erste ist ganz neu, das zweite sehr alt."
+          - text: "Das erste ist länger, deshalb gilt es als Sprichwort."
             correct: false
-            info: "Das Alter ist nicht der Unterschied."
+            info: "Die Länge ist nicht der Unterschied."
         explanation: "Sprichwörter sind ganze Sätze."
   - type: section
     id: erklaerung
@@ -39,11 +39,9 @@ blocks:
       - type: text
         text: |
           „die Daumen drücken“ braucht noch eine Person und eine Zeit: „Du **drückst** mir die Daumen.“ Deshalb ist es
-          eine Redewendung. „Übung macht den Meister“ ist schon fertig. Setzt du „gestern“ hinein, klingt es falsch: „Gestern
-          machte Übung den Meister.“ So kannst du die beiden unterscheiden.
+          eine Redewendung. „Ende gut, alles gut“ ist schon fertig. Setzt du „gestern“ hinein, klingt es falsch: „Gestern war Ende gut, alles gut.“ So kannst du die beiden unterscheiden.
 
-          Ein Sprichwort passt, wenn die **Lage** zur Lehre passt. Jemand übt lange, und es klappt endlich: „Übung macht den
-          Meister.“
+          Ein Sprichwort passt, wenn die **Lage** zur Lehre passt. Frag also zuerst, was gerade passiert, und dann, welcher Rat dazu passt.
 
           **Merke: Ein Sprichwort bleibt, wie es ist. Eine Redewendung passt du an deinen Satz an.**
   - type: section

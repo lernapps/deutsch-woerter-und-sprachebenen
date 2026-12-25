@@ -42,7 +42,7 @@ blocks:
     blocks:
       - type: definition
         term: "Wortfeld"
-        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, zum Beispiel: gehen, laufen, schlendern, rennen."
+        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, weil sie Arten derselben Sache sind, zum Beispiel: gehen, schlendern, rennen."
       - type: text
         text: |
           „rennen“ und „schlendern“ gehören zusammen, weil beide eine **Art** sind, sich fortzubewegen. „Schuh“ ist ein
@@ -108,7 +108,7 @@ blocks:
       - type: open-task
         id: eigenes-feld
         task: |
-          Ben macht ein Klassenplakat „Wörter statt **lachen**“. Er schickt dir seine Liste: **kichern, glucksen, Witz,
+          Ben macht ein Plakat für die Klasse: „Wörter statt **lachen**“. Er schickt dir seine Liste: **kichern, glucksen, Witz,
           prusten, kitzeln, gackern**. Schreib ihm, welche Wörter bleiben und welche er streichen muss. Erkläre auch,
           worin sich zwei der Lach-Wörter unterscheiden.
         points:

@@ -47,6 +47,8 @@ Jede der 13 Seiten sagt, wozu man ihren Inhalt braucht, hat eine zusammenhängen
 
 **Didaktik:** wie bisher (Fund, dann Erklärung, Üben, offene Aufgabe). Umfang und Fakten bleiben; neue Beispieltexte sind ausgedacht.
 
+**Lerner- und Fach-Check (Code):** behoben: Erklärungen, die Lösungen vorwegnahmen, offene Aufgaben, die dem Einstieg glichen, Glosse, die das Verb verriet, Signalwort-Ablenker aus Funktionswörtern, falsche Aussage zum Türkischen. Offen: Der Regler wertet eine Stufe daneben als richtig (in der ersten Fassung so entschieden); die Rückmeldung bei Richtig/Falsch-Fragen ist allgemein (Laufzeit); Aufgaben zu falschen Freunden fragen die Tabelle ab.
+
 **Quellen:** die bisherigen (DWDS, Wiktionary, Karte, KMK-Bildungsstandards). Neue Wörter in Aufgaben (etwa „stapfen“, „Muttern“) prüfe ich beim Bau an DWDS; ungeprüft bis dahin.
 
 ## Explore
@@ -155,7 +157,7 @@ page, which a link. -->
 - [x] (skipped: kein neues Muster, Lerner-Check über alle Kapitel folgt) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [x] (skipped: Lerner-Check läuft als nächster Schritt) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] Lerner-Check und Fach-Check über alle geänderten Seiten (ersetzt die versehentlich übersprungene Aufgabe); Funde beheben.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.

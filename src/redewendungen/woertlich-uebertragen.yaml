@@ -50,7 +50,7 @@ blocks:
           **Übertragene**.
 
           Kennst du eine Redewendung nicht, hilft dir die **Situation**: Was passiert gerade? Die Wörter einer Redewendung
-          sind außerdem **fest**. Man sagt „die Daumen drücken“, nicht „die Finger drücken“.
+          sind außerdem **fest**. Man sagt „Schwein haben“, nicht „Ferkel haben“.
 
           **Merke: Frag dich, ob das hier wirklich passiert sein kann. Wenn nicht, ist es vermutlich übertragen gemeint.**
   - type: section
@@ -110,9 +110,9 @@ blocks:
           - text: "Die feste Wendung heißt „die Daumen drücken“, die Wörter darf man nicht austauschen."
             correct: true
             info: "Redewendungen haben feste Wörter."
-          - text: "Vor Prüfungen darf man keine Redewendungen benutzen."
+          - text: "„drücken“ passt nur zu Knöpfen und Türen."
             correct: false
-            info: "Doch, gerade dann sagt man: „Ich drücke dir die Daumen.“"
+            info: "Doch, man drückt ja auch die Daumen."
         explanation: "In Redewendungen stehen bestimmte Wörter fest."
   - type: section
     id: offen
@@ -121,16 +121,14 @@ blocks:
       - type: open-task
         id: bild-und-meinung
         task: |
-          Ada lernt seit kurzem Deutsch. Vor der Mathearbeit schreibt ihr ein Mitschüler: „**Ich drücke dir die Daumen!
-          Und schau genau hin, letztes Mal hattest du Tomaten auf den Augen.**“ Ada fragt dich: „Warum drückt er Daumen?
-          Und ich esse doch gar keine Tomaten in der Schule!“ Antworte ihr.
+          Ada lernt seit kurzem Deutsch. Vor der Mathearbeit schreibt ihr ein Mitschüler: „**Ich drücke dir die Daumen! Und frag nach, wenn du wieder auf dem Schlauch stehst.**“ Ada fragt dich: „Warum drückt er Daumen?
+          Und ich habe doch gar keinen Schlauch!“ Antworte ihr.
         points:
           - text: "„die Daumen drücken“ heißt: Er wünscht ihr Glück für die Arbeit."
             source: /redewendungen/woertlich-uebertragen/#erklaerung
-          - text: "„Tomaten auf den Augen haben“ heißt: Sie hat etwas Sichtbares übersehen, zum Beispiel eine Aufgabe."
+          - text: "„auf dem Schlauch stehen“ heißt: etwas nicht gleich verstehen, hier bei einer Aufgabe."
             source: /redewendungen/woertlich-uebertragen/#erklaerung
-          - text: "Beides ist nicht wörtlich gemeint: Niemand isst oder hat Tomaten auf den Augen. Die Wörter malen ein Bild."
+          - text: "Beides ist nicht wörtlich gemeint: Niemand steht wirklich auf einem Schlauch. Die Wörter malen ein Bild."
             source: /redewendungen/woertlich-uebertragen/#erklaerung
         solution: |
-          „Ada, er meint nicht wirklich Daumen und Tomaten. ‚Die Daumen drücken‘ heißt: Er wünscht dir Glück. ‚Tomaten auf
-          den Augen‘ heißt: Du hast letztes Mal etwas übersehen, das gut zu sehen war. Die Wörter malen nur ein Bild.“
+          „Ada, er meint nicht wirklich Daumen und Schlauch. ‚Die Daumen drücken‘ heißt: Er wünscht dir Glück. ‚Auf dem Schlauch stehen‘ heißt: Du verstehst etwas nicht gleich. Dann sollst du nachfragen. Die Wörter malen nur ein Bild.“
