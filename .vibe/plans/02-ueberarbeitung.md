@@ -200,12 +200,24 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Recherche, Plan und Musterseite abgehakt (Antworten vom Orchestrator an Stelle des Creators). Veröffentlicht ist
+noch nichts: Vorschau-PR 3 ist offen, den Merge macht der Orchestrator.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 direkte Nachrichten des Creators; 1 Ja des Orchestrators zu Recherche und Plan.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Das Ja des Orchestrators („weiter bis Fertig“) gilt auch für die Musterseite.
+- Branch `ueberarbeitung` statt `increment/02-…`.
+- Nach den Korrekturen aus der Abschlussprüfung habe ich Lerner- und Fach-Check nicht wiederholt, nur die
+  automatischen Prüfungen.
+
+### Offen
+
+- Der Regler wertet eine Stufe daneben als richtig; die Rückmeldung bei Richtig/Falsch ist allgemein (beides
+  Komponente bzw. Laufzeit).
+- Einige Übungen lassen sich an der Form oder am Buchstabenvergleich ablesen (Signalwort, ähnliche Wörter,
+  Redewendungen).
+- Fremdsprachige Sätze nicht gegen eine Quelle geprüft; Tastatur und Screenreader nicht getestet.
