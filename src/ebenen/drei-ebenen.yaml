@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Drei Sprachebenen"
 description: "Alltagssprache, Standardsprache und Bildungssprache an ihren Merkmalen unterscheiden."
 competencies: ["standard-und-bildungssprache"]
@@ -7,20 +8,22 @@ scope: |
   Grammatik und Rechtschreibung und wird überall verstanden. Bildungssprache ist auch Standardsprache, aber dichter und
   genauer: Fachwörter, Nomen statt Verben, lange genaue Sätze. Auf dem Regler liegt die Standardsprache in der Mitte.
 blocks:
+  - type: text
+    text: |
+      Ob gesprochen oder geschrieben, war die eine Frage. Die andere ist, wie fein du deine Wörter wählst. Im Protokoll
+      zum Versuch oder in einem Sachtext erwartet man andere Wörter als auf dem Pausenhof.
   - type: section
     id: einstieg
     title: "Ein Drache und Brokkoli"
     blocks:
       - type: text
         text: |
-          Zuletzt hast du gesprochen und geschrieben verglichen. Jetzt geht es darum, wie fein die Wörter gewählt sind.
-
           **A:** „Der Drache hat voll keinen Bock auf Brokkoli.“
 
           **B:** „Der Drache lehnt den Verzehr von Brokkoli entschieden ab.“
       - type: single-choice
         id: drache
-        text: "Was macht B gebildeter als A?"
+        text: "Was macht B anders als A?"
         options:
           - text: "„Verzehr“ und „entschieden“ sind genaue, seltene Wörter."
             correct: true
@@ -38,36 +41,31 @@ blocks:
     blocks:
       - type: definition
         term: "Alltagssprache"
-        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „kriegen“ oder „mega“."
+        explanation: "So redet man locker, zum Beispiel mit Freunden. Oft mit Umgangssprache, also lockeren Wörtern wie „mega“ oder „cool“."
       - type: definition
         term: "Standardsprache"
         explanation: "Sie folgt den Regeln der Grammatik und Rechtschreibung. Überall wird sie verstanden."
       - type: definition
         term: "Bildungssprache"
         explanation: "Standardsprache, die besonders dicht und genau ist. Du findest sie in Schulbüchern und Sachtexten."
-      - type: table
-        caption: "Woran erkennst du die Ebene?"
-        header: ["Ebene", "Merkmale und Beispiel"]
-        rows:
-          - ["Alltagssprache", "locker: „Das Wasser wird ja mega heiß!“"]
-          - ["Standardsprache", "schlicht: „Das Wasser wird schnell heiß.“"]
-          - ["Bildungssprache", "dicht: „Die Temperatur des Wassers steigt.“"]
+      - type: text
+        text: |
+          „voll keinen Bock“ ist Alltagssprache, „mag keinen Brokkoli“ Standardsprache, „lehnt den Verzehr ab“
+          Bildungssprache. Dort stehen oft Nomen statt Verben: Aus „essen“ wird „der Verzehr“. Solche Sätze klingen auch geschrieben: Ganz oben treffen sich beide Regler. Zwischen den drei Ebenen
+          liegen fünf Stufen:
       - type: table
         caption: "Die fünf Stufen auf dem Regler"
         header: ["Stufe", "So sieht es aus"]
         rows:
           - ["1", "viel Umgangssprache auf einmal"]
           - ["2", "ein Rest davon, etwa „echt“"]
-          - ["3 Standard", "schlichte Wörter"]
+          - ["3", "schlichte Standardsprache"]
           - ["4", "gehobene, genaue Wörter"]
           - ["5", "Fachwörter, Nomen statt Verben"]
       - type: text
-        text: "Nomen statt Verben heißt: Aus „wir essen“ wird „der Verzehr“. Das steht oft in Sachtexten."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Bildungssprache ist auch Standardsprache. Alltagssprache ist nicht falsch: Sie passt nur nicht überall."
+        text: "Auch 4 und 5 sind Standardsprache, nur dichter."
+      - type: text
+        text: "**Merke: Alltagssprache ist nicht falsch, sie passt nur nicht überall.**"
   - type: section
     id: uebung
     title: "Übung"
@@ -105,6 +103,20 @@ blocks:
               seed: 1
           rejected:
             - answer: { werte: [3, 3, 3, 3] }
+      - type: single-choice
+        id: warum-stufe-5
+        text: "Warum ist „Die Verdunstung des Wassers nimmt zu.“ Bildungssprache?"
+        options:
+          - text: "Es nutzt Nomen statt Verben und das Fachwort „Verdunstung“."
+            correct: true
+            info: "Aus „das Wasser verdunstet“ wird „die Verdunstung des Wassers“."
+          - text: "Der Satz ist länger als alle Sätze der Alltagssprache."
+            correct: false
+            info: "Länge allein macht nichts gebildet."
+          - text: "Er handelt von Wasser, und das ist Schulstoff."
+            correct: false
+            info: "Auch über Wasser kann man locker reden."
+        explanation: "Zeig das Merkmal am Satz."
       - type: vue-component
         id: regler-reihe
         component: Regler
@@ -123,19 +135,23 @@ blocks:
             - answer: { werte: [0, 0, 1, 2] }
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Jonas' Protokoll"
     blocks:
       - type: open-task
         id: in-standard
-        task: "Bring diesen Satz in Standardsprache, mit „weil“ oder „da“: „Ey, das Experiment ist voll in die Hose gegangen, weil wir das Zeug nicht richtig gemessen haben.“"
+        task: |
+          Jonas hat ins Versuchsprotokoll geschrieben: „**Die Bohne hat voll was abgekriegt. Wir haben nix gegossen, da ist
+          das Ding total eingegangen.**“ Die Lehrerin schreibt darunter: „Bitte in Standardsprache.“ Jonas bittet dich um
+          Hilfe. Schreib die Sätze neu und erkläre ihm, was du geändert hast.
         points:
-          - text: "Kein „ey“, „voll“ und „Zeug“."
+          - text: "„voll was abgekriegt“ und „total“ sind weg, weil sie Alltagssprache sind."
             source: /ebenen/drei-ebenen/#erklaerung
-          - text: "„in die Hose gegangen“ ist durch „misslungen“ oder „nicht gelungen“ ersetzt."
+          - text: "Statt „das Ding“ steht „die Bohne“ oder „die Pflanze“."
             source: /ebenen/drei-ebenen/#erklaerung
-          - text: "Ganze Sätze mit einem Satzgefüge mit „weil“ oder „da“."
+          - text: "Statt „nix“ steht „nicht“ oder „nichts“, und der Grund bleibt erhalten: Die Pflanze wurde nicht gegossen."
             source: /ebenen/drei-ebenen/#erklaerung
         solution: |
-          „Das Experiment ist misslungen, weil wir die Stoffe nicht genau abgemessen haben.“
+          „Die Bohne ist vertrocknet, weil wir sie nicht gegossen haben.“
 
-          Noch genauer (Bildungssprache): „Aufgrund einer ungenauen Messung ist das Experiment misslungen.“
+          „Ich habe ‚voll was abgekriegt‘ und ‚total‘ gestrichen, ‚das Ding‘ durch ‚die Bohne‘ ersetzt und ‚nix‘ durch
+          ‚nicht‘.“

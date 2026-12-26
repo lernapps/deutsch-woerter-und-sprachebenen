@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Ein Wortfeld sammeln"
 description: "Wörter sammeln, die eine Art derselben Sache bedeuten, und Fremde aussortieren."
 competencies: ["wortfeld-und-synonyme"]
@@ -7,54 +8,49 @@ scope: |
   Arten, sich zu bewegen: gehen, rennen, schleichen. Wörter, die nur zum selben Thema passen (Schuh, warten), gehören
   nicht dazu. Probe: Ist „X“ eine Art von „Fortbewegung“?
 blocks:
+  - type: text
+    text: |
+      Wörter stehen nicht allein: Viele sind miteinander verwandt, weil sie fast dasselbe meinen. Wenn du erzählst, wie
+      du nach Hause gekommen bist, und immer nur „gehen“ sagst, sieht niemand ein Bild. Wer die verwandten Wörter kennt,
+      kann das passende auswählen. Zuerst musst du wissen, welche Wörter überhaupt dazugehören.
   - type: section
     id: einstieg
-    title: "Wer gehört dazu?"
+    title: "Vier Wörter vom Schulweg"
     blocks:
-      - type: single-choice
+      - type: text
+        text: "Mia sammelt Wörter für ihren Weg zur Schule: **rennen, schlendern, Schuh, warten**."
+      - type: multiple-choice
         id: einstieg-feld
-        text: "„gehen, rennen, Schuh, schleichen“: Welches Wort tanzt aus der Reihe?"
+        text: "Welche Wörter sagen, wie sich jemand fortbewegt?"
         options:
           - text: rennen
-            correct: false
-            info: Rennen ist eine Art, sich zu bewegen.
-          - text: Schuh
             correct: true
-            info: Schuhe gehören zum Thema, sind aber keine Art der Bewegung.
-          - text: schleichen
+            info: "Wer rennt, kommt vorwärts, und zwar schnell."
+          - text: Schuh
             correct: false
-            info: Schleichen ist eine leise Art zu gehen.
-        explanation: Gleiches Thema reicht nicht.
+            info: "Schuhe gehören zum Weg, aber „Schuh“ ist ein Ding und kein Tun."
+          - text: schlendern
+            correct: true
+            info: "Schlendern ist gemütliches Gehen."
+          - text: warten
+            correct: false
+            info: "Wer wartet, bleibt stehen. Er kommt nicht vorwärts."
+        explanation: "Alle vier passen zum Schulweg, aber nur zwei sagen, wie man sich bewegt."
   - type: section
     id: erklaerung
-    title: "Das Wortfeld"
+    title: "Gleiches Thema reicht nicht"
     blocks:
       - type: definition
         term: "Wortfeld"
-        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, zum Beispiel: gehen, laufen, schlendern, rennen."
+        explanation: "Wörter derselben Wortart mit ähnlicher Bedeutung, weil sie Arten derselben Sache sind, zum Beispiel: gehen, schlendern, rennen."
       - type: text
         text: |
-          Ein Wortfeld sammelt **Arten** derselben Sache. „rennen“ und „schleichen“ sind beides Arten, sich
-          fortzubewegen. „warten“ passt auch zum Unterwegssein, ist aber keine Art der Fortbewegung.
+          „rennen“ und „schlendern“ gehören zusammen, weil beide eine **Art** sind, sich fortzubewegen. „Schuh“ ist ein
+          Nomen, kein Verb: In einem Wortfeld stehen nur Wörter derselben Wortart. „warten“ ist zwar ein Verb, aber keine
+          Art der Bewegung. Deshalb hilft dir eine Probe: Sag laut „X ist eine Art, sich fortzubewegen“. Bei
+          „hüpfen“ klingt das richtig, beim „ankommen“ nicht, denn das sagt nur, dass ein Weg endet.
 
-          Die **Probe**: Sag laut: „X ist eine Art von …“. Klingt das richtig, gehört das Wort ins Feld.
-      - type: table
-        caption: "Die Probe"
-        header: ["Wort", "Eine Art von Fortbewegung?"]
-        rows:
-          - ["hüpfen", "Ja, in Sprüngen. Es gehört ins Wortfeld."]
-          - ["sitzen", "Nein, man bleibt an einem Ort."]
-          - ["ankommen", "Nein, es sagt nur, dass der Weg endet."]
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "Wortfeld **sprechen**: flüstern, rufen, murmeln, stottern. Nicht dabei: lauschen, weil man dabei zuhört."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in derselben Wortart."
+          **Merke: Ins Wortfeld gehört, was dieselbe Wortart hat und eine Art derselben Sache ist.**
   - type: section
     id: uebung
     title: "Übung"
@@ -93,31 +89,38 @@ blocks:
         explanation: "Gleiche Wortart und eine Art zu sprechen: murmeln, flüstern."
       - type: single-choice
         id: fremdes-wort
-        text: "Welches Wort passt nicht zum Wortfeld „gehen“?"
+        text: "Tom legt „sich verspäten“ ins Wortfeld „gehen“: „Wer zu Fuß geht, verspätet sich oft.“ Was spricht dagegen?"
         options:
-          - text: humpeln
-            correct: false
-            info: Humpeln ist eine Art zu gehen, wenn ein Bein wehtut.
-          - text: sich verspäten
+          - text: "„sich verspäten“ sagt, wann jemand ankommt, und nicht, wie er geht."
             correct: true
-            info: Es sagt, wann jemand kommt, nicht wie er geht.
-          - text: trippeln
+            info: "Es ist keine Art zu gehen. Auch wer rennt, kann zu spät kommen."
+          - text: "„sich verspäten“ ist ein Nomen und hat deshalb eine andere Wortart."
             correct: false
-            info: Trippeln ist Gehen mit kleinen, schnellen Schritten.
-        explanation: "Nur „sich verspäten“ ist keine Art zu gehen."
+            info: "„sich verspäten“ ist ein Verb. Die Wortart passt."
+          - text: "„sich verspäten“ ist länger als „gehen“ und passt darum nicht."
+            correct: false
+            info: "Die Länge spielt keine Rolle: „marschieren“ ist auch lang und gehört dazu."
+        explanation: "Dass zwei Dinge oft zusammen vorkommen, macht sie nicht zu einer Art derselben Sache."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Bens Liste"
     blocks:
       - type: open-task
         id: eigenes-feld
-        task: "Sammle ein Wortfeld zu „lachen“ oder zu „essen“: mindestens vier Wörter. Schreib zu zwei davon in einem Satz, worin sie sich unterscheiden."
+        task: |
+          Ben macht ein Plakat für die Klasse: „Wörter statt **lachen**“. Er schickt dir seine Liste: **kichern, glucksen, Witz,
+          prusten, kitzeln, gackern**. Schreib ihm, welche Wörter bleiben und welche er streichen muss. Erkläre auch,
+          worin sich zwei der Lach-Wörter unterscheiden.
         points:
-          - text: "Alle Wörter sind Verben."
+          - text: "„Witz“ muss weg, weil es ein Nomen ist und kein Verb."
             source: /wortfeld/wortfeld/#erklaerung
-          - text: "Jedes Wort besteht die Probe: Es ist eine Art zu lachen oder zu essen."
+          - text: "„kitzeln“ muss weg, weil man damit jemanden zum Lachen bringt. Es ist keine Art zu lachen."
             source: /wortfeld/wortfeld/#erklaerung
-          - text: "Du erklärst bei zwei Wörtern, was sie unterscheidet, zum Beispiel laut oder leise, schnell oder langsam."
+          - text: "„kichern“, „glucksen“, „prusten“ und „gackern“ bleiben: Jedes ist eine Art zu lachen."
+            source: /wortfeld/wortfeld/#erklaerung
+          - text: "Bei zwei Wörtern steht, was sie unterscheidet, zum Beispiel: „kichern“ ist leise, „prusten“ laut."
             source: /wortfeld/wortfeld/#erklaerung
         solution: |
-          lachen: kichern, glucksen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.
+          „Hallo Ben, streich ‚Witz‘, denn das ist ein Nomen. ‚kitzeln‘ streichst du auch: Damit bringt man jemanden zum
+          Lachen, aber es ist kein Lachen. kichern, glucksen, prusten und gackern bleiben („gackern“ sagt man auch für albernes Lachen). Kichern ist leise und
+          verstohlen, prusten bricht laut heraus.“

@@ -106,8 +106,8 @@
   zuRechts: "-"
 - botschaft: "ausflug"
   stufe: 2
-  text: "Der Ausflug ist abgesagt, wegen dem Regen halt."
-  zuLinks: "„wegen dem“ und das Füllwort „halt“"
+  text: "Der Ausflug ist abgesagt, wegen Regen halt, ne?"
+  zuLinks: "das Füllwort „halt“ und „ne?“ am Ende"
   zuRechts: "ein ganzer Satz"
 - botschaft: "ausflug"
   stufe: 3

@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Synonym, Gegenwort, Oberbegriff"
 description: "Wörter mit gleicher, gegenteiliger oder übergeordneter Bedeutung unterscheiden."
 competencies: ["wortfeld-und-synonyme"]
@@ -7,24 +8,35 @@ scope: |
   Oberbegriff fasst mehrere Dinge zusammen (Tier), ein Unterbegriff ist eine Art davon (Dackel). Teile eines Dings
   (Ast beim Baum) sind keine Unterbegriffe.
 blocks:
+  - type: text
+    text: |
+      Die Wörter eines Wortfelds sind ähnlich, aber nicht gleich. Wann darfst du eines gegen ein anderes tauschen? Das
+      brauchst du, wenn du in deinem Text nicht dreimal dasselbe Wort schreiben willst, ohne etwas Falsches zu sagen.
   - type: section
     id: einstieg
-    title: "Gleich oder gegen?"
+    title: "Drei Mal getauscht"
     blocks:
+      - type: text
+        text: |
+          Der Satz heißt: „**Unser Dackel ist mutig.**“ Drei Tausche:
+
+          - **A:** „Unser Dackel ist tapfer.“
+          - **B:** „Unser Dackel ist feige.“
+          - **C:** „Unser Hund ist mutig.“
       - type: single-choice
         id: einstieg-tausch
-        text: „Der Hund ist groß.“ Welches Wort kehrt den Sinn um?
+        text: "Welcher Tausch stimmt noch, verrät aber weniger über das Tier?"
         options:
-          - text: riesig
+          - text: "A, denn „tapfer“ sagt weniger als „mutig“."
             correct: false
-            info: Riesig heißt sehr groß, der Sinn bleibt ähnlich.
-          - text: braun
+            info: "„tapfer“ und „mutig“ sagen fast genau dasselbe."
+          - text: "B, denn „feige“ sagt nichts über Mut."
             correct: false
-            info: Braun sagt etwas über die Farbe.
-          - text: klein
+            info: "Doch, es sagt das Gegenteil. Damit stimmt der Satz nicht mehr."
+          - text: "C, denn „Hund“ lässt offen, welche Art es ist."
             correct: true
-            info: Das Gegenteil von groß.
-        explanation: Wörter können ähnlich, gegenteilig oder ohne Verbindung sein.
+            info: "Jeder Dackel ist ein Hund. Der Satz bleibt wahr, sagt aber weniger."
+        explanation: "Ein Tausch kann fast dasselbe sagen, das Gegenteil sagen oder weniger verraten."
   - type: section
     id: erklaerung
     title: "Vier Verbindungen"
@@ -36,33 +48,18 @@ blocks:
         term: "Gegenwort"
         explanation: "Ein Wort, das das Gegenteil bedeutet."
       - type: definition
-        term: "Oberbegriff"
-        explanation: "Ein Sammelname für mehrere Arten, zum Beispiel „Tier“."
-      - type: definition
-        term: "Unterbegriff"
-        explanation: "Eine Art davon, zum Beispiel „Dackel“."
-      - type: table
-        caption: "Wie Wörter zusammenhängen"
-        header: ["Verbindung", "Probe", "Beispiel"]
-        rows:
-          - ["**Synonym**", "Man kann tauschen, der Sinn bleibt fast gleich.", "mutig und tapfer"]
-          - ["**Gegenwort**", "Es sagt das Gegenteil.", "mutig und feige"]
-          - ["**Oberbegriff**", "Jeder Dackel ist ein Hund.", "Hund zu Dackel"]
-          - ["**Unterbegriff**", "Eine Art davon.", "Dackel zu Hund"]
+        term: "Oberbegriff und Unterbegriff"
+        explanation: "Der Oberbegriff ist ein Sammelname („Tier“), der Unterbegriff eine Art davon („Dackel“)."
       - type: text
         text: |
-          Zum gleichen **Thema** zu gehören reicht nicht: „Leine“ gehört zum Hund, ist aber weder Synonym noch Art.
-          Ein **Teil** ist keine Art: Der Ast ist ein Teil vom Baum, die Eiche ist eine Art Baum.
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "„Der Held ist **mutig**.“ Setz „tapfer“ ein: Der Sinn bleibt. Setz „feige“ ein: Der Sinn kehrt sich um."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Synonym: tauschbar. Gegenwort: Gegenteil. Oberbegriff: Sammelname. Unterbegriff: eine Art davon."
+          Tausch A war ein **Synonym**, Tausch B ein **Gegenwort**, Tausch C ein **Oberbegriff**. Oberbegriff und
+          Unterbegriff sind dieselbe Verbindung, nur von zwei Seiten: „Hund“ ist Oberbegriff zu „Dackel“, „Dackel“ ist
+          Unterbegriff zu „Hund“. Die Probe dafür: „Jeder Dackel ist ein Hund.“
+
+          Nicht alles, was zusammengehört, ist Synonym, Gegenwort oder Art: „Leine“ gehört zum Hund, ist aber nichts davon. Auch
+          ein Teil ist keine Art: Die Seite ist ein Teil vom Buch, der Comic ist eine Art Buch.
+
+          **Merke: Setz das neue Wort in den Satz und schau, was passiert. Nur ein Synonym lässt den Sinn gleich.**
   - type: section
     id: uebung
     title: "Übung"
@@ -97,19 +94,6 @@ blocks:
               seed: 1
           rejected:
             - answer: []
-      - type: matching
-        id: paare
-        text: "Wie hängen die Wörter zusammen?"
-        pairs:
-          - left: "leise und laut"
-            right: "Gegenwörter"
-          - left: "anfangen und beginnen"
-            right: "Synonyme"
-          - left: "Obst zu Apfel"
-            right: "Oberbegriff zu Unterbegriff"
-          - left: "Lenker zu Fahrrad"
-            right: "Teil zum Ganzen"
-        explanation: "Der Lenker ist ein Teil, keine Art von Fahrrad."
       - type: single-choice
         id: ersatz
         text: "Welches Wort kann in „Sie ist froh.“ an die Stelle von „froh“ treten, ohne den Sinn zu ändern?"
@@ -124,19 +108,39 @@ blocks:
             correct: false
             info: "Das ist das Gegenwort."
         explanation: "Die Probe ist der Tausch im Satz."
+      - type: single-choice
+        id: paare
+        text: "Ida sagt: „‚Lenker‘ ist ein Unterbegriff von ‚Fahrrad‘.“ Warum stimmt das nicht?"
+        options:
+          - text: "Ein Lenker ist kein Wort, das zum Fahrrad passt."
+            correct: false
+            info: "Er passt zum Fahrrad, sogar sehr. Das allein genügt aber nicht."
+          - text: "Ein Lenker ist ein Teil vom Fahrrad und keine Art von Fahrrad."
+            correct: true
+            info: "Probe: „Jeder Lenker ist ein Fahrrad“ stimmt nicht."
+          - text: "Ein Lenker ist das Gegenwort zu einem Fahrrad."
+            correct: false
+            info: "Zu Dingen wie dem Fahrrad gibt es kein Gegenteil."
+        explanation: "Teile sind keine Unterbegriffe."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Oles Plakat"
     blocks:
       - type: open-task
         id: wortstern
-        task: "Such dir ein Nomen oder Adjektiv und schreib auf: bei einem Adjektiv ein Synonym und ein Gegenwort, bei einem Nomen einen Oberbegriff und einen Unterbegriff, und einen Satz, in dem du ein Wort gegen das Synonym tauschst."
+        task: |
+          Ole schreibt am Plakat für das Tierheim. Zuerst stand dort: „**Minka ist eine muntere Katze. Den ganzen Tag
+          springt sie durchs Zimmer.**“ Dann hat er geändert: „**Minka ist ein träges Tier. Den ganzen Tag springt sie
+          durchs Zimmer.**“ Er fragt dich: „Klingt doch gleich, oder?“ Antworte ihm und schlag eine bessere Fassung vor,
+          die nicht „munter“ benutzt.
         points:
-          - text: "Jede Verbindung hast du mit ihrem Namen genannt."
+          - text: "„träge“ ist das Gegenwort zu „munter“: Der Satz sagt das Gegenteil und passt nicht zum Springen."
             source: /wortfeld/synonym-gegenwort/#erklaerung
-          - text: "Jede Verbindung besteht ihre Probe."
+          - text: "„Tier“ ist der Oberbegriff zu „Katze“: Der Satz bleibt wahr, verrät aber weniger."
             source: /wortfeld/synonym-gegenwort/#erklaerung
-          - text: "Der Satz klingt nach dem Tausch noch richtig."
+          - text: "Die bessere Fassung nimmt ein Synonym wie „lebhaft“ und sagt wieder „Katze“."
             source: /wortfeld/synonym-gegenwort/#erklaerung
         solution: |
-          „schnell“: Synonym „flink“, Gegenwort „langsam“. Satz: „Die flinke Katze fängt die Maus.“ statt „Die schnelle Katze …“.
+          „Nein, Ole. ‚träge‘ ist das Gegenteil von ‚munter‘, das passt nicht zum Springen. ‚Tier‘ stimmt zwar, aber
+          niemand weiß, dass Minka eine Katze ist. Besser: ‚Minka ist eine lebhafte Katze. Den ganzen Tag springt sie
+          durchs Zimmer.‘“

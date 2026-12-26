@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Ein Wort, zwei Bedeutungen"
 description: "Erkennen, welche Bedeutung eines mehrdeutigen Wortes im Satz gemeint ist."
 competencies: ["mehrdeutige-woerter"]
@@ -7,6 +8,10 @@ scope: |
   (Türschloss, Bauwerk), „Maus“ (Tier, Computermaus) und „Birne“ (Frucht, Glühbirne). Der Zusammenhang im Satz zeigt,
   welche Bedeutung gemeint ist.
 blocks:
+  - type: text
+    text: |
+      Bisher ging es um verschiedene Wörter, die zusammengehören. Manche einzelne Wörter haben aber **zwei Leben**: Sie klingen gleich und meinen
+      Verschiedenes. Wenn du das übersiehst, reden zwei Menschen aneinander vorbei, weil jeder etwas anderes versteht, als der andere meint.
   - type: section
     id: einstieg
     title: "Ein Missverständnis"
@@ -27,7 +32,7 @@ blocks:
           - text: "Tim kennt das Wort „sitzen“ nicht."
             correct: false
             info: "Er fragt nach der Bank, nicht nach dem Sitzen."
-        explanation: "Ein Wort, zwei Bedeutungen: Man nennt es mehrdeutig."
+        explanation: "Ein Wort kann zwei Bedeutungen haben."
   - type: section
     id: erklaerung
     title: "Der Satz entscheidet"
@@ -40,28 +45,18 @@ blocks:
         licence: CC0-1.0
       - type: definition
         term: "Mehrdeutiges Wort"
-        explanation: "Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat. Welche gemeint ist, sagt der Zusammenhang."
+        explanation: "Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat."
       - type: text
         text: |
-          **Ersatzprobe:** Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint. Du findest die Bedeutung mit den **Nachbarwörtern** im Satz: „Park“, „Lehne“ und „sitzen“ gehören zur
-          Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.
-      - type: table
-        caption: "Weitere mehrdeutige Wörter"
-        header: ["Wort", "Bedeutung 1", "Bedeutung 2"]
-        rows:
-          - ["Schloss", "an der Tür: man schließt es ab", "großes Haus: dort wohnte ein König"]
-          - ["Maus", "kleines Tier", "Gerät am Computer"]
-          - ["Birne", "Frucht", "Glühbirne, die leuchtet"]
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "„Das Schloss klemmt, der Schlüssel dreht nicht.“ „Schlüssel“ und „drehen“ zeigen: das Türschloss."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutung."
+          Oma und Tim meinen dasselbe Wort, aber verschiedene Dinge. Welche Bedeutung gemeint ist, verraten die
+          **Nachbarwörter**: Bei „sitzen“, „Park“ und „Lehne“ ist es die Sitzbank, bei „Konto“ und „sparen“ das
+          Geldinstitut. Prüfen kannst du es mit der **Ersatzprobe**: Setz statt „Bank“ „Sparkasse“ ein. „Ich sitze auf der
+          Sparkasse“ ergibt keinen Sinn, also ist es nicht gemeint.
+
+          So geht es auch bei anderen Wörtern: „Schloss“ ist ein Türschloss oder ein großes Haus, „Maus“ ein Tier oder ein
+          Gerät am Computer, „Birne“ eine Frucht oder eine Glühbirne.
+
+          **Merke: Nicht das Wort allein verrät die Bedeutung, sondern der ganze Satz.**
   - type: section
     id: uebung
     title: "Übung"
@@ -122,32 +117,34 @@ blocks:
         explanation: "Lies den ganzen Satz."
       - type: single-choice
         id: ersatzprobe
-        text: „Ich hole Geld von der Bank.“ Mit welchem Wort machst du die Ersatzprobe richtig?
+        text: „Der Schlüssel steckt im Schloss.“ Welcher Ersatz zeigt, was hier gemeint ist?
         options:
-          - text: „Ich hole Geld von der Sitzgelegenheit.“
+          - text: „Der Schlüssel steckt im Palast.“
             correct: false
-            info: "Der Satz klingt schief: Dort gibt es kein Geld zu holen."
-          - text: „Ich hole Geld von der Sparkasse.“
+            info: "Ein Palast ist ein Bauwerk. In ein Bauwerk steckt man keinen Schlüssel."
+          - text: „Der Schlüssel steckt im Schlüsselbund.“
+            correct: false
+            info: Ein Schlüsselbund ist keine Bedeutung von „Schloss“.
+          - text: „Der Schlüssel steckt im Türschloss.“
             correct: true
-            info: Der Sinn bleibt, also ist das Geldinstitut gemeint.
-          - text: „Ich hole Geld von der Lehne.“
-            correct: false
-            info: Eine Lehne ist nur ein Teil der Sitzbank.
+            info: Der Sinn bleibt, also ist das Türschloss gemeint.
         explanation: "Ersatzprobe: Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Papas Hahn"
     blocks:
       - type: open-task
         id: witz-erklaeren
-        task: "Erklär den Witz: „Ich habe mein ganzes Geld auf die Bank gelegt.“ – „Und wenn sich jemand draufsetzt?“ Schreib, was die erste Person meint und was die zweite versteht."
+        task: |
+          Deine kleine Cousine Mia hört Papa sagen: „**Der Hahn tropft, ich hole einen neuen.**“ Sie ruft: „Nein! Der
+          arme Hahn!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
         points:
-          - text: "Du nennst beide Bedeutungen von „Bank“."
+          - text: "Papa meint den Wasserhahn, ein Gerät an der Leitung."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Du sagst, welche die erste und welche die zweite Person meint."
+          - text: "Mia denkt an das Tier, den Hahn auf dem Hof."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Du zeigst ein Wort im Witz, das die Verwechslung möglich macht, zum Beispiel „draufsetzt“."
+          - text: "Die anderen Wörter im Satz verraten das Gerät: Es „tropft“, und man holt einfach einen neuen."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
         solution: |
-          Die erste Person meint das Geldinstitut: Dort liegt Geld auf einem Konto. Die zweite denkt an die Sitzbank:
-          Auf der kann man sitzen. Weil „Bank“ beides heißt, entsteht der Witz. Das Wort „draufsetzt“ zeigt die zweite Bedeutung.
+          „Mia, keine Angst: Papa meint den Wasserhahn an der Leitung. Du hast an das Tier auf dem Hof gedacht. Man merkt
+          es an den anderen Wörtern: Er tropft, und Papa holt einfach einen neuen.“

@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Wörter und Artikel im Vergleich"
 description: "Ähnliche Wörter finden und das Geschlecht von Nomen in verschiedenen Sprachen vergleichen."
 competencies: ["sprachen-vergleichen"]
@@ -8,9 +9,13 @@ scope: |
   spanisch „el, la“, italienisch „il, la“. Das Geschlecht desselben Dings kann von Sprache zu Sprache anders sein.
   Englisch hat nur „the“, Türkisch hat keinen bestimmten Artikel und kein Genus.
 blocks:
+  - type: text
+    text: |
+      Sprichwörter und Redewendungen gehören zu einer Sprache. Einzelne Wörter dagegen wandern oft, und manche klingen sogar ähnlich wie im Deutschen. Wenn du das
+      siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besser, warum man beim Lernen einer Sprache leicht „der“ statt „die“ sagt.
   - type: section
     id: einstieg
-    title: "Die Nacht in vielen Sprachen"
+    title: "Ein Wort in vielen Sprachen"
     blocks:
       - type: vue-component
         id: aehnlich
@@ -27,55 +32,31 @@ blocks:
             - answer: { auswahl: [] }
   - type: section
     id: erklaerung
-    title: "Ähnlich und anders"
+    title: "Ähnlich und doch anders"
     blocks:
       - type: text
-        text: |
-          Manche Wörter sehen in vielen Sprachen **ähnlich** aus. Oft stammen sie von einem gemeinsamen alten Wort.
-          Vergleiche immer die Buchstaben und den Klang. Ähnlich heißt aber noch nicht, dass die Bedeutung gleich ist.
+        text: "Manche Wörter sehen in vielen Sprachen ähnlich aus, weil sie von einem alten gemeinsamen Wort stammen. Polnisch heißt die Nacht „noc“, Russisch „ночь“ (etwa „notsch“). Die Wörter ähneln sich oft, bei den Artikeln ist das anders."
       - type: table
-        caption: "Wörter nebeneinander: Deutsch, Englisch, Französisch"
-        header: ["Deutsch", "Englisch", "Französisch"]
+        caption: "Sonne und Milch mit Artikel"
+        header: ["Sprache", "Sonne", "Milch"]
         rows:
-          - ["die Nacht", "the night", "la nuit"]
-          - ["die Milch", "the milk", "le lait"]
-          - ["die Sonne", "the sun", "le soleil"]
-          - ["das Buch", "the book", "le livre"]
-      - type: table
-        caption: "Dieselben Wörter: Spanisch, Italienisch, Türkisch"
-        header: ["Spanisch", "Italienisch", "Türkisch"]
-        rows:
-          - ["la noche", "la notte", "gece"]
-          - ["la leche", "il latte", "süt"]
-          - ["el sol", "il sole", "güneş"]
-          - ["el libro", "il libro", "kitap"]
-      - type: text
-        text: |
-          Auch andere Sprachen gehören dazu. Polnisch heißt Nacht „noc“ und Milch „mleko“. Russisch schreibt mit
-          anderen Buchstaben: „ночь“ (gesprochen etwa „notsch“) heißt Nacht.
+          - ["Deutsch", "die Sonne", "die Milch"]
+          - ["Englisch", "the sun", "the milk"]
+          - ["Französisch", "le soleil", "le lait"]
+          - ["Spanisch", "el sol", "la leche"]
+          - ["Italienisch", "il sole", "il latte"]
+          - ["Türkisch", "güneş", "süt"]
       - type: definition
         term: "Genus"
         explanation: "Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel."
-      - type: table
-        caption: "Welcher Artikel zeigt welches Genus?"
-        header: ["Sprache", "Artikel und Genus"]
-        rows:
-          - ["Deutsch", "der = männlich, die = weiblich, das = sächlich"]
-          - ["Französisch", "le = männlich, la = weiblich"]
-          - ["Spanisch", "el = männlich, la = weiblich"]
-          - ["Italienisch", "il = männlich, la = weiblich"]
-          - ["Englisch", "the für alle"]
-          - ["Türkisch", "kein Genus"]
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "Deutsch heißt es **die** Sonne (weiblich), italienisch **il** sole (männlich). Dasselbe Ding, verschiedenes Genus."
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache schließen."
+      - type: text
+        text: |
+          Die bestimmten Artikel im Deutschen sind „der“ (männlich), „die“ (weiblich) und „das“ (sächlich). Französisch, Spanisch und Italienisch haben
+          nur männlich („le“, „el“, „il“) und weiblich („la“). Englisch hat als bestimmten Artikel nur „the“, Türkisch hat
+          keinen bestimmten Artikel und kein Genus. Die Sonne ist auf Deutsch weiblich, auf Französisch, Spanisch und Italienisch männlich. Lern deshalb jedes Nomen
+          mit seinem Artikel.
+
+          **Merke: Vom Artikel in einer Sprache kannst du nicht auf den in einer anderen schließen.**
   - type: section
     id: uebung
     title: "Übung"
@@ -120,33 +101,37 @@ blocks:
               seed: 1
           rejected:
             - answer: { auswahl: [] }
-      - type: matching
+      - type: single-choice
         id: artikel-zuordnen
-        text: "Ordne jedem Nomen das Genus zu."
-        pairs:
-          - left: "französisch „la lune“"
-            right: "weiblich"
-          - left: "italienisch „il latte“"
-            right: "männlich"
-          - left: "deutsch „das Buch“"
-            right: "sächlich"
-          - left: "türkisch „ay“"
-            right: "hat kein Genus"
-        explanation: "Schau auf den Artikel. Türkische Nomen haben kein Genus."
+        text: "Jan weiß: Französisch „la lune“ ist weiblich. Er sagt: „Dann ist auch der deutsche Mond weiblich.“ Was stimmt?"
+        options:
+          - text: "Er hat recht, denn es ist dasselbe Ding."
+            correct: false
+            info: "Dasselbe Ding kann in zwei Sprachen verschiedenes Genus haben."
+          - text: "Er hat unrecht: Deutsch sagt „der Mond“, also männlich. Jede Sprache hat ihr eigenes Genus."
+            correct: true
+            info: "Richtig. Lern das Genus mit dem Wort."
+          - text: "Er hat unrecht, weil Französisch gar kein Genus kennt."
+            correct: false
+            info: "Französisch kennt männlich und weiblich."
+        explanation: "Das Genus gehört zum Wort in einer Sprache, nicht zum Ding."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Lucías Frage"
     blocks:
       - type: open-task
         id: eigene-reihe
-        task: "Such dir ein Ding, zum Beispiel aus der Tabelle. Schreib seinen Namen auf Deutsch mit Artikel und dazu in zwei anderen Sprachen auf. Schreib einen Satz dazu: Was ist ähnlich, was ist anders?"
+        task: |
+          Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el puente (auf Deutsch: Brücke),
+          also männlich. Und la leche, die Milch, ist weiblich wie bei euch. Dann heißt es sicher der Brücke, oder?**“
+          Antworte ihr.
         points:
-          - text: "Das deutsche Wort steht mit Artikel da."
+          - text: "Nein: Es heißt „die Brücke“, weiblich, obwohl „el puente“ männlich ist."
             source: /sprachen/woerter-und-artikel/#erklaerung
-          - text: "Zwei Wörter aus anderen Sprachen stehen da, mit Artikel, wenn die Sprache einen hat."
+          - text: "Dass „la leche“ und „die Milch“ beide weiblich sind, ist kein Muster, auf das man sich verlassen kann."
             source: /sprachen/woerter-und-artikel/#erklaerung
-          - text: "Dein Satz nennt etwas Ähnliches oder etwas Anderes, das man an den Wörtern sieht."
+          - text: "Rat: Jedes deutsche Nomen mit seinem Artikel lernen."
             source: /sprachen/woerter-und-artikel/#erklaerung
         solution: |
-          „die Milch“, französisch „le lait“, italienisch „il latte“. Anders: Deutsch ist das Wort weiblich,
-          Französisch und Italienisch männlich. Ähnlich: „lait“ und „latte“ beginnen beide mit l.
+          „Lucía, deine Idee zu vergleichen ist gut, aber hier klappt sie nicht: Es heißt ‚die Brücke‘. Bei der Milch
+          passt es zufällig. Lern am besten jedes Wort gleich mit Artikel: die Brücke, die Milch.“

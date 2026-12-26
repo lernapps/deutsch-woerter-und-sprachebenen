@@ -3,8 +3,8 @@ format: 2
 strand: deutsch/sprache
 title: Wörter und Sprachebenen
 intro: |
-  Wörter hängen zusammen, und Sätze klingen verschieden. Hier lernst du, wie ein Wort mit anderen Wörtern verbunden
-  ist. Und du hörst, ob ein Satz gesprochen oder geschrieben, alltäglich oder gebildet klingt.
+  Dasselbe lässt sich sehr verschieden sagen: mit einem anderen Wort, in einer anderen Sprache, locker oder genau. Wer
+  die Unterschiede kennt, wird richtig verstanden. Du fängst bei den Wörtern an, die zusammengehören.
 languages: [de]
 chapters: [wortfeld, bedeutungen, redewendungen, sprachen, muendlich, ebenen]
 scope:

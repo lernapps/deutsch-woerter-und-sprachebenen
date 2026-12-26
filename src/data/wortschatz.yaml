@@ -68,7 +68,7 @@
   }
 - {
     "id": "sprechen",
-    "kern": { "wort": "sprechen", "art": "nomen" },
+    "kern": { "wort": "sprechen", "art": "verb" },
     "nachbarn":
       [
         { "wort": "flüstern", "art": "verb", "verbindungen": ["wortfeld"] },
@@ -127,7 +127,7 @@
   }
 - {
     "id": "sehen",
-    "kern": { "wort": "sehen", "art": "nomen" },
+    "kern": { "wort": "sehen", "art": "verb" },
     "nachbarn":
       [
         { "wort": "blicken", "art": "verb", "verbindungen": ["wortfeld"] },
@@ -160,16 +160,13 @@
             ],
         },
         {
-          "satz": "Die Sonne blendet so, dass Lina ___ muss.",
-          "passt": ["blinzeln"],
+          "satz": "Lina ___ gebannt auf den Zauberer.",
+          "passt": ["starrt"],
           "falsch":
             [
-              {
-                "wort": "starren",
-                "grund": "„starren“ heißt lange mit offenen Augen schauen. Geblendet geht das nicht.",
-              },
-              { "wort": "spähen", "grund": "„spähen“ heißt: heimlich oder suchend schauen." },
-              { "wort": "glotzen", "grund": "„glotzen“ ist dumm oder unhöflich schauen." },
+              { "wort": "blinzelt", "grund": "„blinzeln“ heißt: die Augen kurz zukneifen." },
+              { "wort": "späht", "grund": "„spähen“ heißt: heimlich oder suchend schauen." },
+              { "wort": "träumt", "grund": "„träumen“ tut man im Schlaf." },
             ],
         },
       ],
@@ -182,7 +179,7 @@
         { "wort": "heiter", "art": "adjektiv", "verbindungen": ["synonym"] },
         { "wort": "vergnügt", "art": "adjektiv", "verbindungen": ["synonym"] },
         { "wort": "froh", "art": "adjektiv", "verbindungen": ["synonym"] },
-        { "wort": "munter", "art": "adjektiv", "verbindungen": ["synonym"] },
+        { "wort": "lustig", "art": "adjektiv", "verbindungen": ["synonym"] },
         { "wort": "traurig", "art": "adjektiv", "verbindungen": ["gegenwort"] },
         { "wort": "betrübt", "art": "adjektiv", "verbindungen": ["gegenwort"] },
         { "wort": "laut", "art": "adjektiv", "verbindungen": [], "hinweis": "sagt etwas über den Klang" },

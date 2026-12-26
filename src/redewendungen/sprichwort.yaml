@@ -1,4 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+
 title: "Redewendung oder Sprichwort?"
 description: "Redewendungen und Sprichwörter unterscheiden und passend zur Situation verwenden."
 competencies: ["redewendungen"]
@@ -6,6 +7,10 @@ scope: |
   Ein Sprichwort ist ein ganzer, fester Satz, der einen Rat oder eine Erfahrung ausspricht, zum Beispiel „Übung macht
   den Meister“. Eine Redewendung ist nur ein Teil eines Satzes und wird angepasst: „Ich drücke dir die Daumen.“
 blocks:
+  - type: text
+    text: |
+      Du kennst jetzt Redewendungen, die du in deinen Satz einbaust. Manche feste Wendungen sind selbst ein ganzer Satz.
+      Die brauchst du, wenn jemand Trost oder einen Rat sucht und du nicht lange reden willst.
   - type: section
     id: einstieg
     title: "Ganzer Satz oder Baustein?"
@@ -17,46 +22,28 @@ blocks:
           - text: "Das erste ist ein ganzer Satz mit einer Lehre, das zweite nur eine Wortgruppe."
             correct: true
             info: "Richtig: Das erste ist ein Sprichwort."
-          - text: "Das erste ist wörtlich gemeint, das zweite nie benutzt."
+          - text: "Das erste ist wörtlich gemeint, das zweite benutzt niemand."
             correct: false
             info: "Beide sind gebräuchlich."
-          - text: "Das erste ist neu, das zweite alt."
+          - text: "Das erste ist länger, deshalb gilt es als Sprichwort."
             correct: false
-            info: "Das Alter ist nicht der Unterschied."
+            info: "Die Länge ist nicht der Unterschied."
         explanation: "Sprichwörter sind ganze Sätze."
   - type: section
     id: erklaerung
-    title: "Zwei Arten fester Wendungen"
+    title: "Ein fester Rat"
     blocks:
       - type: definition
         term: "Sprichwort"
         explanation: "Ein ganzer, fester Satz mit einem Rat oder einer Erfahrung."
-      - type: table
-        caption: "So unterscheidest du sie"
-        header:
-          - Merkmal
-          - Redewendung / Sprichwort
-        rows:
-          - - Form
-            - Teil eines Satzes / ganzer Satz
-          - - ändert sich?
-            - passt sich an / bleibt fast gleich
-          - - Zweck
-            - bildhaft sagen / Rat geben
       - type: text
         text: |
-          Probe: Kannst du „ich“, „du“ oder „gestern“ einsetzen? „Du **drückst** mir die Daumen.“ Das ist eine
-          Redewendung. „Gestern hatte Morgenstund Gold im Mund“ klingt falsch: Das Sprichwort bleibt, wie es ist.
-      - type: example
-        title: "Beispiel"
-        blocks:
-          - type: text
-            text: "Paul übt jeden Tag Jonglieren und es klappt endlich. Oma sagt: „Übung macht den Meister.“"
-      - type: note
-        title: "Merke"
-        blocks:
-          - type: text
-            text: "Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen eigenen Satz."
+          „die Daumen drücken“ braucht noch eine Person und eine Zeit: „Du **drückst** mir die Daumen.“ Deshalb ist es
+          eine Redewendung. „Ende gut, alles gut“ ist schon fertig. Setzt du „gestern“ hinein, klingt es falsch: „Gestern war Ende gut, alles gut.“ So kannst du die beiden unterscheiden.
+
+          Ein Sprichwort passt, wenn die **Lage** zur Lehre passt. Frag also zuerst, was gerade passiert, und dann, welcher Rat dazu passt.
+
+          **Merke: Ein Sprichwort bleibt, wie es ist. Eine Redewendung passt du an deinen Satz an.**
   - type: section
     id: uebung
     title: "Übung"
@@ -87,9 +74,9 @@ blocks:
           - text: „Morgenstund hat Gold im Mund.“
             correct: true
             info: Ein fester Satz mit einem Rat.
-          - text: „den Faden verlieren“
+          - text: „Gestern habe ich den Faden verloren.“
             correct: false
-            info: "Man passt es an: „Ich verlor den Faden.“"
+            info: "Ein ganzer Satz, aber keine Lehre: Du hast ihn mit der Redewendung selbst gebaut."
         explanation: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
       - type: single-choice
         id: gestern-probe
@@ -135,18 +122,21 @@ blocks:
         explanation: "Das Sprichwort muss zur Lage passen."
   - type: section
     id: offen
-    title: "Jetzt du"
+    title: "Jan will aufgeben"
     blocks:
       - type: open-task
         id: kurze-geschichte
-        task: "Schreib eine kurze Geschichte (drei bis vier Sätze), an deren Ende ein Sprichwort passt, und baue vorher eine Redewendung ein."
+        task: |
+          Dein Bruder Jan ist heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich
+          höre auf, ich bin einfach zu blöd dafür.**“ Antworte ihm. Nimm ein Sprichwort und eine Redewendung, und erkläre,
+          warum dein Sprichwort zu ihm passt.
         points:
-          - text: "Am Ende steht ein Sprichwort als ganzer Satz."
+          - text: "Das Sprichwort passt zum ersten Versuch, zum Beispiel „Aller Anfang ist schwer“ oder „Übung macht den Meister“, und steht als ganzer Satz da."
             source: /redewendungen/sprichwort/#erklaerung
-          - text: "Die Redewendung ist in deinen Satz eingebaut und passt sich an (Person, Zeit)."
+          - text: "Deine Erklärung sagt: Er ist erst am Anfang oder braucht Übung, es liegt nicht daran, dass er blöd ist."
             source: /redewendungen/sprichwort/#erklaerung
-          - text: "Beide passen zu dem, was in der Geschichte passiert."
+          - text: "Die Redewendung ist an deinen Satz angepasst, zum Beispiel „Ich drücke dir die Daumen“."
             source: /redewendungen/sprichwort/#erklaerung
         solution: |
-          „Heute fuhr ich zum ersten Mal Skateboard. Mein Bruder drückte mir die Daumen. Ich fiel dreimal hin. Aller
-          Anfang ist schwer.“
+          „Jan, aller Anfang ist schwer! Du fährst erst seit heute, da fällt jeder hin. Du bist nicht blöd, du brauchst
+          Übung. Ich drücke dir die Daumen für morgen.“
