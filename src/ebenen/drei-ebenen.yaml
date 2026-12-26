@@ -51,7 +51,7 @@ blocks:
       - type: text
         text: |
           „voll keinen Bock“ ist Alltagssprache, „mag keinen Brokkoli“ Standardsprache, „lehnt den Verzehr ab“
-          Bildungssprache. Dort stehen oft Nomen statt Verben: Aus „essen“ wird „der Verzehr“. Zwischen den drei Ebenen
+          Bildungssprache. Dort stehen oft Nomen statt Verben: Aus „essen“ wird „der Verzehr“. Solche Sätze klingen auch geschrieben: Ganz oben treffen sich beide Regler. Zwischen den drei Ebenen
           liegen fünf Stufen:
       - type: table
         caption: "Die fünf Stufen auf dem Regler"
@@ -59,9 +59,11 @@ blocks:
         rows:
           - ["1", "viel Umgangssprache auf einmal"]
           - ["2", "ein Rest davon, etwa „echt“"]
-          - ["3 Standard", "schlichte Wörter"]
+          - ["3", "schlichte Standardsprache"]
           - ["4", "gehobene, genaue Wörter"]
           - ["5", "Fachwörter, Nomen statt Verben"]
+      - type: text
+        text: "Auch 4 und 5 sind Standardsprache, nur dichter."
       - type: text
         text: "**Merke: Alltagssprache ist nicht falsch, sie passt nur nicht überall.**"
   - type: section

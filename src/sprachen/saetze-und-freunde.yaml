@@ -36,8 +36,8 @@ blocks:
       - type: text
         text: |
           Im Deutschen steht das Verb im Aussagesatz an **zweiter Stelle**: „Jeden Tag **trinke** ich Milch.“ Steht etwas
-          anderes vorn als „ich“, rutscht „ich“ hinter das Verb. Im Englischen steht das Subjekt direkt vor dem Verb:
-          „Every day **I drink** milk.“ Wer etwas tut, heißt **Subjekt**, hier „I“. Im Türkischen steht das Verb am Ende, und „ich“ steckt mit darin: „süt
+          anderes vorn als „ich“, rutscht „ich“ hinter das Verb. Wer etwas tut, heißt **Subjekt**. Im Englischen steht es
+          direkt vor dem Verb: „Every day **I drink** milk.“ Im Italienischen steht es, wenn man es nennt, meist auch davor. Im Türkischen steht das Verb am Ende, und „ich“ steckt mit darin: „süt
           **içerim**“, wörtlich „Milch trinke-ich“. 
 
           Auch einzelne Wörter führen in die Irre.

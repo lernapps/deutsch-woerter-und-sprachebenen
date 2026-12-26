@@ -38,7 +38,7 @@ blocks:
         explanation: "Die Wörter malen ein Bild, gemeint ist etwas anderes."
   - type: section
     id: erklaerung
-    title: "Das Bild und die Meinung"
+    title: "Das Bild und das Gemeinte"
     blocks:
       - type: definition
         term: "Redewendung"
@@ -46,7 +46,7 @@ blocks:
       - type: text
         text: |
           Das Bild mit den Tomaten kann niemand wirklich meinen: Gemüse auf den Augen ist Unsinn. Die Person will sagen,
-          dass du etwas nicht siehst, als wäre dir die Sicht verdeckt. Das Bild ist das **Wörtliche**, die Meinung das
+          dass du etwas nicht siehst, als wäre dir die Sicht verdeckt. Das Bild ist das **Wörtliche**, das Gemeinte das
           **Übertragene**.
 
           Kennst du eine Redewendung nicht, hilft dir die **Situation**: Was passiert gerade? Die Wörter einer Redewendung

@@ -117,7 +117,7 @@ blocks:
         explanation: "Lies den ganzen Satz."
       - type: single-choice
         id: ersatzprobe
-        text: „Der Schlüssel steckt im Schloss.“ Mit welchem Satz machst du die Ersatzprobe richtig?
+        text: „Der Schlüssel steckt im Schloss.“ Welcher Ersatz zeigt, was hier gemeint ist?
         options:
           - text: „Der Schlüssel steckt im Palast.“
             correct: false
@@ -131,20 +131,20 @@ blocks:
         explanation: "Ersatzprobe: Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint."
   - type: section
     id: offen
-    title: "Mias Maus"
+    title: "Papas Hahn"
     blocks:
       - type: open-task
         id: witz-erklaeren
         task: |
-          Deine kleine Cousine Mia hört Papa sagen: „**Die Maus klickt nicht mehr, ich hole eine neue.**“ Sie ruft: „Nein!
-          Die arme Maus!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
+          Deine kleine Cousine Mia hört Papa sagen: „**Der Hahn tropft, ich hole einen neuen.**“ Sie ruft: „Nein! Der
+          arme Hahn!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
         points:
-          - text: "Papa meint die Computermaus, ein Gerät."
+          - text: "Papa meint den Wasserhahn, ein Gerät an der Leitung."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Mia denkt an das Tier."
+          - text: "Mia denkt an das Tier, den Hahn auf dem Hof."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
-          - text: "Das Wort „klickt“ verrät das Gerät, denn eine echte Maus klickt nicht."
+          - text: "Die anderen Wörter im Satz verraten das Gerät: Es „tropft“, und man holt einfach einen neuen."
             source: /bedeutungen/zwei-bedeutungen/#erklaerung
         solution: |
-          „Mia, keine Angst: Papa meint die Computermaus, das ist ein Gerät. Du hast an das Tier gedacht. Man merkt es am
-          Wort ‚klickt‘: Ein Tier klickt nicht, die Computermaus schon.“
+          „Mia, keine Angst: Papa meint den Wasserhahn an der Leitung. Du hast an das Tier auf dem Hof gedacht. Man merkt
+          es an den anderen Wörtern: Er tropft, und Papa holt einfach einen neuen.“

@@ -3,7 +3,7 @@
 - id: "frage-fassung"
   text: "Welche Fassung passt auf diese Stufe: {stufe}?"
 - id: "frage-situation"
-  text: "{situation} Welche Fassung passt?"
+  text: "{situation} Welche Fassung klingt am ehesten danach?"
 - id: "frage-reihe"
   text: "Ordne von „{links}“ (oben) nach „{rechts}“ (unten)."
 - id: "legende"

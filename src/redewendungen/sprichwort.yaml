@@ -74,9 +74,9 @@ blocks:
           - text: „Morgenstund hat Gold im Mund.“
             correct: true
             info: Ein fester Satz mit einem Rat.
-          - text: „den Faden verlieren“
+          - text: „Gestern habe ich den Faden verloren.“
             correct: false
-            info: "Man passt es an: „Ich verlor den Faden.“"
+            info: "Ein ganzer Satz, aber keine Lehre: Du hast ihn mit der Redewendung selbst gebaut."
         explanation: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
       - type: single-choice
         id: gestern-probe
@@ -127,7 +127,7 @@ blocks:
       - type: open-task
         id: kurze-geschichte
         task: |
-          Dein Bruder Jan hat heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich
+          Dein Bruder Jan ist heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich
           höre auf, ich bin einfach zu blöd dafür.**“ Antworte ihm. Nimm ein Sprichwort und eine Redewendung, und erkläre,
           warum dein Sprichwort zu ihm passt.
         points:

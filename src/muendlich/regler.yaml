@@ -20,7 +20,7 @@ blocks:
         text: "„**ey, äh, kommst du heut? also, wegen dem Hund und so**“"
       - type: true-false
         id: getippt
-        text: "Diese Nachricht ist geschriebene Sprache, weil sie getippt ist."
+        text: "Diese Nachricht klingt wie geschrieben, weil sie getippt ist."
         answer: false
         explanation: "Sie ist zwar getippt, aber wie geredet gebaut: „ey“, „äh“, „und so“. Es zählt der Bau."
   - type: section
@@ -50,9 +50,9 @@ blocks:
           - text: "„Der Ausflug fällt heut leider aus.“"
             correct: true
             info: "Richtig: ein ganzer Satz mit genau einem Zeichen vom Reden, dem „heut“."
-          - text: "„Wegen des Regens erfolgt eine Verschiebung der Wanderung auf den nächsten Sonntag.“"
+          - text: "„Du, der Ausflug fällt heut aus.“"
             correct: false
-            info: "Nomen statt Verb („Verschiebung“): Das ist Stufe 5."
+            info: "Zwei Zeichen vom Reden, „Du,“ und „heut“: Das ist Stufe 2."
           - text: "„Also, das, das Wandern, äh, nee, heut nich!“"
             correct: false
             info: "Füllwörter, Wiederholung, „nich“: Das ist Stufe 1."

@@ -16,9 +16,9 @@
   zuRechts: "-"
 - botschaft: "drache"
   stufe: 4
-  text: "Der Drache verzichtet lieber auf Brokkoli."
+  text: "Der Drache verschmäht Brokkoli."
   zuLinks: "-"
-  zuRechts: "das gehobene „verzichtet auf“"
+  zuRechts: "das gehobene „verschmäht“"
 - botschaft: "drache"
   stufe: 5
   text: "Der Drache lehnt den Verzehr von Brokkoli entschieden ab."
@@ -31,8 +31,8 @@
   zuRechts: "-"
 - botschaft: "wasser"
   stufe: 2
-  text: "Das Wasser wird echt schnell heiß."
-  zuLinks: "das lockere „echt“"
+  text: "Das Wasser ist gleich am Kochen."
+  zuLinks: "„am Kochen“ ist locker"
   zuRechts: "ein ganzer Satz"
 - botschaft: "wasser"
   stufe: 3
@@ -56,8 +56,8 @@
   zuRechts: "-"
 - botschaft: "pflanze"
   stufe: 2
-  text: "Die Blume braucht echt mal Wasser."
-  zuLinks: "„echt mal“"
+  text: "Die Blume will mal wieder Wasser."
+  zuLinks: "„will mal wieder“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "pflanze"
   stufe: 3
@@ -81,8 +81,8 @@
   zuRechts: "-"
 - botschaft: "sieg"
   stufe: 2
-  text: "Wir haben echt locker gewonnen."
-  zuLinks: "„echt locker“"
+  text: "Wir haben die locker besiegt."
+  zuLinks: "„die“ und „locker“"
   zuRechts: "ein ganzer Satz"
 - botschaft: "sieg"
   stufe: 3
@@ -116,9 +116,9 @@
   zuRechts: "-"
 - botschaft: "eis"
   stufe: 4
-  text: "Mein Eis ist in der Sonne vollständig geschmolzen."
+  text: "Mein Eis ist vollständig geschmolzen."
   zuLinks: "-"
-  zuRechts: "das genaue „vollständig“ und die Angabe „in der Sonne“"
+  zuRechts: "das genaue „vollständig“"
 - botschaft: "eis"
   stufe: 5
   text: "Durch die starke Sonneneinstrahlung kam es zum Schmelzen des Speiseeises."
@@ -131,9 +131,9 @@
   zuRechts: das Fachwort „Wassertemperatur“
 - botschaft: pflanze
   stufe: 5
-  text: Pflanzen benötigen Wasserzufuhr.
+  text: Pflanzen sind auf Wasserzufuhr angewiesen.
   zuLinks: "-"
-  zuRechts: das Nomen „Wasserzufuhr“
+  zuRechts: das Nomen „Wasserzufuhr“ und „angewiesen sein auf“
 - botschaft: wasser
   stufe: 3
   text: Das Wasser in dem kleinen Topf wird jetzt ziemlich schnell heiß.
