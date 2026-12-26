@@ -179,16 +179,17 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Orchestrator für den Creator: Gemergt (PR #3). Stehendes Ja des Creators: „guck Dir die PRs an und merge, wenn es für Dich schlüssig ist“
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Katalog-Eintrag macht der Orchestrator; Titel, Kapitel und Klassenstufen unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Nie auf main pushen (Auftrag): der Plan geht über einen kleinen PR nach main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: entry unchanged) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -200,24 +201,24 @@ page, which a link. -->
 
 ### Phases reached
 
-Commit; Recherche, Plan und Musterseite abgehakt (Antworten vom Orchestrator an Stelle des Creators). Veröffentlicht ist
-noch nichts: Vorschau-PR 3 ist offen, den Merge macht der Orchestrator.
+Commit; Recherche, Plan, Musterseite und Veröffentlichung abgehakt (Antworten vom Orchestrator an Stelle des Creators).
+Veröffentlicht: PR 3 vom Orchestrator gemergt, Lauf `Pages` grün, neuer Inhalt unter der Adresse bestätigt.
 
 ### Creator turns after the plan
 
-0 direkte Nachrichten des Creators; 1 Ja des Orchestrators zu Recherche und Plan.
+0 direkte Nachrichten des Creators. Vom Orchestrator: Ja zu Recherche und Plan, eine Nacharbeit (Ablenker, Quellen der
+fremdsprachigen Sätze), Meldung des Merges.
 
 ### Where I had to guess
 
 - Das Ja des Orchestrators („weiter bis Fertig“) gilt auch für die Musterseite.
 - Branch `ueberarbeitung` statt `increment/02-…`.
-- Nach den Korrekturen aus der Abschlussprüfung habe ich Lerner- und Fach-Check nicht wiederholt, nur die
+- Nach den Korrekturen aus Abschlussprüfung und Nacharbeit habe ich Lerner- und Fach-Check nicht wiederholt, nur die
   automatischen Prüfungen.
 
 ### Offen
 
 - Der Regler wertet eine Stufe daneben als richtig; die Rückmeldung bei Richtig/Falsch ist allgemein (beides
   Komponente bzw. Laufzeit).
-- Einige Übungen lassen sich an der Form oder am Buchstabenvergleich ablesen (Signalwort, ähnliche Wörter,
-  Redewendungen).
-- Fremdsprachige Sätze nicht gegen eine Quelle geprüft; Tastatur und Screenreader nicht getestet.
+- Die Übungen zu ähnlichen Wörtern lassen sich durch Buchstabenvergleich lösen.
+- Tastatur und Screenreader nicht getestet.
