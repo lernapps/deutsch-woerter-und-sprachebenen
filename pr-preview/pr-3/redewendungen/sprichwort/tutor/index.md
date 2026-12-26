@@ -125,7 +125,7 @@ Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
   - ✓ „Wer anderen eine Grube gräbt, fällt selbst hinein.“ – Ein ganzer Satz mit einer Lehre.
   - ✗ „jemandem eine Grube graben“ – Das ist nur ein Baustein: „Er grub ihr eine Grube.“
   - ✓ „Morgenstund hat Gold im Mund.“ – Ein fester Satz mit einem Rat.
-  - ✗ „den Faden verlieren“ – Man passt es an: „Ich verlor den Faden.“
+  - ✗ „Gestern habe ich den Faden verloren.“ – Ein ganzer Satz, aber keine Lehre: Du hast ihn mit der Redewendung selbst gebaut.
 - Lösung: „Wer anderen eine Grube gräbt, fällt selbst hinein.“; „Morgenstund hat Gold im Mund.“
 - Erklärung: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
 - Link: [../?via=tutor#welche-sprichwoerter](../?via=tutor#welche-sprichwoerter)
@@ -168,7 +168,7 @@ Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
 
 ### Aufgabe kurze-geschichte
 
-- Aufgabe: Dein Bruder Jan hat heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich höre auf, ich bin einfach zu blöd dafür.**“ Antworte ihm. Nimm ein Sprichwort und eine Redewendung, und erkläre, warum dein Sprichwort zu ihm passt.
+- Aufgabe: Dein Bruder Jan ist heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich höre auf, ich bin einfach zu blöd dafür.**“ Antworte ihm. Nimm ein Sprichwort und eine Redewendung, und erkläre, warum dein Sprichwort zu ihm passt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Das Sprichwort passt zum ersten Versuch, zum Beispiel „Aller Anfang ist schwer“ oder „Übung macht den Meister“, und steht als ganzer Satz da. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)

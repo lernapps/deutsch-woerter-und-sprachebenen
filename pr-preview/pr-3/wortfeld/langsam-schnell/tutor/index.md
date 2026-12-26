@@ -239,7 +239,7 @@ Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemü
   - Nr. 6: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: plaudert, murmelt, flüstert, ruft. → Lösung: ruft
   - Nr. 7: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: flehen, brüllen, plaudern, stottern. → Lösung: plaudern
   - Nr. 8: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: träumt, glotzt, späht, blinzelt. → Lösung: späht
-  - Nr. 9: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, starren, glotzen, spähen. → Lösung: blinzeln
+  - Nr. 9: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, blinzelt, träumt, späht. → Lösung: starrt
   - Nr. 10: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: rast, hüpft, kriecht, marschiert. → Lösung: kriecht
   - Nr. 11: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: rennt, stampft, schleicht, kriecht. → Lösung: schleicht
   - Nr. 12: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: marschieren, rasen, schleichen, schlendern. → Lösung: schlendern
@@ -254,7 +254,7 @@ Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemü
   - Nr. 21: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: murmelt, ruft, flüstert, plaudert. → Lösung: ruft
   - Nr. 22: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: plaudern, stottern, flehen, brüllen. → Lösung: plaudern
   - Nr. 23: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: späht, blinzelt, glotzt, träumt. → Lösung: späht
-  - Nr. 24: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, spähen, starren, glotzen. → Lösung: blinzeln
+  - Nr. 24: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, späht, blinzelt, träumt. → Lösung: starrt
   - Nr. 25: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, kriecht, rennt, stampft. → Lösung: schleicht
   - Nr. 26: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: schlendern, marschieren, schleichen, rasen. → Lösung: schlendern
   - Nr. 27: Welches Wort passt am besten in den Satz? Die Schnecke ___ mit Höchstgeschwindigkeit über den Frühstückstisch. Wörter: schlurft, schleicht, rast, trödelt. → Lösung: rast
@@ -262,7 +262,7 @@ Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemü
   - Nr. 29: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: murmelt, plaudert, flüstert, ruft. → Lösung: ruft
   - Nr. 30: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: flehen, plaudern, stottern, brüllen. → Lösung: plaudern
   - Nr. 31: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: blinzelt, träumt, späht, glotzt. → Lösung: späht
-  - Nr. 32: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, glotzen, spähen, starren. → Lösung: blinzeln
+  - Nr. 32: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, träumt, späht, blinzelt. → Lösung: starrt
   - Nr. 33: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: hüpft, kriecht, rast, marschiert. → Lösung: kriecht
   - Nr. 34: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, stampft, rennt, kriecht. → Lösung: schleicht
   - Nr. 35: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: schleichen, schlendern, marschieren, rasen. → Lösung: schlendern
@@ -271,7 +271,7 @@ Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemü
   - Nr. 38: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: ruft, murmelt, plaudert, flüstert. → Lösung: ruft
   - Nr. 39: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: stottern, flehen, plaudern, brüllen. → Lösung: plaudern
   - Nr. 40: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: glotzt, blinzelt, späht, träumt. → Lösung: späht
-  - Nr. 41: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: glotzen, spähen, starren, blinzeln. → Lösung: blinzeln
+  - Nr. 41: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: träumt, späht, blinzelt, starrt. → Lösung: starrt
   - Nr. 42: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: marschiert, kriecht, hüpft, rast. → Lösung: kriecht
   - Nr. 43: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, stampft, kriecht, rennt. → Lösung: schleicht
   - Nr. 44: Welches Wort passt am besten in den Satz? Die Schnecke ___ mit Höchstgeschwindigkeit über den Frühstückstisch. Wörter: schleicht, schlurft, rast, trödelt. → Lösung: rast

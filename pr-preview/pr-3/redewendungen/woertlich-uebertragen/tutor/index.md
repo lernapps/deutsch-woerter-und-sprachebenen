@@ -57,12 +57,12 @@ Bild: Ein Gesicht, auf dessen Augen zwei rote Tomaten liegen. Bildunterschrift: 
 
 - Aufgabe `einstieg-tomaten` (unten)
 
-### Das Bild und die Meinung
+### Das Bild und das Gemeinte
 
 - **Redewendung**: Eine feste Wortgruppe mit übertragener Bedeutung: Man meint etwas anderes, als die Wörter sagen.
 
 Das Bild mit den Tomaten kann niemand wirklich meinen: Gemüse auf den Augen ist Unsinn. Die Person will sagen,
-dass du etwas nicht siehst, als wäre dir die Sicht verdeckt. Das Bild ist das **Wörtliche**, die Meinung das
+dass du etwas nicht siehst, als wäre dir die Sicht verdeckt. Das Bild ist das **Wörtliche**, das Gemeinte das
 **Übertragene**.
 
 Kennst du eine Redewendung nicht, hilft dir die **Situation**: Was passiert gerade? Die Wörter einer Redewendung

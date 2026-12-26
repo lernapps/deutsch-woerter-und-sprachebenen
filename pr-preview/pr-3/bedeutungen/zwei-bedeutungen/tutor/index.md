@@ -83,7 +83,7 @@ Gerät am Computer, „Birne“ eine Frucht oder eine Glühbirne.
 
 - Aufgabe `ersatzprobe` (unten)
 
-### Mias Maus
+### Papas Hahn
 
 - Aufgabe `witz-erklaeren` (unten)
 
@@ -214,7 +214,7 @@ Nr. | r.wendung | r.wort | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F
 
 ### Aufgabe ersatzprobe
 
-- Aufgabe: „Der Schlüssel steckt im Schloss.“ Mit welchem Satz machst du die Ersatzprobe richtig?
+- Aufgabe: „Der Schlüssel steckt im Schloss.“ Welcher Ersatz zeigt, was hier gemeint ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Der Schlüssel steckt im Palast.“ – Ein Palast ist ein Bauwerk. In ein Bauwerk steckt man keinen Schlüssel.
@@ -226,12 +226,12 @@ Nr. | r.wendung | r.wort | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F
 
 ### Aufgabe witz-erklaeren
 
-- Aufgabe: Deine kleine Cousine Mia hört Papa sagen: „**Die Maus klickt nicht mehr, ich hole eine neue.**“ Sie ruft: „Nein! Die arme Maus!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
+- Aufgabe: Deine kleine Cousine Mia hört Papa sagen: „**Der Hahn tropft, ich hole einen neuen.**“ Sie ruft: „Nein! Der arme Hahn!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Papa meint die Computermaus, ein Gerät. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P2 (Inhalt) Mia denkt an das Tier. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P3 (Inhalt) Das Wort „klickt“ verrät das Gerät, denn eine echte Maus klickt nicht. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-- Musterantwort: „Mia, keine Angst: Papa meint die Computermaus, das ist ein Gerät. Du hast an das Tier gedacht. Man merkt es am Wort ‚klickt‘: Ein Tier klickt nicht, die Computermaus schon.“
+  - P1 (Inhalt) Papa meint den Wasserhahn, ein Gerät an der Leitung. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+  - P2 (Inhalt) Mia denkt an das Tier, den Hahn auf dem Hof. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+  - P3 (Inhalt) Die anderen Wörter im Satz verraten das Gerät: Es „tropft“, und man holt einfach einen neuen. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+- Musterantwort: „Mia, keine Angst: Papa meint den Wasserhahn an der Leitung. Du hast an das Tier auf dem Hof gedacht. Man merkt es an den anderen Wörtern: Er tropft, und Papa holt einfach einen neuen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#witz-erklaeren](../?via=tutor#witz-erklaeren)

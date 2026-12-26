@@ -91,7 +91,7 @@ genauer: Fachwörter, Nomen statt Verben, lange genaue Sätze. Auf dem Regler li
 ### Welche Fassung passt wohin?
 
 Die Situation legt fest, welche Ebene passt: Unter Freunden Alltagssprache, in Briefen an Unbekannte und für
-kleine Kinder Standardsprache, in Sachbüchern Bildungssprache. Auf dieser Seite geht es nur um das Erkennen.
+kleine Kinder Standardsprache, in Sachbüchern Bildungssprache.
 
 ## Gehört nicht dazu
 

@@ -48,7 +48,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ähnliche Wörter finden und das Geschlecht von Nomen in verschiedenen Sprachen vergleichen.
 
-Wörter gibt es in jeder Sprache, und manche klingen sogar ähnlich wie im Deutschen. Wenn du das
+Sprichwörter und Redewendungen gehören zu einer Sprache. Einzelne Wörter dagegen wandern oft, und manche klingen sogar ähnlich wie im Deutschen. Wenn du das
 siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besser, warum man beim Lernen einer Sprache leicht „der“ statt „die“ sagt.
 
 ### Ein Wort in vielen Sprachen
@@ -57,7 +57,7 @@ siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besse
 
 ### Ähnlich und doch anders
 
-Manche Wörter sehen in vielen Sprachen ähnlich aus, weil sie von einem alten gemeinsamen Wort stammen. Polnisch heißt die Nacht „noc“, Russisch „ночь“ (etwa „notsch“). Wie steht es mit den Artikeln?
+Manche Wörter sehen in vielen Sprachen ähnlich aus, weil sie von einem alten gemeinsamen Wort stammen. Polnisch heißt die Nacht „noc“, Russisch „ночь“ (etwa „notsch“). Die Wörter ähneln sich oft, bei den Artikeln ist das anders.
 
 Sonne und Milch mit Artikel:
 - Sprache | Sonne | Milch
@@ -72,7 +72,7 @@ Sonne und Milch mit Artikel:
 
 Die bestimmten Artikel im Deutschen sind „der“ (männlich), „die“ (weiblich) und „das“ (sächlich). Französisch, Spanisch und Italienisch haben
 nur männlich („le“, „el“, „il“) und weiblich („la“). Englisch hat als bestimmten Artikel nur „the“, Türkisch hat
-keinen bestimmten Artikel und kein Genus. Die Sonne ist auf Deutsch weiblich, in den drei anderen Sprachen männlich. Lern deshalb jedes Nomen
+keinen bestimmten Artikel und kein Genus. Die Sonne ist auf Deutsch weiblich, auf Französisch, Spanisch und Italienisch männlich. Lern deshalb jedes Nomen
 mit seinem Artikel.
 
 **Merke: Vom Artikel in einer Sprache kannst du nicht auf den in einer anderen schließen.**
@@ -180,7 +180,7 @@ mit seinem Artikel.
 
 ### Aufgabe eigene-reihe
 
-- Aufgabe: Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el puente, die Brücke, also männlich. Und la leche, die Milch, ist weiblich wie bei euch. Dann heißt es sicher der Brücke, oder?**“ Antworte ihr.
+- Aufgabe: Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el puente (auf Deutsch: Brücke), also männlich. Und la leche, die Milch, ist weiblich wie bei euch. Dann heißt es sicher der Brücke, oder?**“ Antworte ihr.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Nein: Es heißt „die Brücke“, weiblich, obwohl „el puente“ männlich ist. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)

@@ -64,7 +64,7 @@ Mia sammelt Wörter für ihren Weg zur Schule: **rennen, schlendern, Schuh, wart
 
 „rennen“ und „schlendern“ gehören zusammen, weil beide eine **Art** sind, sich fortzubewegen. „Schuh“ ist ein
 Nomen, kein Verb: In einem Wortfeld stehen nur Wörter derselben Wortart. „warten“ ist zwar ein Verb, aber keine
-Art der Bewegung. Deshalb hilft dir eine Probe: Sag laut „X ist eine Art, sich fortzubewegen“. Beim
+Art der Bewegung. Deshalb hilft dir eine Probe: Sag laut „X ist eine Art, sich fortzubewegen“. Bei
 „hüpfen“ klingt das richtig, beim „ankommen“ nicht, denn das sagt nur, dass ein Weg endet.
 
 **Merke: Ins Wortfeld gehört, was dieselbe Wortart hat und eine Art derselben Sache ist.**
@@ -206,6 +206,6 @@ Art der Bewegung. Deshalb hilft dir eine Probe: Sag laut „X ist eine Art, sich
   - P2 (Inhalt) „kitzeln“ muss weg, weil man damit jemanden zum Lachen bringt. Es ist keine Art zu lachen. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
   - P3 (Inhalt) „kichern“, „glucksen“, „prusten“ und „gackern“ bleiben: Jedes ist eine Art zu lachen. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
   - P4 (Inhalt) Bei zwei Wörtern steht, was sie unterscheidet, zum Beispiel: „kichern“ ist leise, „prusten“ laut. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
-- Musterantwort: „Hallo Ben, streich ‚Witz‘, denn das ist ein Nomen. ‚kitzeln‘ streichst du auch: Damit bringt man jemanden zum Lachen, aber es ist kein Lachen. kichern, glucksen, prusten und gackern bleiben. Kichern ist leise und verstohlen, prusten bricht laut heraus.“
+- Musterantwort: „Hallo Ben, streich ‚Witz‘, denn das ist ein Nomen. ‚kitzeln‘ streichst du auch: Damit bringt man jemanden zum Lachen, aber es ist kein Lachen. kichern, glucksen, prusten und gackern bleiben („gackern“ sagt man auch für albernes Lachen). Kichern ist leise und verstohlen, prusten bricht laut heraus.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-feld](../?via=tutor#eigenes-feld)
