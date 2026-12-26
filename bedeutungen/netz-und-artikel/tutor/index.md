@@ -48,15 +48,16 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei manchen Wörtern zeigen Artikel oder Mehrzahl, welche Bedeutung gemeint ist.
 
-### Gleich und doch nicht gleich
+Bisher hat der ganze Satz entschieden. Manchmal verrät schon ein kleines Wort wie der Artikel, was gemeint ist. Das
+brauchst du, wenn du ein Schild oder eine Nachricht schreibst: Eine falsche Form sagt etwas ganz anderes.
+
+### Beim Zahnarzt
 
 - Aufgabe `einstieg-kiefer` (unten)
 
 ### Artikel und Mehrzahl
 
-Bild: Links ein Vorhängeschloss mit Schlüsselloch, rechts ein Schloss mit zwei Türmen. Bildunterschrift: Zweimal „das Schloss“: Hier hilft nur der Satz
-
-Wenn Artikel oder Mehrzahl sich unterscheiden:
+Wo Artikel oder Mehrzahl den Unterschied zeigen:
 - Wort | Bedeutung | Mehrzahl
 - **der** Kiefer | Knochen, in dem die Zähne sitzen | die Kiefer
 - **die** Kiefer | Nadelbaum | die Kiefern
@@ -65,16 +66,12 @@ Wenn Artikel oder Mehrzahl sich unterscheiden:
 - **die** Leiter / **der** Leiter | zum Klettern / Person, die leitet | die Leitern / die Leiter
 - die Mutter | Frau mit Kind / Teil zur Schraube | die **Mütter** / die **Muttern**
 
-Bei „Schloss“ ist der Artikel gleich (**das** Schloss) und die Mehrzahl auch (die Schlösser). Dann hilft nur
-der **Zusammenhang** im Satz.
+Nicht bei jedem Wort geht das: „das Schloss“ hat in beiden Bedeutungen denselben Artikel und dieselbe Mehrzahl,
+„die Schlösser“. Dann hilft wieder nur der Satz.
 
-**Beispiel: Beispiel**
+**Merke: Schau zuerst auf Artikel und Mehrzahl, dann auf die anderen Wörter.**
 
-„Im Wald stehen viele Kiefern.“ Die Mehrzahl „Kiefern“ gibt es nur beim Baum.
-
-**Merke: Merke**
-
-Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz.
+Bild: Links ein Vorhängeschloss mit Schlüsselloch, rechts ein Schloss mit zwei Türmen. Bildunterschrift: Zweimal „das Schloss“: Hier hilft nur der Satz
 
 ### Übung
 
@@ -86,28 +83,32 @@ Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz.
 
 - Aufgabe `form-einsetzen` (unten)
 
-### Jetzt du
+### Toms Plakat
 
 - Aufgabe `zwei-saetze` (unten)
 
 ### Aufgabe einstieg-kiefer
 
-- Aufgabe: Beim Zahnarzt: „Mein ___ tut weh.“ Was gehört in die Lücke?
+- Aufgabe: Jemand klagt: „___ Kiefer tut weh.“ Was gehört in die Lücke?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kiefer (der) – „Mein“ passt zu „der Kiefer“: der Knochen mit den Zähnen.
-  - ✗ Kiefer (die) – „die Kiefer“ ist ein Baum, und dann hieße es „meine Kiefer“.
-  - ✗ Kiefern (die) – „Kiefern“ ist die Mehrzahl vom Baum, dann hieße es „tun weh“.
-- Lösung: Kiefer (der)
-- Erklärung: Der Artikel verändert die Bedeutung.
+  - ✓ Mein – „Mein“ passt zu „der Kiefer“: der Knochen mit den Zähnen.
+  - ✗ Meine – „die Kiefer“ ist ein Baum. Bäume tun nicht weh.
+  - ✗ Meinen – „Meinen“ passt nicht zu „Wer oder was tut weh?“. Frag, was weh tut: der Kiefer, also „Mein Kiefer“.
+- Lösung: Mein
+- Erklärung: Am Artikel oder Begleiter erkennst du, welcher Kiefer gemeint ist.
 - Link: [../?via=tutor#einstieg-kiefer](../?via=tutor#einstieg-kiefer)
 
 ### Aufgabe artikel-bedeutung
 
-- Aufgabe: Ordne jeder Form die Bedeutung zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: die Bänke – Möbel zum Sitzen; die Banken – Häuser für Geld; der Kiefer – Knochen im Mund; die Kiefer im Garten – ein Nadelbaum
-- Erklärung: Mehrzahl und Artikel trennen die Bedeutungen.
+- Aufgabe: Lisa schreibt: „Wir treffen uns bei den Banken im Park.“ Omar wundert sich. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Banken“ sind Häuser für Geld, die im Park zum Sitzen heißen „Bänke“. – Die Mehrzahl verrät die Bedeutung.
+  - ✗ „Banken“ ist nur die vornehmere Form von „Bänke“. – Beide Formen sind gewöhnlich, sie meinen aber Verschiedenes.
+  - ✗ „Banken“ ist falsch, es gibt nur die Einzahl „Bank“. – Es gibt zwei Mehrzahlen: „Bänke“ und „Banken“.
+- Lösung: „Banken“ sind Häuser für Geld, die im Park zum Sitzen heißen „Bänke“.
+- Erklärung: Bänke zum Sitzen, Banken für Geld.
 - Link: [../?via=tutor#artikel-bedeutung](../?via=tutor#artikel-bedeutung)
 
 ### Aufgabe baenke-saetze
@@ -215,12 +216,13 @@ Erst auf Artikel und Mehrzahl schauen, dann auf die anderen Wörter im Satz.
 
 ### Aufgabe zwei-saetze
 
-- Aufgabe: Wähl „Kiefer“, „Bank“, „Leiter“ oder „Mutter“. Schreib zwei Sätze, in denen der Artikel oder die Mehrzahl die Bedeutung zeigt, und schreib die verräterische Form dazu.
+- Aufgabe: Tom malt ein Plakat fürs Schulfest und bittet dich, es zu prüfen: „**Auf den neuen Banken im Hof könnt ihr euch ausruhen. Am Bastelstand fehlen noch zwei Mütter für die Schrauben. Die Leiter steht unter dem Kiefer. Treffpunkt ist am Schloss.**“ Verbessere, was falsch ist, erkläre Tom, was er sonst gesagt hätte, und mach den letzten Satz eindeutig.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beide Sätze nutzen dasselbe Wort in verschiedener Bedeutung. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
-  - P2 (Inhalt) In jedem Satz steht ein Artikel oder eine Mehrzahlform, die nur zu dieser Bedeutung passt. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
-  - P3 (Inhalt) Du hast die Form zu jedem Satz genannt. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
-- Musterantwort: „Im Park stehen zwei Bänke.“ (die Bänke: Sitzbank) „Beide Banken haben heute zu.“ (die Banken: Geldinstitut)
+  - P1 (Inhalt) „Banken“ wird „Bänken“: Banken sind Häuser für Geld, sitzen kann man auf Bänken. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+  - P2 (Inhalt) „Mütter“ wird „Muttern“: Mütter sind Frauen mit Kindern, zur Schraube gehören Muttern. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+  - P3 (Inhalt) „unter dem Kiefer“ wird „unter der Kiefer“: Gemeint ist der Baum, „der Kiefer“ ist der Knochen im Mund. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+  - P4 (Inhalt) Bei „Schloss“ hilft der Artikel nicht: Du ergänzt Wörter, die zeigen, ob das Gebäude oder das Türschloss gemeint ist. Quelle: [/bedeutungen/netz-und-artikel/#erklaerung](../../../bedeutungen/netz-und-artikel/#erklaerung)
+- Musterantwort: „Auf den neuen Bänken im Hof könnt ihr euch ausruhen.“ Banken sind Häuser für Geld, sitzen kann man auf Bänken. „Am Bastelstand fehlen noch zwei Muttern für die Schrauben.“ Mütter sind Frauen mit Kindern. „Die Leiter steht unter der Kiefer.“ Gemeint ist der Baum, der Kiefer ist der Knochen im Mund. „Die Leiter“ bleibt, gemeint ist das Gerät. „Treffpunkt ist am alten Schloss neben dem Park.“ „Schloss“ allein könnte auch ein Türschloss sein.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zwei-saetze](../?via=tutor#zwei-saetze)

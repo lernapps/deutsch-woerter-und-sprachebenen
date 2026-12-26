@@ -48,30 +48,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter eines Wortfelds nach dem Tempo ordnen und das genau passende Wort in einen Satz setzen.
 
+Du weißt jetzt, welche Wörter in ein Wortfeld gehören. Aber darfst du einfach irgendeines nehmen? Wenn du erzählst,
+warum du zu spät warst, macht es einen Unterschied, ob du „gerannt“ oder „getrödelt“ bist. Deine Zuhörer glauben
+dir nur, wenn das Wort zu dem passt, was passiert ist.
+
 ### Ein komischer Satz
 
 - Aufgabe `einstieg-satz` (unten)
 
-### Fein unterscheiden
+### Ordnen auf einem Regler
 
-Ordnen geht mit vielen Wortfeldern. Hier siehst du es am Sprechen, von leise nach laut. Danach ordnest du
-selbst: Wörter für das Gehen und das Fahren, von langsam nach schnell.
+Im Feld „gehen“ stehen Wörter, die sich im **Tempo** unterscheiden. Du kannst sie auf einen **Regler** legen: eine
+Leiste mit fünf Stufen zwischen zwei Gegensätzen, hier „langsam“ und „schnell“. Was am langsamsten ist, liegt
+ganz links, was am schnellsten ist, ganz rechts. Andere Felder lassen sich anders ordnen, das Sprechen zum
+Beispiel von leise nach laut: flüstern, sagen, brüllen.
 
-Sprechen: oben leise, unten laut:
-- Wort | Das bedeutet es
-- flüstern | ganz leise, ohne Stimme
-- murmeln | leise und undeutlich
-- sagen | das einfache Wort
-- rufen | laut, damit man es weit hört
-- brüllen | sehr laut, so laut man kann
+Welches Wort in einen Satz passt, verraten die anderen Wörter im Satz: „gemütlich“, „wie der Blitz“,
+„auf Zehenspitzen“.
 
-**Beispiel: Beispiel**
-
-„Der Bus ___ durch die Fußgängerzone.“ Er fährt im Schritttempo: **kriecht** passt, **rast** wäre gefährlich und falsch.
-
-**Merke: Merke**
-
-Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leise, gemütlich, schnell.
+**Merke: Die Wörter eines Felds sind nicht gleich. Der ganze Satz entscheidet, welches passt.**
 
 ### Übung
 
@@ -79,9 +74,11 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
 
 - Aufgabe `reihe` (unten)
 
+- Aufgabe `gemuetlich-rasen` (unten)
+
 - Aufgabe `einsetzen` (unten)
 
-### Jetzt du
+### Der Wandertag in der Zeitung
 
 - Aufgabe `schnecke-satz` (unten)
 
@@ -91,10 +88,10 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Feuerwehrleute gehen nie zu Fuß. – Sie gehen oft zu Fuß. Schau auf das Verb.
-  - ✓ „schlendern“ heißt gemütlich gehen, bei einem Brand eilt es. – Richtig. Das Wort sagt, wie man geht.
-  - ✗ Der Satz hat zu wenige Wörter. – Er ist kurz, aber vollständig.
-- Lösung: „schlendern“ heißt gemütlich gehen, bei einem Brand eilt es.
-- Erklärung: Wörter eines Wortfelds unterscheiden sich. Deshalb passt nicht jedes in jeden Satz.
+  - ✓ „schlendern“ heißt gemütlich gehen, aber bei einem Brand eilt es. – Richtig. Das Wort sagt, wie man geht.
+  - ✗ „schlendern“ ist gar kein Wort für das Gehen. – Doch: Schlendern ist eine Art zu gehen.
+- Lösung: „schlendern“ heißt gemütlich gehen, aber bei einem Brand eilt es.
+- Erklärung: Die Wörter eines Wortfelds unterscheiden sich. Deshalb passt nicht jedes in jeden Satz.
 - Link: [../?via=tutor#einstieg-satz](../?via=tutor#einstieg-satz)
 
 ### Aufgabe einordnen
@@ -153,9 +150,7 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 44: Alle Wörter gehören zum Wortfeld „gehen“. Tipp bei jedem die Stufe an: 1 ist „langsam“, 5 ist „schnell“. 1. „eilen“ 2. „sich schleppen“ 3. „rennen“ 4. „gehen“ → Lösung: 1. „eilen“: Stufe 4 von 5, näher an „schnell“ 2. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 3. „rennen“: Stufe 5 von 5, ganz bei „schnell“ 4. „gehen“: Stufe 3 von 5, in der Mitte
   - Nr. 45: Alle Wörter gehören zum Wortfeld „gehen“. Tipp bei jedem die Stufe an: 1 ist „langsam“, 5 ist „schnell“. 1. „gehen“ 2. „sich schleppen“ 3. „rennen“ 4. „schlendern“ → Lösung: 1. „gehen“: Stufe 3 von 5, in der Mitte 2. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 3. „rennen“: Stufe 5 von 5, ganz bei „schnell“ 4. „schlendern“: Stufe 2 von 5, näher an „langsam“
   - Nr. 46: Alle Wörter gehören zum Wortfeld „gehen“. Tipp bei jedem die Stufe an: 1 ist „langsam“, 5 ist „schnell“. 1. „eilen“ 2. „rennen“ 3. „schlendern“ 4. „sich schleppen“ → Lösung: 1. „eilen“: Stufe 4 von 5, näher an „schnell“ 2. „rennen“: Stufe 5 von 5, ganz bei „schnell“ 3. „schlendern“: Stufe 2 von 5, näher an „langsam“ 4. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“
-  - Nr. 47: Alle Wörter gehören zum Wortfeld „gehen“. Tipp bei jedem die Stufe an: 1 ist „langsam“, 5 ist „schnell“. 1. „rennen“ 2. „gehen“ 3. „sich schleppen“ 4. „eilen“ → Lösung: 1. „rennen“: Stufe 5 von 5, ganz bei „schnell“ 2. „gehen“: Stufe 3 von 5, in der Mitte 3. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 4. „eilen“: Stufe 4 von 5, näher an „schnell“
-  - Nr. 48: Alle Wörter gehören zum Wortfeld „gehen“. Tipp bei jedem die Stufe an: 1 ist „langsam“, 5 ist „schnell“. 1. „rennen“ 2. „eilen“ 3. „sich schleppen“ 4. „schlendern“ → Lösung: 1. „rennen“: Stufe 5 von 5, ganz bei „schnell“ 2. „eilen“: Stufe 4 von 5, näher an „schnell“ 3. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 4. „schlendern“: Stufe 2 von 5, näher an „langsam“
-- Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe reihe
 
@@ -212,9 +207,19 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 43: Wortfeld „gehen“: Ordne die Wörter von „langsam“ (oben) nach „schnell“ (unten). 1. „eilen“ 2. „rennen“ 3. „schlendern“ 4. „gehen“ → Lösung: 1. „schlendern“: Stufe 2 von 5, näher an „langsam“ 2. „gehen“: Stufe 3 von 5, in der Mitte 3. „eilen“: Stufe 4 von 5, näher an „schnell“ 4. „rennen“: Stufe 5 von 5, ganz bei „schnell“
   - Nr. 44: Wortfeld „gehen“: Ordne die Wörter von „langsam“ (oben) nach „schnell“ (unten). 1. „rennen“ 2. „schlendern“ 3. „eilen“ 4. „gehen“ → Lösung: 1. „schlendern“: Stufe 2 von 5, näher an „langsam“ 2. „gehen“: Stufe 3 von 5, in der Mitte 3. „eilen“: Stufe 4 von 5, näher an „schnell“ 4. „rennen“: Stufe 5 von 5, ganz bei „schnell“
   - Nr. 45: Wortfeld „gehen“: Ordne die Wörter von „langsam“ (oben) nach „schnell“ (unten). 1. „gehen“ 2. „schlendern“ 3. „rennen“ 4. „eilen“ → Lösung: 1. „schlendern“: Stufe 2 von 5, näher an „langsam“ 2. „gehen“: Stufe 3 von 5, in der Mitte 3. „eilen“: Stufe 4 von 5, näher an „schnell“ 4. „rennen“: Stufe 5 von 5, ganz bei „schnell“
-  - Nr. 46: Wortfeld „gehen“: Ordne die Wörter von „langsam“ (oben) nach „schnell“ (unten). 1. „eilen“ 2. „sich schleppen“ 3. „rennen“ 4. „schlendern“ → Lösung: 1. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 2. „schlendern“: Stufe 2 von 5, näher an „langsam“ 3. „eilen“: Stufe 4 von 5, näher an „schnell“ 4. „rennen“: Stufe 5 von 5, ganz bei „schnell“
-  - Nr. 47: Wortfeld „gehen“: Ordne die Wörter von „langsam“ (oben) nach „schnell“ (unten). 1. „schlendern“ 2. „eilen“ 3. „sich schleppen“ 4. „rennen“ → Lösung: 1. „sich schleppen“: Stufe 1 von 5, ganz bei „langsam“ 2. „schlendern“: Stufe 2 von 5, näher an „langsam“ 3. „eilen“: Stufe 4 von 5, näher an „schnell“ 4. „rennen“: Stufe 5 von 5, ganz bei „schnell“
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 45 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe gemuetlich-rasen
+
+- Aufgabe: Jonas schreibt: „Oma raste gemütlich zum Bäcker.“ Warum passt das nicht zusammen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „rasen“ sagt, dass es sehr schnell geht, „gemütlich“ sagt das Gegenteil. – Zwei Wörter im selben Satz widersprechen sich.
+  - ✗ „rasen“ darf man nur für Autos sagen, nicht für Menschen. – Auch Menschen können rasen, wenn sie sehr schnell laufen.
+  - ✗ Ein Bäcker ist zu nah, um dorthin zu rasen. – Wie weit es ist, steht nicht im Satz.
+- Lösung: „rasen“ sagt, dass es sehr schnell geht, „gemütlich“ sagt das Gegenteil.
+- Erklärung: Ein Verb und ein anderes Wort im Satz dürfen sich nicht widersprechen.
+- Link: [../?via=tutor#gemuetlich-rasen](../?via=tutor#gemuetlich-rasen)
 
 ### Aufgabe einsetzen
 
@@ -234,7 +239,7 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 6: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: plaudert, murmelt, flüstert, ruft. → Lösung: ruft
   - Nr. 7: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: flehen, brüllen, plaudern, stottern. → Lösung: plaudern
   - Nr. 8: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: träumt, glotzt, späht, blinzelt. → Lösung: späht
-  - Nr. 9: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, starren, glotzen, spähen. → Lösung: blinzeln
+  - Nr. 9: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, blinzelt, träumt, späht. → Lösung: starrt
   - Nr. 10: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: rast, hüpft, kriecht, marschiert. → Lösung: kriecht
   - Nr. 11: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: rennt, stampft, schleicht, kriecht. → Lösung: schleicht
   - Nr. 12: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: marschieren, rasen, schleichen, schlendern. → Lösung: schlendern
@@ -249,7 +254,7 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 21: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: murmelt, ruft, flüstert, plaudert. → Lösung: ruft
   - Nr. 22: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: plaudern, stottern, flehen, brüllen. → Lösung: plaudern
   - Nr. 23: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: späht, blinzelt, glotzt, träumt. → Lösung: späht
-  - Nr. 24: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, spähen, starren, glotzen. → Lösung: blinzeln
+  - Nr. 24: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, späht, blinzelt, träumt. → Lösung: starrt
   - Nr. 25: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, kriecht, rennt, stampft. → Lösung: schleicht
   - Nr. 26: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: schlendern, marschieren, schleichen, rasen. → Lösung: schlendern
   - Nr. 27: Welches Wort passt am besten in den Satz? Die Schnecke ___ mit Höchstgeschwindigkeit über den Frühstückstisch. Wörter: schlurft, schleicht, rast, trödelt. → Lösung: rast
@@ -257,7 +262,7 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 29: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: murmelt, plaudert, flüstert, ruft. → Lösung: ruft
   - Nr. 30: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: flehen, plaudern, stottern, brüllen. → Lösung: plaudern
   - Nr. 31: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: blinzelt, träumt, späht, glotzt. → Lösung: späht
-  - Nr. 32: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: blinzeln, glotzen, spähen, starren. → Lösung: blinzeln
+  - Nr. 32: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: starrt, träumt, späht, blinzelt. → Lösung: starrt
   - Nr. 33: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: hüpft, kriecht, rast, marschiert. → Lösung: kriecht
   - Nr. 34: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, stampft, rennt, kriecht. → Lösung: schleicht
   - Nr. 35: Welches Wort passt am besten in den Satz? Am Sonntag ___ wir gemütlich an den Schaufenstern vorbei. Wörter: schleichen, schlendern, marschieren, rasen. → Lösung: schlendern
@@ -266,23 +271,23 @@ Lies den ganzen Satz. Die anderen Wörter verraten, welche Art du brauchst: leis
   - Nr. 38: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: ruft, murmelt, plaudert, flüstert. → Lösung: ruft
   - Nr. 39: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: stottern, flehen, plaudern, brüllen. → Lösung: plaudern
   - Nr. 40: Welches Wort passt am besten in den Satz? Der Detektiv ___ heimlich durch den Türspalt. Wörter: glotzt, blinzelt, späht, träumt. → Lösung: späht
-  - Nr. 41: Welches Wort passt am besten in den Satz? Die Sonne blendet so, dass Lina ___ muss. Wörter: glotzen, spähen, starren, blinzeln. → Lösung: blinzeln
+  - Nr. 41: Welches Wort passt am besten in den Satz? Lina ___ gebannt auf den Zauberer. Wörter: träumt, späht, blinzelt, starrt. → Lösung: starrt
   - Nr. 42: Welches Wort passt am besten in den Satz? Die Schnecke ___ ganz langsam über das Salatblatt. Wörter: marschiert, kriecht, hüpft, rast. → Lösung: kriecht
   - Nr. 43: Welches Wort passt am besten in den Satz? Auf Zehenspitzen ___ Ida am schlafenden Baby vorbei. Wörter: schleicht, stampft, kriecht, rennt. → Lösung: schleicht
   - Nr. 44: Welches Wort passt am besten in den Satz? Die Schnecke ___ mit Höchstgeschwindigkeit über den Frühstückstisch. Wörter: schleicht, schlurft, rast, trödelt. → Lösung: rast
   - Nr. 45: Welches Wort passt am besten in den Satz? „Das ist geheim“, ___ Mia ihrem Freund ins Ohr. Wörter: brüllt, stottert, flüstert, ruft. → Lösung: flüstert
   - Nr. 46: Welches Wort passt am besten in den Satz? „Hier bin ich!“, ___ Ben laut über den See. Wörter: flüstert, plaudert, ruft, murmelt. → Lösung: ruft
-  - Nr. 47: Welches Wort passt am besten in den Satz? Beim Tee ___ Oma und Opa gemütlich über früher. Wörter: flehen, stottern, plaudern, brüllen. → Lösung: plaudern
-- Hier stehen die Nummern 1 bis 47 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 46 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe schnecke-satz
 
-- Aufgabe: Schreib zwei Sätze über dasselbe Tier, das sich bewegt: einmal ganz langsam, einmal ganz schnell. Nimm verschiedene Wörter aus dem Wortfeld „Fortbewegung“.
+- Aufgabe: Lea schreibt für die Schülerzeitung: „**Wir gingen durch den Wald. Später gingen wir den Berg hoch. Am Ende gingen alle zum Bus.**“ Sie findet das langweilig. Ihre Notizen: - Wald: tiefer Matsch, jeder Schritt war schwer. - Berg: Alle waren erschöpft. - Bus: Er hupte und wollte abfahren. Schreib die drei Sätze neu, jedes Mal mit einem anderen Wort statt „gingen“. Erkläre Lea bei einem Satz, warum dein Wort zur Notiz passt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jeder Satz hat ein eigenes Verb der Fortbewegung, nicht zweimal „gehen“ oder „laufen“. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
-  - P2 (Inhalt) Das Verb passt zum Tempo des Satzes. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
-  - P3 (Inhalt) Ein weiteres Wort im Satz zeigt das Tempo, zum Beispiel „gemütlich“ oder „wie der Blitz“. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
-- Musterantwort: „Der Dackel schlendert gemütlich durch den Garten.“ „Der Dackel rennt wie der Blitz zum Futternapf.“
+  - P1 (Inhalt) Im Wald steht ein Wort für schwere Schritte, zum Beispiel „stapfen“, nicht „schlendern“. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
+  - P2 (Inhalt) Am Berg steht ein langsames Wort für Müde, zum Beispiel „sich schleppen“, nicht „rennen“. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
+  - P3 (Inhalt) Am Bus steht ein schnelles Wort wie „rennen“ oder „eilen“, weil der Bus abfahren wollte. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
+  - P4 (Inhalt) Deine Erklärung nennt etwas aus der Notiz, zum Beispiel den Matsch oder den hupenden Bus. Quelle: [/wortfeld/langsam-schnell/#erklaerung](../../../wortfeld/langsam-schnell/#erklaerung)
+- Musterantwort: „Wir stapften durch den Wald. Später schleppten wir uns den Berg hoch. Am Ende rannten alle zum Bus.“ Zum Wald: „stapfen“ passt, weil im tiefen Matsch jeder Schritt schwer war.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#schnecke-satz](../?via=tutor#schnecke-satz)

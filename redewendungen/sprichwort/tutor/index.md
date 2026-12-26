@@ -48,30 +48,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Redewendungen und Sprichwörter unterscheiden und passend zur Situation verwenden.
 
+Du kennst jetzt Redewendungen, die du in deinen Satz einbaust. Manche feste Wendungen sind selbst ein ganzer Satz.
+Die brauchst du, wenn jemand Trost oder einen Rat sucht und du nicht lange reden willst.
+
 ### Ganzer Satz oder Baustein?
 
 - Aufgabe `einstieg-unterschied` (unten)
 
-### Zwei Arten fester Wendungen
+### Ein fester Rat
 
 - **Sprichwort**: Ein ganzer, fester Satz mit einem Rat oder einer Erfahrung.
 
-So unterscheidest du sie:
-- Merkmal | Redewendung / Sprichwort
-- Form | Teil eines Satzes / ganzer Satz
-- ändert sich? | passt sich an / bleibt fast gleich
-- Zweck | bildhaft sagen / Rat geben
+„die Daumen drücken“ braucht noch eine Person und eine Zeit: „Du **drückst** mir die Daumen.“ Deshalb ist es
+eine Redewendung. „Ende gut, alles gut“ ist schon fertig. Setzt du „gestern“ hinein, klingt es falsch: „Gestern war Ende gut, alles gut.“ So kannst du die beiden unterscheiden.
 
-Probe: Kannst du „ich“, „du“ oder „gestern“ einsetzen? „Du **drückst** mir die Daumen.“ Das ist eine
-Redewendung. „Gestern hatte Morgenstund Gold im Mund“ klingt falsch: Das Sprichwort bleibt, wie es ist.
+Ein Sprichwort passt, wenn die **Lage** zur Lehre passt. Frag also zuerst, was gerade passiert, und dann, welcher Rat dazu passt.
 
-**Beispiel: Beispiel**
-
-Paul übt jeden Tag Jonglieren und es klappt endlich. Oma sagt: „Übung macht den Meister.“
-
-**Merke: Merke**
-
-Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen eigenen Satz.
+**Merke: Ein Sprichwort bleibt, wie es ist. Eine Redewendung passt du an deinen Satz an.**
 
 ### Übung
 
@@ -85,7 +78,7 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 
 - Aufgabe `sagen` (unten)
 
-### Jetzt du
+### Jan will aufgeben
 
 - Aufgabe `kurze-geschichte` (unten)
 
@@ -95,8 +88,8 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das erste ist ein ganzer Satz mit einer Lehre, das zweite nur eine Wortgruppe. – Richtig: Das erste ist ein Sprichwort.
-  - ✗ Das erste ist wörtlich gemeint, das zweite nie benutzt. – Beide sind gebräuchlich.
-  - ✗ Das erste ist neu, das zweite alt. – Das Alter ist nicht der Unterschied.
+  - ✗ Das erste ist wörtlich gemeint, das zweite benutzt niemand. – Beide sind gebräuchlich.
+  - ✗ Das erste ist länger, deshalb gilt es als Sprichwort. – Die Länge ist nicht der Unterschied.
 - Lösung: Das erste ist ein ganzer Satz mit einer Lehre, das zweite nur eine Wortgruppe.
 - Erklärung: Sprichwörter sind ganze Sätze.
 - Link: [../?via=tutor#einstieg-unterschied](../?via=tutor#einstieg-unterschied)
@@ -114,14 +107,14 @@ Sprichwort: ganzer Satz mit Lehre. Redewendung: bildhafter Baustein für deinen 
 
 ```
 Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Ohne Fleiß kein Preis. | So wörtlich ist es nicht gemeint. | Das Sprichwort sagt das Gegenteil: Ohne Mühe bekommt man nichts. | Vom Verlieren ist nicht die Rede. | Wer etwas erreichen will, muss sich anstrengen.; Fleißige Leute bezahlen im Laden weniger.; Einen Preis bekommt man auch durch bloßes Warten.; Wer zu viel arbeitet, verliert am Ende alles. | Wer etwas erreichen will, muss sich anstrengen. | Fleißige Leute bezahlen im Laden weniger. | Einen Preis bekommt man auch durch bloßes Warten. | Wer zu viel arbeitet, verliert am Ende alles.
-2 | Wer anderen eine Grube gräbt, fällt selbst hinein. | So wörtlich ist es nicht gemeint. | Es geht um Schaden, nicht um Hilfe. | Vom Zusammenarbeiten ist nicht die Rede. | Beim Graben im Garten soll man vorsichtig sein.; Wer anderen schaden will, schadet oft sich selbst.; Wer anderen hilft, bekommt auch selbst Hilfe.; Gemeinsam schafft man jede schwere Arbeit. | Wer anderen schaden will, schadet oft sich selbst. | Beim Graben im Garten soll man vorsichtig sein. | Wer anderen hilft, bekommt auch selbst Hilfe. | Gemeinsam schafft man jede schwere Arbeit.
-3 | Aller Anfang ist schwer. | Das Sprichwort macht Mut: Die Mühe am Anfang ist normal. | Es geht um den Anfang. | Vom Gewinnen ist nicht die Rede. | Man soll gar nicht erst anfangen.; Am Ende wird alles schwerer.; Wer anfängt, hat schon gewonnen.; Etwas Neues fällt am Anfang nicht leicht. | Etwas Neues fällt am Anfang nicht leicht. | Man soll gar nicht erst anfangen. | Am Ende wird alles schwerer. | Wer anfängt, hat schon gewonnen.
-4 | Morgenstund hat Gold im Mund. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort lobt das frühe Aufstehen, nicht das lange Schlafen. | Am Morgen soll man die Zähne putzen.; Gold findet man am besten früh.; Wer früh anfängt, schafft viel.; Wer lange schläft, ist klug. | Wer früh anfängt, schafft viel. | Am Morgen soll man die Zähne putzen. | Gold findet man am besten früh. | Wer lange schläft, ist klug.
-5 | Reden ist Silber, Schweigen ist Gold. | So wörtlich ist es nicht gemeint. | Das Sprichwort lobt das Schweigen, nicht das sofortige Reden. | So wörtlich ist es nicht gemeint. | Wer viel redet, verdient damit viel Geld.; Man soll immer sofort seine Meinung sagen.; Schmuck aus Gold ist schöner als der aus Silber.; Manchmal ist es klüger, nichts zu sagen. | Manchmal ist es klüger, nichts zu sagen. | Wer viel redet, verdient damit viel Geld. | Man soll immer sofort seine Meinung sagen. | Schmuck aus Gold ist schöner als der aus Silber.
-6 | Lügen haben kurze Beine. | So wörtlich ist es nicht gemeint. | So wörtlich ist es nicht gemeint. | Das Sprichwort warnt vor dem Lügen. | Eine Lüge kommt bald heraus.; Wer lügt, ist klein.; Lügner können nicht schnell laufen.; Kurze Lügen sind erlaubt. | Eine Lüge kommt bald heraus. | Wer lügt, ist klein. | Lügner können nicht schnell laufen. | Kurze Lügen sind erlaubt.
-7 | Übung macht den Meister. | Es ist umgekehrt: Durch Üben wird man gut. | Davon sagt das Sprichwort nichts. | Beim Üben macht man Fehler und wird mit der Zeit besser. | Nur ein Meister darf üben.; Wer etwas oft übt, wird darin gut.; Ein Meister muss nie mehr üben.; Wer übt, macht keinen Fehler. | Wer etwas oft übt, wird darin gut. | Nur ein Meister darf üben. | Ein Meister muss nie mehr üben. | Wer übt, macht keinen Fehler.
-8 | Der Apfel fällt nicht weit vom Stamm. | So wörtlich ist es nicht gemeint. | Es geht nicht um den Ort, sondern um Ähnlichkeit. | Von Fehlern ist nicht die Rede. | Reifes Obst soll man rasch aufsammeln.; Kinder sollen nie weit von zu Hause weggehen.; Kinder sind ihren Eltern oft ähnlich.; Jeder macht einmal einen kleinen Fehler. | Kinder sind ihren Eltern oft ähnlich. | Reifes Obst soll man rasch aufsammeln. | Kinder sollen nie weit von zu Hause weggehen. | Jeder macht einmal einen kleinen Fehler.
+1 | Ohne Fleiß kein Preis. | Du liest „Preis“ als Geld im Laden. | Von Glück ist nicht die Rede, sondern von Fleiß. | Fleiß ist nötig, aber ein Sieg ist nicht versprochen. | Wer etwas will, muss sich mühen.; Wer fleißig ist, zahlt weniger.; Wer etwas will, braucht Glück.; Wer sich müht, siegt jedes Mal. | Wer etwas will, muss sich mühen. | Wer fleißig ist, zahlt weniger. | Wer etwas will, braucht Glück. | Wer sich müht, siegt jedes Mal.
+2 | Wer anderen eine Grube gräbt, fällt selbst hinein. | Es geht um Schaden, nicht um Hilfe. | Du liest die Grube wörtlich. | Vom Nachmachen ist nicht die Rede. | Wer anderen hilft, hilft sich.; Wer anderen schadet, schadet sich.; Wer tief gräbt, muss aufpassen.; Wer anderen folgt, fällt leicht. | Wer anderen schadet, schadet sich. | Wer anderen hilft, hilft sich. | Wer tief gräbt, muss aufpassen. | Wer anderen folgt, fällt leicht.
+3 | Aller Anfang ist schwer. | Das Sprichwort macht Mut, weiterzumachen. | Mut kommt hier nicht vor, sondern Mühe. | Es sagt nur etwas über den Anfang. | Neues sollte man gleich lassen.; Neues gelingt sofort mit Mut.; Neues wird später nur schwerer.; Neues fällt zuerst nicht leicht. | Neues fällt zuerst nicht leicht. | Neues sollte man gleich lassen. | Neues gelingt sofort mit Mut. | Neues wird später nur schwerer.
+4 | Morgenstund hat Gold im Mund. | Du liest „Gold“ wörtlich. | Du liest „Mund“ als Reden. | Vom Ausruhen sagt das Sprichwort nichts. | Wer früh aufsteht, wird reich.; Wer früh redet, redet klug.; Wer früh anfängt, schafft viel.; Wer früh fertig ist, ruht aus. | Wer früh anfängt, schafft viel. | Wer früh aufsteht, wird reich. | Wer früh redet, redet klug. | Wer früh fertig ist, ruht aus.
+5 | Reden ist Silber, Schweigen ist Gold. | Das Gegenteil: Gold steht für das Schweigen. | Du liest „Silber“ wörtlich. | „Silber“ ist auch wertvoll: Reden ist nicht verboten. | Oft ist es besser, laut zu reden.; Oft bringt das Reden Geld ein.; Stets ist es falsch, etwas zu sagen.; Oft ist es klüger, nichts zu sagen. | Oft ist es klüger, nichts zu sagen. | Oft ist es besser, laut zu reden. | Oft bringt das Reden Geld ein. | Stets ist es falsch, etwas zu sagen.
+6 | Lügen haben kurze Beine. | Du denkst an kurze Beine beim Laufen. | „kurz“ heißt nicht harmlos. | Das Gegenteil: Weit kommt man damit nicht. | Eine Lüge wird bald entdeckt.; Eine Lüge macht bald müde.; Eine kurze Lüge schadet nie.; Eine Lüge hilft beim Fliehen. | Eine Lüge wird bald entdeckt. | Eine Lüge macht bald müde. | Eine kurze Lüge schadet nie. | Eine Lüge hilft beim Fliehen.
+7 | Übung macht den Meister. | Es ist umgekehrt: Erst das Üben macht gut. | Vom Lehren sagt das Sprichwort nichts. | Beim Üben macht man Fehler und wird mit der Zeit besser. | Wer gut ist, muss nicht üben.; Wer oft übt, wird darin gut.; Wer Meister ist, lehrt andere.; Wer oft übt, macht nie Fehler. | Wer oft übt, wird darin gut. | Wer gut ist, muss nicht üben. | Wer Meister ist, lehrt andere. | Wer oft übt, macht nie Fehler.
+8 | Der Apfel fällt nicht weit vom Stamm. | Du liest „nicht weit“ als Ort. | Um Gehorsam geht es nicht. | Es geht um Eigenschaften, nicht um Besitz. | Kinder bleiben gern bei Eltern.; Kinder gehorchen stets Eltern.; Kinder ähneln oft ihren Eltern.; Kinder erben alles von Eltern. | Kinder ähneln oft ihren Eltern. | Kinder bleiben gern bei Eltern. | Kinder gehorchen stets Eltern. | Kinder erben alles von Eltern.
 ```
 
 ### Aufgabe welche-sprichwoerter
@@ -132,7 +125,7 @@ Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
   - ✓ „Wer anderen eine Grube gräbt, fällt selbst hinein.“ – Ein ganzer Satz mit einer Lehre.
   - ✗ „jemandem eine Grube graben“ – Das ist nur ein Baustein: „Er grub ihr eine Grube.“
   - ✓ „Morgenstund hat Gold im Mund.“ – Ein fester Satz mit einem Rat.
-  - ✗ „den Faden verlieren“ – Man passt es an: „Ich verlor den Faden.“
+  - ✗ „Gestern habe ich den Faden verloren.“ – Ein ganzer Satz, aber keine Lehre: Du hast ihn mit der Redewendung selbst gebaut.
 - Lösung: „Wer anderen eine Grube gräbt, fällt selbst hinein.“; „Morgenstund hat Gold im Mund.“
 - Erklärung: Sprichwörter sind ganze Sätze, Redewendungen baut man ein.
 - Link: [../?via=tutor#welche-sprichwoerter](../?via=tutor#welche-sprichwoerter)
@@ -175,12 +168,12 @@ Nr. | r.wendung | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
 
 ### Aufgabe kurze-geschichte
 
-- Aufgabe: Schreib eine kurze Geschichte (drei bis vier Sätze), an deren Ende ein Sprichwort passt, und baue vorher eine Redewendung ein.
+- Aufgabe: Dein Bruder Jan ist heute zum ersten Mal Skateboard gefahren. Er schreibt dir: „**Ich bin nur hingefallen. Ich höre auf, ich bin einfach zu blöd dafür.**“ Antworte ihm. Nimm ein Sprichwort und eine Redewendung, und erkläre, warum dein Sprichwort zu ihm passt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Am Ende steht ein Sprichwort als ganzer Satz. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
-  - P2 (Inhalt) Die Redewendung ist in deinen Satz eingebaut und passt sich an (Person, Zeit). Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
-  - P3 (Inhalt) Beide passen zu dem, was in der Geschichte passiert. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
-- Musterantwort: „Heute fuhr ich zum ersten Mal Skateboard. Mein Bruder drückte mir die Daumen. Ich fiel dreimal hin. Aller Anfang ist schwer.“
+  - P1 (Inhalt) Das Sprichwort passt zum ersten Versuch, zum Beispiel „Aller Anfang ist schwer“ oder „Übung macht den Meister“, und steht als ganzer Satz da. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
+  - P2 (Inhalt) Deine Erklärung sagt: Er ist erst am Anfang oder braucht Übung, es liegt nicht daran, dass er blöd ist. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
+  - P3 (Inhalt) Die Redewendung ist an deinen Satz angepasst, zum Beispiel „Ich drücke dir die Daumen“. Quelle: [/redewendungen/sprichwort/#erklaerung](../../../redewendungen/sprichwort/#erklaerung)
+- Musterantwort: „Jan, aller Anfang ist schwer! Du fährst erst seit heute, da fällt jeder hin. Du bist nicht blöd, du brauchst Übung. Ich drücke dir die Daumen für morgen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#kurze-geschichte](../?via=tutor#kurze-geschichte)

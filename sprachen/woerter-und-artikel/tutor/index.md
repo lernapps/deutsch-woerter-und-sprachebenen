@@ -48,50 +48,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ähnliche Wörter finden und das Geschlecht von Nomen in verschiedenen Sprachen vergleichen.
 
-### Die Nacht in vielen Sprachen
+Sprichwörter und Redewendungen gehören zu einer Sprache. Einzelne Wörter dagegen wandern oft, und manche klingen sogar ähnlich wie im Deutschen. Wenn du das
+siehst, lernst du Englisch oder eine andere Sprache leichter und verstehst besser, warum man beim Lernen einer Sprache leicht „der“ statt „die“ sagt.
+
+### Ein Wort in vielen Sprachen
 
 - Aufgabe `aehnlich` (unten)
 
-### Ähnlich und anders
+### Ähnlich und doch anders
 
-Manche Wörter sehen in vielen Sprachen **ähnlich** aus. Oft stammen sie von einem gemeinsamen alten Wort.
-Vergleiche immer die Buchstaben und den Klang. Ähnlich heißt aber noch nicht, dass die Bedeutung gleich ist.
+Manche Wörter sehen in vielen Sprachen ähnlich aus, weil sie von einem alten gemeinsamen Wort stammen. Polnisch heißt die Nacht „noc“, Russisch „ночь“ (etwa „notsch“). Die Wörter ähneln sich oft, bei den Artikeln ist das anders.
 
-Wörter nebeneinander: Deutsch, Englisch, Französisch:
-- Deutsch | Englisch | Französisch
-- die Nacht | the night | la nuit
-- die Milch | the milk | le lait
-- die Sonne | the sun | le soleil
-- das Buch | the book | le livre
-
-Dieselben Wörter: Spanisch, Italienisch, Türkisch:
-- Spanisch | Italienisch | Türkisch
-- la noche | la notte | gece
-- la leche | il latte | süt
-- el sol | il sole | güneş
-- el libro | il libro | kitap
-
-Auch andere Sprachen gehören dazu. Polnisch heißt Nacht „noc“ und Milch „mleko“. Russisch schreibt mit
-anderen Buchstaben: „ночь“ (gesprochen etwa „notsch“) heißt Nacht.
+Sonne und Milch mit Artikel:
+- Sprache | Sonne | Milch
+- Deutsch | die Sonne | die Milch
+- Englisch | the sun | the milk
+- Französisch | le soleil | le lait
+- Spanisch | el sol | la leche
+- Italienisch | il sole | il latte
+- Türkisch | güneş | süt
 
 - **Genus**: Das Geschlecht eines Nomens: männlich, weiblich oder sächlich. Man sieht es oft am Artikel.
 
-Welcher Artikel zeigt welches Genus?:
-- Sprache | Artikel und Genus
-- Deutsch | der = männlich, die = weiblich, das = sächlich
-- Französisch | le = männlich, la = weiblich
-- Spanisch | el = männlich, la = weiblich
-- Italienisch | il = männlich, la = weiblich
-- Englisch | the für alle
-- Türkisch | kein Genus
+Die bestimmten Artikel im Deutschen sind „der“ (männlich), „die“ (weiblich) und „das“ (sächlich). Französisch, Spanisch und Italienisch haben
+nur männlich („le“, „el“, „il“) und weiblich („la“). Englisch hat als bestimmten Artikel nur „the“, Türkisch hat
+keinen bestimmten Artikel und kein Genus. Die Sonne ist auf Deutsch weiblich, auf Französisch, Spanisch und Italienisch männlich. Lern deshalb jedes Nomen
+mit seinem Artikel.
 
-**Beispiel: Beispiel**
-
-Deutsch heißt es **die** Sonne (weiblich), italienisch **il** sole (männlich). Dasselbe Ding, verschiedenes Genus.
-
-**Merke: Merke**
-
-Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache schließen.
+**Merke: Vom Artikel in einer Sprache kannst du nicht auf den in einer anderen schließen.**
 
 ### Übung
 
@@ -103,7 +87,7 @@ Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache s
 
 - Aufgabe `artikel-zuordnen` (unten)
 
-### Jetzt du
+### Lucías Frage
 
 - Aufgabe `eigene-reihe` (unten)
 
@@ -118,7 +102,7 @@ Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache s
   - F3: Vom deutschen Artikel auf das Geschlecht in einer anderen Sprache geschlossen.
 - Link zu Nummer n: `../?aehnlich=n&via=tutor#aehnlich`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an. Deutsch: „Milch“ Französisch: „lait“ Englisch: „milk“ Spanisch: „leche“ Polnisch: „mleko“ Türkisch: „süt“ → Lösung: Englisch: milk, Polnisch: mleko. Vergleiche die Buchstaben: Welche Wörter haben m und l wie „Milch“?
+  - Nr. 1: Welche Wörter haben m und l wie das deutsche Wort „Milch“? Tippe alle an. Deutsch: „Milch“ Französisch: „lait“ Englisch: „milk“ Spanisch: „leche“ Polnisch: „mleko“ Türkisch: „süt“ → Lösung: Englisch: milk, Polnisch: mleko. Vergleiche die Buchstaben: Welche Wörter haben m und l wie „Milch“?
   - Nr. 2: Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an. Deutsch: „Wasser“ Französisch: „eau“ Englisch: „water“ Italienisch: „acqua“ Polnisch: „woda“ Spanisch: „agua“ Türkisch: „su“ → Lösung: Englisch: water, Polnisch: woda. Vergleiche die Buchstaben: Welche Wörter beginnen mit w wie „Wasser“?
   - Nr. 3: Welche Wörter sehen dem deutschen Wort ähnlich? Tippe alle an. Deutsch: „Nacht“ Englisch: „night“ Französisch: „nuit“ Italienisch: „notte“ Türkisch: „gece“ Spanisch: „noche“ → Lösung: Englisch: night, Französisch: nuit, Italienisch: notte, Spanisch: noche. Vergleiche die Buchstaben: Welche Wörter beginnen mit n wie „Nacht“?
 
@@ -184,20 +168,24 @@ Vom deutschen Artikel kannst du nicht auf den Artikel in einer anderen Sprache s
 
 ### Aufgabe artikel-zuordnen
 
-- Aufgabe: Ordne jedem Nomen das Genus zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: französisch „la lune“ – weiblich; italienisch „il latte“ – männlich; deutsch „das Buch“ – sächlich; türkisch „ay“ – hat kein Genus
-- Erklärung: Schau auf den Artikel. Türkische Nomen haben kein Genus.
+- Aufgabe: Jan weiß: Französisch „la lune“ ist weiblich. Er sagt: „Dann ist auch der deutsche Mond weiblich.“ Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Er hat recht, denn es ist dasselbe Ding. – Dasselbe Ding kann in zwei Sprachen verschiedenes Genus haben.
+  - ✓ Er hat unrecht: Deutsch sagt „der Mond“, also männlich. Jede Sprache hat ihr eigenes Genus. – Richtig. Lern das Genus mit dem Wort.
+  - ✗ Er hat unrecht, weil Französisch gar kein Genus kennt. – Französisch kennt männlich und weiblich.
+- Lösung: Er hat unrecht: Deutsch sagt „der Mond“, also männlich. Jede Sprache hat ihr eigenes Genus.
+- Erklärung: Das Genus gehört zum Wort in einer Sprache, nicht zum Ding.
 - Link: [../?via=tutor#artikel-zuordnen](../?via=tutor#artikel-zuordnen)
 
 ### Aufgabe eigene-reihe
 
-- Aufgabe: Such dir ein Ding, zum Beispiel aus der Tabelle. Schreib seinen Namen auf Deutsch mit Artikel und dazu in zwei anderen Sprachen auf. Schreib einen Satz dazu: Was ist ähnlich, was ist anders?
+- Aufgabe: Lucía aus Spanien lernt Deutsch und vergleicht klug. Sie schreibt: „**Auf Spanisch heißt es el puente (auf Deutsch: Brücke), also männlich. Und la leche, die Milch, ist weiblich wie bei euch. Dann heißt es sicher der Brücke, oder?**“ Antworte ihr.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Das deutsche Wort steht mit Artikel da. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
-  - P2 (Inhalt) Zwei Wörter aus anderen Sprachen stehen da, mit Artikel, wenn die Sprache einen hat. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
-  - P3 (Inhalt) Dein Satz nennt etwas Ähnliches oder etwas Anderes, das man an den Wörtern sieht. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
-- Musterantwort: „die Milch“, französisch „le lait“, italienisch „il latte“. Anders: Deutsch ist das Wort weiblich, Französisch und Italienisch männlich. Ähnlich: „lait“ und „latte“ beginnen beide mit l.
+  - P1 (Inhalt) Nein: Es heißt „die Brücke“, weiblich, obwohl „el puente“ männlich ist. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
+  - P2 (Inhalt) Dass „la leche“ und „die Milch“ beide weiblich sind, ist kein Muster, auf das man sich verlassen kann. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
+  - P3 (Inhalt) Rat: Jedes deutsche Nomen mit seinem Artikel lernen. Quelle: [/sprachen/woerter-und-artikel/#erklaerung](../../../sprachen/woerter-und-artikel/#erklaerung)
+- Musterantwort: „Lucía, deine Idee zu vergleichen ist gut, aber hier klappt sie nicht: Es heißt ‚die Brücke‘. Bei der Milch passt es zufällig. Lern am besten jedes Wort gleich mit Artikel: die Brücke, die Milch.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigene-reihe](../?via=tutor#eigene-reihe)

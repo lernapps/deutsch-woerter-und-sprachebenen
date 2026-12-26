@@ -48,32 +48,26 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wörter sammeln, die eine Art derselben Sache bedeuten, und Fremde aussortieren.
 
-### Wer gehört dazu?
+Wörter stehen nicht allein: Viele sind miteinander verwandt, weil sie fast dasselbe meinen. Wenn du erzählst, wie
+du nach Hause gekommen bist, und immer nur „gehen“ sagst, sieht niemand ein Bild. Wer die verwandten Wörter kennt,
+kann das passende auswählen. Zuerst musst du wissen, welche Wörter überhaupt dazugehören.
+
+### Vier Wörter vom Schulweg
+
+Mia sammelt Wörter für ihren Weg zur Schule: **rennen, schlendern, Schuh, warten**.
 
 - Aufgabe `einstieg-feld` (unten)
 
-### Das Wortfeld
+### Gleiches Thema reicht nicht
 
-- **Wortfeld**: Wörter derselben Wortart mit ähnlicher Bedeutung, zum Beispiel: gehen, laufen, schlendern, rennen.
+- **Wortfeld**: Wörter derselben Wortart mit ähnlicher Bedeutung, weil sie Arten derselben Sache sind, zum Beispiel: gehen, schlendern, rennen.
 
-Ein Wortfeld sammelt **Arten** derselben Sache. „rennen“ und „schleichen“ sind beides Arten, sich
-fortzubewegen. „warten“ passt auch zum Unterwegssein, ist aber keine Art der Fortbewegung.
+„rennen“ und „schlendern“ gehören zusammen, weil beide eine **Art** sind, sich fortzubewegen. „Schuh“ ist ein
+Nomen, kein Verb: In einem Wortfeld stehen nur Wörter derselben Wortart. „warten“ ist zwar ein Verb, aber keine
+Art der Bewegung. Deshalb hilft dir eine Probe: Sag laut „X ist eine Art, sich fortzubewegen“. Bei
+„hüpfen“ klingt das richtig, beim „ankommen“ nicht, denn das sagt nur, dass ein Weg endet.
 
-Die **Probe**: Sag laut: „X ist eine Art von …“. Klingt das richtig, gehört das Wort ins Feld.
-
-Die Probe:
-- Wort | Eine Art von Fortbewegung?
-- hüpfen | Ja, in Sprüngen. Es gehört ins Wortfeld.
-- sitzen | Nein, man bleibt an einem Ort.
-- ankommen | Nein, es sagt nur, dass der Weg endet.
-
-**Beispiel: Beispiel**
-
-Wortfeld **sprechen**: flüstern, rufen, murmeln, stottern. Nicht dabei: lauschen, weil man dabei zuhört.
-
-**Merke: Merke**
-
-Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in derselben Wortart.
+**Merke: Ins Wortfeld gehört, was dieselbe Wortart hat und eine Art derselben Sache ist.**
 
 ### Übung
 
@@ -83,20 +77,21 @@ Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in de
 
 - Aufgabe `fremdes-wort` (unten)
 
-### Jetzt du
+### Bens Liste
 
 - Aufgabe `eigenes-feld` (unten)
 
 ### Aufgabe einstieg-feld
 
-- Aufgabe: „gehen, rennen, Schuh, schleichen“: Welches Wort tanzt aus der Reihe?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Welche Wörter sagen, wie sich jemand fortbewegt?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ rennen – Rennen ist eine Art, sich zu bewegen.
-  - ✓ Schuh – Schuhe gehören zum Thema, sind aber keine Art der Bewegung.
-  - ✗ schleichen – Schleichen ist eine leise Art zu gehen.
-- Lösung: Schuh
-- Erklärung: Gleiches Thema reicht nicht.
+  - ✓ rennen – Wer rennt, kommt vorwärts, und zwar schnell.
+  - ✗ Schuh – Schuhe gehören zum Weg, aber „Schuh“ ist ein Ding und kein Tun.
+  - ✓ schlendern – Schlendern ist gemütliches Gehen.
+  - ✗ warten – Wer wartet, bleibt stehen. Er kommt nicht vorwärts.
+- Lösung: rennen; schlendern
+- Erklärung: Alle vier passen zum Schulweg, aber nur zwei sagen, wie man sich bewegt.
 - Link: [../?via=tutor#einstieg-feld](../?via=tutor#einstieg-feld)
 
 ### Aufgabe netz
@@ -192,24 +187,25 @@ Gleiches Thema reicht nicht. Im Wortfeld stehen nur Arten derselben Sache, in de
 
 ### Aufgabe fremdes-wort
 
-- Aufgabe: Welches Wort passt nicht zum Wortfeld „gehen“?
+- Aufgabe: Tom legt „sich verspäten“ ins Wortfeld „gehen“: „Wer zu Fuß geht, verspätet sich oft.“ Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ humpeln – Humpeln ist eine Art zu gehen, wenn ein Bein wehtut.
-  - ✓ sich verspäten – Es sagt, wann jemand kommt, nicht wie er geht.
-  - ✗ trippeln – Trippeln ist Gehen mit kleinen, schnellen Schritten.
-- Lösung: sich verspäten
-- Erklärung: Nur „sich verspäten“ ist keine Art zu gehen.
+  - ✓ „sich verspäten“ sagt, wann jemand ankommt, und nicht, wie er geht. – Es ist keine Art zu gehen. Auch wer rennt, kann zu spät kommen.
+  - ✗ „sich verspäten“ ist ein Nomen und hat deshalb eine andere Wortart. – „sich verspäten“ ist ein Verb. Die Wortart passt.
+  - ✗ „sich verspäten“ ist länger als „gehen“ und passt darum nicht. – Die Länge spielt keine Rolle: „marschieren“ ist auch lang und gehört dazu.
+- Lösung: „sich verspäten“ sagt, wann jemand ankommt, und nicht, wie er geht.
+- Erklärung: Dass zwei Dinge oft zusammen vorkommen, macht sie nicht zu einer Art derselben Sache.
 - Link: [../?via=tutor#fremdes-wort](../?via=tutor#fremdes-wort)
 
 ### Aufgabe eigenes-feld
 
-- Aufgabe: Sammle ein Wortfeld zu „lachen“ oder zu „essen“: mindestens vier Wörter. Schreib zu zwei davon in einem Satz, worin sie sich unterscheiden.
+- Aufgabe: Ben macht ein Plakat für die Klasse: „Wörter statt **lachen**“. Er schickt dir seine Liste: **kichern, glucksen, Witz, prusten, kitzeln, gackern**. Schreib ihm, welche Wörter bleiben und welche er streichen muss. Erkläre auch, worin sich zwei der Lach-Wörter unterscheiden.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Alle Wörter sind Verben. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
-  - P2 (Inhalt) Jedes Wort besteht die Probe: Es ist eine Art zu lachen oder zu essen. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
-  - P3 (Inhalt) Du erklärst bei zwei Wörtern, was sie unterscheidet, zum Beispiel laut oder leise, schnell oder langsam. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
-- Musterantwort: lachen: kichern, glucksen, prusten, gackern. „kichern“ ist leise und verstohlen, „prusten“ bricht laut heraus.
+  - P1 (Inhalt) „Witz“ muss weg, weil es ein Nomen ist und kein Verb. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
+  - P2 (Inhalt) „kitzeln“ muss weg, weil man damit jemanden zum Lachen bringt. Es ist keine Art zu lachen. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
+  - P3 (Inhalt) „kichern“, „glucksen“, „prusten“ und „gackern“ bleiben: Jedes ist eine Art zu lachen. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
+  - P4 (Inhalt) Bei zwei Wörtern steht, was sie unterscheidet, zum Beispiel: „kichern“ ist leise, „prusten“ laut. Quelle: [/wortfeld/wortfeld/#erklaerung](../../../wortfeld/wortfeld/#erklaerung)
+- Musterantwort: „Hallo Ben, streich ‚Witz‘, denn das ist ein Nomen. ‚kitzeln‘ streichst du auch: Damit bringt man jemanden zum Lachen, aber es ist kein Lachen. kichern, glucksen, prusten und gackern bleiben („gackern“ sagt man auch für albernes Lachen). Kichern ist leise und verstohlen, prusten bricht laut heraus.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigenes-feld](../?via=tutor#eigenes-feld)

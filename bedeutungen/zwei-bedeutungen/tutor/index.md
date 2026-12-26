@@ -48,6 +48,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Erkennen, welche Bedeutung eines mehrdeutigen Wortes im Satz gemeint ist.
 
+Bisher ging es um verschiedene Wörter, die zusammengehören. Manche einzelne Wörter haben aber **zwei Leben**: Sie klingen gleich und meinen
+Verschiedenes. Wenn du das übersiehst, reden zwei Menschen aneinander vorbei, weil jeder etwas anderes versteht, als der andere meint.
+
 ### Ein Missverständnis
 
 Oma sagt: „Ich sitze auf der Bank.“ Tim fragt: „Zählst du dort Geld?“
@@ -58,24 +61,17 @@ Oma sagt: „Ich sitze auf der Bank.“ Tim fragt: „Zählst du dort Geld?“
 
 Bild: Links eine Sitzbank aus Holz, rechts ein Gebäude mit Säulen und einem Eurozeichen, ein Geldinstitut. Bildunterschrift: Zweimal „die Bank“
 
-- **Mehrdeutiges Wort**: Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat. Welche gemeint ist, sagt der Zusammenhang.
+- **Mehrdeutiges Wort**: Ein Wort, das gleich geschrieben wird und zwei oder mehr Bedeutungen hat.
 
-**Ersatzprobe:** Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint. Du findest die Bedeutung mit den **Nachbarwörtern** im Satz: „Park“, „Lehne“ und „sitzen“ gehören zur
-Sitzbank. „Konto“ und „sparen“ gehören zum Geldinstitut.
+Oma und Tim meinen dasselbe Wort, aber verschiedene Dinge. Welche Bedeutung gemeint ist, verraten die
+**Nachbarwörter**: Bei „sitzen“, „Park“ und „Lehne“ ist es die Sitzbank, bei „Konto“ und „sparen“ das
+Geldinstitut. Prüfen kannst du es mit der **Ersatzprobe**: Setz statt „Bank“ „Sparkasse“ ein. „Ich sitze auf der
+Sparkasse“ ergibt keinen Sinn, also ist es nicht gemeint.
 
-Weitere mehrdeutige Wörter:
-- Wort | Bedeutung 1 | Bedeutung 2
-- Schloss | an der Tür: man schließt es ab | großes Haus: dort wohnte ein König
-- Maus | kleines Tier | Gerät am Computer
-- Birne | Frucht | Glühbirne, die leuchtet
+So geht es auch bei anderen Wörtern: „Schloss“ ist ein Türschloss oder ein großes Haus, „Maus“ ein Tier oder ein
+Gerät am Computer, „Birne“ eine Frucht oder eine Glühbirne.
 
-**Beispiel: Beispiel**
-
-„Das Schloss klemmt, der Schlüssel dreht nicht.“ „Schlüssel“ und „drehen“ zeigen: das Türschloss.
-
-**Merke: Merke**
-
-Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutung.
+**Merke: Nicht das Wort allein verrät die Bedeutung, sondern der ganze Satz.**
 
 ### Übung
 
@@ -87,7 +83,7 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
 
 - Aufgabe `ersatzprobe` (unten)
 
-### Jetzt du
+### Papas Hahn
 
 - Aufgabe `witz-erklaeren` (unten)
 
@@ -100,7 +96,7 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
   - ✓ „Bank“ kann eine Sitzbank oder ein Geldinstitut sein. – Richtig. Tim denkt an die falsche Bank.
   - ✗ Tim kennt das Wort „sitzen“ nicht. – Er fragt nach der Bank, nicht nach dem Sitzen.
 - Lösung: „Bank“ kann eine Sitzbank oder ein Geldinstitut sein.
-- Erklärung: Ein Wort, zwei Bedeutungen: Man nennt es mehrdeutig.
+- Erklärung: Ein Wort kann zwei Bedeutungen haben.
 - Link: [../?via=tutor#einstieg-bank](../?via=tutor#einstieg-bank)
 
 ### Aufgabe netz
@@ -194,14 +190,14 @@ Nicht das Wort allein, sondern die anderen Wörter im Satz verraten die Bedeutun
 
 ```
 Nr. | r.wendung | r.wort | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Die Maus knabbert nachts an unserem Käse. | Maus | „nachts“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „unserem“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | knabbert; nachts; unserem; Die | knabbert | nachts | unserem | Die
-2 | Mit der Maus klickt Emil auf das Bild. | Maus | „Emil“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Bild“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Emil; klickt; Bild; Mit | klickt | Emil | Bild | Mit
-3 | Meine Oma setzt sich im Park auf die Bank. | Bank | „Oma“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Meine“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „auf“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Park; Oma; Meine; auf | Park | Oma | Meine | auf
-4 | Der König lebt mit dreißig Dienern im Schloss. | Schloss | „mit“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „dreißig“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | mit; dreißig; König; Der | König | mit | dreißig | Der
-5 | Mein Bruder bringt sein Erspartes zur Bank. | Bank | „Bruder“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „bringt“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Mein“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Bruder; Erspartes; bringt; Mein | Erspartes | Bruder | bringt | Mein
-6 | Der Schlüssel steckt noch im Schloss. | Schloss | „Der“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „noch“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „im“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | im; noch; Der; Schlüssel | Schlüssel | Der | noch | im
-7 | Diese Birne schmeckt süß und saftig. | Birne | „Diese“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „und“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „Birne“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Diese; und; Birne; schmeckt | schmeckt | Diese | und | Birne
-8 | Die Birne in der Lampe ist durchgebrannt. | Birne | „Die“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „ist“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | „in“ passt zu beiden Bedeutungen. Such das Wort, das nur zu einer passt. | Die; ist; Lampe; in | Lampe | Die | ist | in
+1 | In der Nacht hört Mama in der Küche, wie die Maus am Käse nagt. | Maus | „Nacht“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Mama“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | „Küche“ nennt einen Ort, passt aber zu beiden Bedeutungen. | Nacht; Mama; Küche; Käse | Käse | Nacht | Mama | Küche
+2 | Am Nachmittag sitzt Emil in seinem Zimmer und bewegt die Maus über den Bildschirm. | Maus | „Zimmer“ nennt einen Ort, passt aber zu beiden Bedeutungen. | „Nachmittag“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Emil“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | Bildschirm; Zimmer; Nachmittag; Emil | Bildschirm | Zimmer | Nachmittag | Emil
+3 | Am Abend wartet Oma mit einem Korb im Park auf der Bank. | Bank | „Oma“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | „Korb“ ist zwar auch da, passt aber zu beiden Bedeutungen. | „Abend“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | Oma; Korb; Park; Abend | Park | Oma | Korb | Abend
+4 | Seit einem Monat wohnt der König mit Hund und Koffer im Schloss. | Schloss | „Monat“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Hund“ ist zwar auch da, passt aber zu beiden Bedeutungen. | „Koffer“ ist zwar auch da, passt aber zu beiden Bedeutungen. | Monat; Hund; Koffer; König | König | Monat | Hund | Koffer
+5 | Am Montag geht Ali mit seinem Hund zur Bank und fragt nach seinem Konto. | Bank | „Montag“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Hund“ ist zwar auch da, passt aber zu beiden Bedeutungen. | „Ali“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | Montag; Konto; Hund; Ali | Konto | Montag | Hund | Ali
+6 | Am Morgen sucht Vater in seiner Hosentasche den Schlüssel für das Schloss. | Schloss | „Morgen“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Vater“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | „Hosentasche“ ist zwar auch da, passt aber zu beiden Bedeutungen. | Schlüssel; Morgen; Vater; Hosentasche | Schlüssel | Morgen | Vater | Hosentasche
+7 | Am Mittag nimmt Mia in der Küche eine Birne und beißt in die saftige Frucht. | Birne | „Küche“ nennt einen Ort, passt aber zu beiden Bedeutungen. | „Mittag“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | „Mia“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | Küche; Mittag; Frucht; Mia | Frucht | Küche | Mittag | Mia
+8 | Am Abend dreht Papa im Flur eine neue Birne in die Lampe. | Birne | „Papa“ sagt, wer etwas tut. Das geht bei beiden Bedeutungen. | „Flur“ nennt einen Ort, passt aber zu beiden Bedeutungen. | „Abend“ sagt, wann es passiert. Das geht bei beiden Bedeutungen. | Papa; Lampe; Flur; Abend | Lampe | Papa | Flur | Abend
 ```
 
 ### Aufgabe schloss-satz
@@ -218,24 +214,24 @@ Nr. | r.wendung | r.wort | r.w1 | r.w2 | r.w3 | Zur Wahl | Lösung | F1 | F2 | F
 
 ### Aufgabe ersatzprobe
 
-- Aufgabe: „Ich hole Geld von der Bank.“ Mit welchem Wort machst du die Ersatzprobe richtig?
+- Aufgabe: „Der Schlüssel steckt im Schloss.“ Welcher Ersatz zeigt, was hier gemeint ist?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Ich hole Geld von der Sitzgelegenheit.“ – Der Satz klingt schief: Dort gibt es kein Geld zu holen.
-  - ✓ „Ich hole Geld von der Sparkasse.“ – Der Sinn bleibt, also ist das Geldinstitut gemeint.
-  - ✗ „Ich hole Geld von der Lehne.“ – Eine Lehne ist nur ein Teil der Sitzbank.
-- Lösung: „Ich hole Geld von der Sparkasse.“
+  - ✗ „Der Schlüssel steckt im Palast.“ – Ein Palast ist ein Bauwerk. In ein Bauwerk steckt man keinen Schlüssel.
+  - ✗ „Der Schlüssel steckt im Schlüsselbund.“ – Ein Schlüsselbund ist keine Bedeutung von „Schloss“.
+  - ✓ „Der Schlüssel steckt im Türschloss.“ – Der Sinn bleibt, also ist das Türschloss gemeint.
+- Lösung: „Der Schlüssel steckt im Türschloss.“
 - Erklärung: Ersatzprobe: Tausch das Wort gegen eine Bedeutung. Bleibt der Sinn, war sie gemeint.
 - Link: [../?via=tutor#ersatzprobe](../?via=tutor#ersatzprobe)
 
 ### Aufgabe witz-erklaeren
 
-- Aufgabe: Erklär den Witz: „Ich habe mein ganzes Geld auf die Bank gelegt.“ – „Und wenn sich jemand draufsetzt?“ Schreib, was die erste Person meint und was die zweite versteht.
+- Aufgabe: Deine kleine Cousine Mia hört Papa sagen: „**Der Hahn tropft, ich hole einen neuen.**“ Sie ruft: „Nein! Der arme Hahn!“ Erkläre Mia, was Papa meint, was sie verstanden hat und woran man es merkt.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du nennst beide Bedeutungen von „Bank“. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P2 (Inhalt) Du sagst, welche die erste und welche die zweite Person meint. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-  - P3 (Inhalt) Du zeigst ein Wort im Witz, das die Verwechslung möglich macht, zum Beispiel „draufsetzt“. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
-- Musterantwort: Die erste Person meint das Geldinstitut: Dort liegt Geld auf einem Konto. Die zweite denkt an die Sitzbank: Auf der kann man sitzen. Weil „Bank“ beides heißt, entsteht der Witz. Das Wort „draufsetzt“ zeigt die zweite Bedeutung.
+  - P1 (Inhalt) Papa meint den Wasserhahn, ein Gerät an der Leitung. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+  - P2 (Inhalt) Mia denkt an das Tier, den Hahn auf dem Hof. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+  - P3 (Inhalt) Die anderen Wörter im Satz verraten das Gerät: Es „tropft“, und man holt einfach einen neuen. Quelle: [/bedeutungen/zwei-bedeutungen/#erklaerung](../../../bedeutungen/zwei-bedeutungen/#erklaerung)
+- Musterantwort: „Mia, keine Angst: Papa meint den Wasserhahn an der Leitung. Du hast an das Tier auf dem Hof gedacht. Man merkt es an den anderen Wörtern: Er tropft, und Papa holt einfach einen neuen.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#witz-erklaeren](../?via=tutor#witz-erklaeren)
