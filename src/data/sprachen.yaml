@@ -1,4 +1,5 @@
-# Sprachvergleich: geprüfte Aufgaben. Übersetzungen: Wiktionary (Übersetzungstafeln), Stand Dezember 2026.
+# Sprachvergleich: Wörter in Wiktionary (de.wiktionary.org, Übersetzungstafeln), Sätze bei Tatoeba (tatoeba.org,
+# CC BY 2.0 FR), Stand Dezember 2026.
 # waehlen: die erste Antwort ist die richtige, die App mischt.
 - {
     "id": "nacht",
@@ -216,19 +217,19 @@
     "frage": "Tippe in jedem Satz das Verb an. Darunter steht Wort für Wort auf Deutsch, was der Satz heißt.",
     "zeilen":
       [
-        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch.", "ziel": ["trinke"] },
+        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Morgen trinke ich Kaffee.", "ziel": ["trinke"] },
         {
           "sprache": "Englisch",
           "code": "en",
-          "worte": "Every day I drink milk.",
-          "glosse": "jeden Tag ich trinke Milch",
+          "worte": "I drink coffee every morning.",
+          "glosse": "ich trinke Kaffee jeden Morgen",
           "ziel": ["drink"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
-          "worte": "Her gün süt içerim.",
-          "glosse": "jeden Tag Milch trinke-ich",
+          "worte": "Her sabah kahve içerim.",
+          "glosse": "jeden Morgen Kaffee trinke-ich",
           "ziel": ["içerim"],
         },
       ],
@@ -266,20 +267,20 @@
     "frage": "Tippe in jedem Satz das Verb an. Darunter steht Wort für Wort auf Deutsch, was der Satz heißt.",
     "zeilen":
       [
-        { "sprache": "Deutsch", "code": "de", "worte": "Am Abend liest Oma ein Buch.", "ziel": ["liest"] },
+        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Morgen lese ich die Zeitung.", "ziel": ["lese"] },
         {
           "sprache": "Italienisch",
           "code": "it",
-          "worte": "La sera la nonna legge un libro.",
-          "glosse": "der Abend die Oma liest ein Buch",
-          "ziel": ["legge"],
+          "worte": "Leggo il giornale ogni mattina.",
+          "glosse": "lese-ich die Zeitung jeden Morgen",
+          "ziel": ["Leggo"],
         },
         {
           "sprache": "Türkisch",
           "code": "tr",
-          "worte": "Akşam büyükannem kitap okur.",
-          "glosse": "abends meine-Oma Buch liest",
-          "ziel": ["okur"],
+          "worte": "Her sabah gazete okurum.",
+          "glosse": "jeden Morgen Zeitung lese-ich",
+          "ziel": ["okurum"],
         },
       ],
     "grund": "Das Verb sagt, was jemand tut: hier „lesen“.",
@@ -291,22 +292,27 @@
     "frage": "Vergleiche die Stellung der Verben. Was stimmt?",
     "zeilen":
       [
-        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Tag trinke ich Milch." },
+        { "sprache": "Deutsch", "code": "de", "worte": "Jeden Morgen gehe ich einkaufen." },
         {
           "sprache": "Englisch",
           "code": "en",
-          "worte": "Every day I drink milk.",
-          "glosse": "jeden Tag ich trinke Milch",
+          "worte": "Every morning, I go shopping.",
+          "glosse": "jeden Morgen ich gehe einkaufen",
         },
-        { "sprache": "Türkisch", "code": "tr", "worte": "Her gün süt içerim.", "glosse": "jeden Tag Milch trinke-ich" },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Her sabah alışverişe gidiyorum.",
+          "glosse": "jeden Morgen zum-Einkaufen gehe-ich",
+        },
       ],
     "wahl":
       [
         "Deutsch: Verb an zweiter Stelle. Englisch: erst „I“, dann das Verb. Türkisch: Verb am Ende.",
         "Deutsch: Verb am Ende. Englisch: Verb an erster Stelle, dann „I“. Türkisch: Verb an zweiter Stelle.",
-        "Deutsch: Verb an erster Stelle. Englisch: Verb am Ende. Türkisch: Verb direkt nach „Her gün“.",
+        "Deutsch: Verb an erster Stelle. Englisch: Verb am Ende. Türkisch: Verb direkt nach „Her sabah“.",
       ],
-    "grund": "Zähle im Deutschen die Teile des Satzes: „Jeden Tag“ ist das erste, „trinke“ kommt gleich danach.",
+    "grund": "Zähle im Deutschen die Teile des Satzes: „Jeden Morgen“ ist das erste, „gehe“ kommt gleich danach.",
   }
 - {
     "id": "ball-p",
@@ -344,17 +350,27 @@
     "frage": "Vergleiche die Stellung der Verben. Was stimmt?",
     "zeilen":
       [
-        { "sprache": "Deutsch", "code": "de", "worte": "Heute kauft Tom Brot." },
-        { "sprache": "Englisch", "code": "en", "worte": "Today Tom buys bread.", "glosse": "heute Tom kauft Brot" },
-        { "sprache": "Türkisch", "code": "tr", "worte": "Bugün Tom ekmek alıyor.", "glosse": "heute Tom Brot kauft" },
+        { "sprache": "Deutsch", "code": "de", "worte": "Heute kaufte ich ein Buch." },
+        {
+          "sprache": "Englisch",
+          "code": "en",
+          "worte": "Today, I bought a book.",
+          "glosse": "heute ich kaufte ein Buch",
+        },
+        {
+          "sprache": "Türkisch",
+          "code": "tr",
+          "worte": "Bugün bir kitap satın aldım.",
+          "glosse": "heute ein Buch per-Kauf nahm-ich",
+        },
       ],
     "wahl":
       [
-        "Deutsch: erst das Verb, dann „Tom“. Englisch: erst „Tom“, dann das Verb. Türkisch: Verb zuletzt.",
-        "Deutsch: erst „Tom“, dann das Verb. Englisch: erst das Verb, dann „Tom“. Türkisch: Verb zuerst.",
-        "Deutsch: Verb ganz hinten. Englisch: Verb ganz vorn. Türkisch: erst das Verb, danach „Tom“.",
+        "Deutsch: erst das Verb, dann „ich“. Englisch: erst „I“, dann das Verb. Türkisch: Verb zuletzt.",
+        "Deutsch: erst „ich“, dann das Verb. Englisch: erst das Verb, dann „I“. Türkisch: Verb zuerst.",
+        "Deutsch: Verb ganz hinten. Englisch: Verb ganz vorn. Türkisch: erst das Verb, danach „bir“.",
       ],
-    "grund": "Vergleiche, ob „Tom“ vor oder hinter dem Verb steht.",
+    "grund": "Vergleiche, ob „ich“ oder „I“ vor oder hinter dem Verb steht.",
   }
 - {
     "id": "gift",
@@ -370,13 +386,8 @@
     "gruppe": "freunde",
     "modus": "waehlen",
     "frage": "Ein Satz auf Englisch. Was bedeutet er?",
-    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "I will become a doctor." }],
-    "wahl":
-      [
-        "Ich werde Ärztin oder Arzt.",
-        "Ich bekomme eine Ärztin oder einen Arzt.",
-        "Ich besuche eine Ärztin oder einen Arzt.",
-      ],
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "She will become a doctor." }],
+    "wahl": ["Sie wird Ärztin werden.", "Sie wird eine Ärztin bekommen.", "Sie wird eine Ärztin besuchen."],
     "grund": "„become“ klingt wie „bekommen“, heißt aber „werden“.",
   }
 - {
@@ -384,8 +395,8 @@
     "gruppe": "freunde",
     "modus": "waehlen",
     "frage": "Ein Satz auf Englisch. Was bedeutet er?",
-    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "The girl is very brave." }],
-    "wahl": ["Das Mädchen ist sehr mutig.", "Das Mädchen ist sehr brav.", "Das Mädchen ist sehr braun."],
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "He is very brave." }],
+    "wahl": ["Er ist sehr mutig.", "Er ist sehr brav.", "Er ist sehr braun."],
     "grund": "„brave“ sieht aus wie „brav“, heißt aber „mutig“.",
   }
 - {
@@ -393,8 +404,8 @@
     "gruppe": "freunde",
     "modus": "waehlen",
     "frage": "Ein Satz auf Englisch. Was bedeutet er?",
-    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "My uncle is a chef." }],
-    "wahl": ["Mein Onkel ist Koch.", "Mein Onkel ist der Chef.", "Mein Onkel ist Schäfer."],
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "Tom is a chef." }],
+    "wahl": ["Tom ist Koch.", "Tom ist der Chef.", "Tom ist Schäfer."],
     "grund": "„chef“ sieht aus wie „Chef“, ist aber ein Koch.",
   }
 - {
@@ -402,33 +413,25 @@
     "gruppe": "freunde",
     "modus": "waehlen",
     "frage": "Ein Satz auf Englisch. Was bedeutet er?",
-    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "Please open your map." }],
-    "wahl": ["Bitte öffne deine Landkarte.", "Bitte öffne deine Mappe.", "Bitte öffne deine Mütze."],
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "I have a map." }],
+    "wahl": ["Ich habe eine Landkarte.", "Ich habe eine Mappe.", "Ich habe eine Mütze."],
     "grund": "„map“ sieht aus wie „Mappe“, heißt aber „Landkarte“.",
   }
-- id: also
-  gruppe: freunde
-  modus: waehlen
-  frage: Ein Satz auf Englisch. Was bedeutet er?
-  zeilen:
-    - sprache: Englisch
-      code: en
-      worte: I also like milk.
-  wahl:
-    - Ich mag auch Milch.
-    - Also, ich mag Milch.
-    - Ich mag nur Milch.
-  grund: Das englische „also“ sieht aus wie das deutsche „also“, heißt aber „auch“.
-- id: handy
-  gruppe: freunde
-  modus: waehlen
-  frage: Ein Satz auf Englisch. Was bedeutet er?
-  zeilen:
-    - sprache: Englisch
-      code: en
-      worte: This bag is very handy.
-  wahl:
-    - Diese Tasche ist sehr praktisch.
-    - Diese Tasche ist für das Handy.
-    - Diese Tasche ist sehr klein.
-  grund: „handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.
+- {
+    "id": "also",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "I also like cake." }],
+    "wahl": ["Ich mag auch Kuchen.", "Also, ich mag Kuchen.", "Ich mag nur Kuchen."],
+    "grund": "Das englische „also“ sieht aus wie das deutsche „also“, heißt aber „auch“.",
+  }
+- {
+    "id": "handy",
+    "gruppe": "freunde",
+    "modus": "waehlen",
+    "frage": "Ein Satz auf Englisch. Was bedeutet er?",
+    "zeilen": [{ "sprache": "Englisch", "code": "en", "worte": "That’s very handy." }],
+    "wahl": ["Das ist sehr praktisch.", "Das ist für das Handy.", "Das ist sehr klein."],
+    "grund": "„handy“ heißt im Englischen „praktisch“, nicht „Mobiltelefon“.",
+  }

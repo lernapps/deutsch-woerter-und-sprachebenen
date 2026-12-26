@@ -1,149 +1,141 @@
-# Redewendungen: jede in DWDS oder Wiktionary belegt (Stand Dezember 2026), Bedeutungen in eigenen Worten.
-- {
-    "wendung": "Tomaten auf den Augen haben",
-    "richtig": "etwas Offensichtliches nicht sehen",
-    "a": "etwas Offensichtliches nicht sehen",
-    "b": "viel Gemüse gegessen haben",
-    "c": "sehr müde Augen haben",
-    "d": "vor Scham rot werden",
-    "f1": "viel Gemüse gegessen haben",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "sehr müde Augen haben",
-    "w2": "Es geht nicht um Müdigkeit, sondern darum, etwas nicht zu bemerken.",
-    "f3": "vor Scham rot werden",
-    "w3": "Die rote Farbe der Tomate ist hier nicht gemeint.",
-  }
+# Redewendungen: in DWDS oder Wiktionary belegt, Bedeutungen in eigenen Worten. Jeder Ablenker steht für einen Denkfehler.
 - {
     "wendung": "jemandem die Daumen drücken",
     "richtig": "jemandem Glück wünschen",
-    "a": "jemandem wehtun",
+    "a": "jemandem Druck machen",
     "b": "jemandem Glück wünschen",
-    "c": "jemanden festhalten",
-    "d": "jemandem zustimmen",
-    "f1": "jemandem wehtun",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "jemanden festhalten",
-    "w2": "Niemand wird festgehalten. Es ist ein Zeichen für jemanden, der etwas Schweres vorhat.",
-    "f3": "jemandem zustimmen",
-    "w3": "Zustimmen heißt: recht geben. Hier hofft man, dass etwas gelingt.",
+    "c": "jemandem Zustimmung geben",
+    "d": "jemandem Halt anbieten",
+    "f1": "jemandem Druck machen",
+    "w1": "„drücken“ klingt nach Druck. Hier hilft man aber in Gedanken.",
+    "f2": "jemandem Zustimmung geben",
+    "w2": "Das wäre „Daumen hoch“: ein Lob für etwas, das schon geschafft ist.",
+    "f3": "jemandem Halt anbieten",
+    "w3": "Niemand wird festgehalten. Es geht um etwas, das erst gelingen soll.",
   }
 - {
-    wendung: ins Fettnäpfchen treten,
-    richtig: etwas Unpassendes sagen oder tun und jemanden verärgern,
-    a: sich beim Essen mit Fett die Schuhe verschmutzen,
-    b: bei jemandem heimlich etwas vom Teller naschen,
-    c: etwas Unpassendes sagen oder tun und jemanden verärgern,
-    d: einen Streit zwischen zwei Freunden schlichten und beenden,
-    f1: sich beim Essen mit Fett die Schuhe verschmutzen,
-    w1: So wörtlich ist es nicht gemeint.,
-    f2: bei jemandem heimlich etwas vom Teller naschen,
-    w2: Mit Essen hat es nichts zu tun.,
-    f3: einen Streit zwischen zwei Freunden schlichten und beenden,
-    w3: "Es ist das Gegenteil: Man macht etwas, das Ärger bringt.",
+    "wendung": "ins Fettnäpfchen treten",
+    "richtig": "aus Versehen etwas Peinliches sagen",
+    "a": "mit Absicht etwas Gemeines sagen",
+    "b": "aus Versehen etwas Teures zerbrechen",
+    "c": "aus Versehen etwas Peinliches sagen",
+    "d": "aus Angst lieber gar nichts sagen",
+    "f1": "mit Absicht etwas Gemeines sagen",
+    "w1": "Absicht ist nicht dabei: Es passiert aus Versehen.",
+    "f2": "aus Versehen etwas Teures zerbrechen",
+    "w2": "„treten“ klingt nach Kaputtmachen, gemeint ist aber etwas, das man sagt oder tut.",
+    "f3": "aus Angst lieber gar nichts sagen",
+    "w3": "Wer schweigt, tritt in kein Fettnäpfchen.",
   }
 - {
     "wendung": "auf dem Schlauch stehen",
     "richtig": "etwas nicht gleich verstehen",
-    "a": "den Garten nicht gießen können",
-    "b": "lange auf etwas warten",
-    "c": "jemandem im Weg sein",
+    "a": "etwas nicht gleich finden",
+    "b": "etwas nicht länger wollen",
+    "c": "jemandem länger im Weg stehen",
     "d": "etwas nicht gleich verstehen",
-    "f1": "den Garten nicht gießen können",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "lange auf etwas warten",
-    "w2": "Warten ist nicht gemeint, sondern dass jemand etwas nicht begreift.",
-    "f3": "jemandem im Weg sein",
-    "w3": "Es geht um das eigene Verstehen, nicht um andere.",
+    "f1": "etwas nicht gleich finden",
+    "w1": "Nicht finden wäre eher „Tomaten auf den Augen haben“.",
+    "f2": "etwas nicht länger wollen",
+    "w2": "Das wäre „die Nase voll haben“.",
+    "f3": "jemandem länger im Weg stehen",
+    "w3": "Du liest „stehen“ wörtlich. Es geht um das eigene Verstehen.",
   }
 - {
     "wendung": "jemandem reinen Wein einschenken",
     "richtig": "jemandem offen die Wahrheit sagen",
     "a": "jemandem offen die Wahrheit sagen",
-    "b": "jemandem ein Getränk anbieten",
-    "c": "jemanden reich beschenken",
-    "d": "jemandem schmeicheln",
-    "f1": "jemandem ein Getränk anbieten",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "jemanden reich beschenken",
-    "w2": "Verschenkt wird nichts, es geht um Ehrlichkeit.",
-    "f3": "jemandem schmeicheln",
-    "w3": "Schmeicheln heißt: Schönes sagen, auch wenn es nicht stimmt. Das Gegenteil ist gemeint.",
+    "b": "jemandem etwas Wertvolles schenken",
+    "c": "jemandem nur Angenehmes sagen",
+    "d": "jemandem ein Geheimnis entlocken",
+    "f1": "jemandem etwas Wertvolles schenken",
+    "w1": "„einschenken“ ist hier kein Geschenk.",
+    "f2": "jemandem nur Angenehmes sagen",
+    "w2": "„rein“ heißt hier: nichts beschönigt, auch wenn es unangenehm ist.",
+    "f3": "jemandem ein Geheimnis entlocken",
+    "w3": "Die Richtung ist umgekehrt: Man sagt selbst, was ist.",
   }
 - {
     "wendung": "die Katze im Sack kaufen",
     "richtig": "etwas kaufen, ohne es vorher zu prüfen",
-    "a": "ein Haustier kaufen",
+    "a": "etwas nehmen, ohne vorher zu bezahlen",
     "b": "etwas kaufen, ohne es vorher zu prüfen",
-    "c": "viel zu viel bezahlen",
-    "d": "etwas heimlich kaufen",
-    "f1": "ein Haustier kaufen",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "viel zu viel bezahlen",
-    "w2": "Der Preis ist nicht gemeint. Man hat vorher nicht hingesehen.",
-    "f3": "etwas heimlich kaufen",
-    "w3": "Heimlich ist nicht gemeint. Man weiß nicht, was man bekommt.",
+    "c": "etwas kaufen und es vor allen verstecken",
+    "d": "etwas verkaufen, das einem nicht gehört",
+    "f1": "etwas nehmen, ohne vorher zu bezahlen",
+    "w1": "Bezahlt wird. Es fehlt das Hinsehen.",
+    "f2": "etwas kaufen und es vor allen verstecken",
+    "w2": "Der Sack versteckt die Ware vor dem Käufer, nicht vor anderen.",
+    "f3": "etwas verkaufen, das einem nicht gehört",
+    "w3": "Es geht um den Käufer.",
   }
 - {
     "wendung": "Schwein haben",
-    "richtig": "unverdientes Glück haben",
-    "a": "sich sehr schmutzig machen",
-    "b": "einen Bauernhof besitzen",
-    "c": "unverdientes Glück haben",
-    "d": "sich schlecht benehmen",
-    "f1": "sich sehr schmutzig machen",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "einen Bauernhof besitzen",
-    "w2": "So wörtlich ist es nicht gemeint.",
-    "f3": "sich schlecht benehmen",
-    "w3": "„Schwein haben“ sagt nichts über Benehmen.",
+    "richtig": "Glück haben, ohne etwas dafür zu tun",
+    "a": "Erfolg haben, weil man lange geübt hat",
+    "b": "Pech haben, ohne etwas dafür zu können",
+    "c": "Glück haben, ohne etwas dafür zu tun",
+    "d": "Geld haben, das man lange gespart hat",
+    "f1": "Erfolg haben, weil man lange geübt hat",
+    "w1": "Geübtes ist kein Zufall. „Schwein haben“ ist Zufall.",
+    "f2": "Pech haben, ohne etwas dafür zu können",
+    "w2": "Schwein ist hier etwas Gutes.",
+    "f3": "Geld haben, das man lange gespart hat",
+    "w3": "Das Sparschwein führt in die Irre.",
   }
 - {
     "wendung": "den Faden verlieren",
-    "richtig": "beim Sprechen nicht mehr wissen, was man sagen wollte",
-    "a": "beim Nähen etwas fallen lassen",
-    "b": "sich im Wald verlaufen",
-    "c": "die Geduld verlieren",
-    "d": "beim Sprechen nicht mehr wissen, was man sagen wollte",
-    "f1": "beim Nähen etwas fallen lassen",
-    "w1": "So wörtlich ist es nicht gemeint.",
-    "f2": "sich im Wald verlaufen",
-    "w2": "Es geht nicht um einen Weg, sondern um Gedanken.",
-    "f3": "die Geduld verlieren",
-    "w3": "Geduld ist nicht gemeint, sondern der Zusammenhang beim Reden.",
+    "richtig": "beim Reden nicht mehr weiterwissen",
+    "a": "beim Reden plötzlich wütend werden",
+    "b": "beim Reden zu viel Geheimes verraten",
+    "c": "beim Reden immer leiser werden",
+    "d": "beim Reden nicht mehr weiterwissen",
+    "f1": "beim Reden plötzlich wütend werden",
+    "w1": "Das wäre „die Geduld verlieren“.",
+    "f2": "beim Reden zu viel Geheimes verraten",
+    "w2": "Verloren geht nicht ein Geheimnis, sondern der Gedanke.",
+    "f3": "beim Reden immer leiser werden",
+    "w3": "Die Stimme ist nicht gemeint, sondern der Zusammenhang.",
   }
-- wendung: die Nase voll haben
-  richtig: von etwas genug haben
-  a: einen starken Schnupfen bekommen haben
-  b: von etwas genug haben
-  c: ganz genau Bescheid wissen
-  d: sehr neugierig auf etwas sein
-  f1: einen starken Schnupfen bekommen haben
-  w1: So wörtlich ist es nicht gemeint.
-  f2: ganz genau Bescheid wissen
-  w2: Mit Wissen hat es nichts zu tun, sondern mit Ärger oder Überdruss.
-  f3: sehr neugierig auf etwas sein
-  w3: "Es ist das Gegenteil: Man will davon nichts mehr."
-- wendung: jemanden auf den Arm nehmen
-  richtig: jemandem zum Spaß etwas Falsches weismachen
-  a: jemanden hochheben und tragen
-  b: jemanden liebevoll trösten
-  c: jemandem bei der Arbeit helfen
-  d: jemandem zum Spaß etwas Falsches weismachen
-  f1: jemanden hochheben und tragen
-  w1: So wörtlich ist es nicht gemeint.
-  f2: jemanden liebevoll trösten
-  w2: Trösten ist nicht gemeint. Man macht einen Scherz mit ihm.
-  f3: jemandem bei der Arbeit helfen
-  w3: Es geht nicht um Hilfe, sondern um einen Scherz.
-- wendung: Hals über Kopf
-  richtig: sehr eilig, ohne lange zu überlegen
-  a: sehr eilig, ohne lange zu überlegen
-  b: beim Turnen auf dem Kopf stehend
-  c: ganz langsam und nach gründlichem Plan
-  d: mit Schmerzen im Nacken
-  f1: beim Turnen auf dem Kopf stehend
-  w1: So wörtlich ist es nicht gemeint.
-  f2: ganz langsam und nach gründlichem Plan
-  w2: "Es ist das Gegenteil: Es geht überstürzt."
-  f3: mit Schmerzen im Nacken
-  w3: Mit Schmerzen hat es nichts zu tun.
+- {
+    "wendung": "die Nase voll haben",
+    "richtig": "von etwas genug haben",
+    "a": "von etwas genug haben",
+    "b": "von etwas viel wissen",
+    "c": "von etwas krank werden",
+    "d": "von etwas mehr wollen",
+    "f1": "von etwas viel wissen",
+    "w1": "Du denkst an eine gute Spürnase. Gemeint ist Überdruss.",
+    "f2": "von etwas krank werden",
+    "w2": "Du denkst an Schnupfen, also wörtlich.",
+    "f3": "von etwas mehr wollen",
+    "w3": "Das ist das Gegenteil.",
+  }
+- {
+    "wendung": "jemanden auf den Arm nehmen",
+    "richtig": "jemandem zum Spaß etwas vormachen",
+    "a": "jemandem aus Mitleid Trost spenden",
+    "b": "jemandem zum Spaß etwas vormachen",
+    "c": "jemandem bei Gefahr Schutz geben",
+    "d": "jemandem aus Ärger Vorwürfe machen",
+    "f1": "jemandem aus Mitleid Trost spenden",
+    "w1": "Du denkst an ein Kind auf dem Arm. Gemeint ist ein Scherz.",
+    "f2": "jemandem bei Gefahr Schutz geben",
+    "w2": "Beschützt wird hier niemand.",
+    "f3": "jemandem aus Ärger Vorwürfe machen",
+    "w3": "Es ist ein Spaß, kein Streit.",
+  }
+- {
+    "wendung": "Hals über Kopf",
+    "richtig": "sehr eilig, ohne zu überlegen",
+    "a": "sehr mutig, ohne sich zu fürchten",
+    "b": "sehr verliebt, ohne es zu zeigen",
+    "c": "sehr eilig, ohne zu überlegen",
+    "d": "sehr wild, mit vielen Purzelbäumen",
+    "f1": "sehr mutig, ohne sich zu fürchten",
+    "w1": "Um Mut geht es nicht, sondern um Eile.",
+    "f2": "sehr verliebt, ohne es zu zeigen",
+    "w2": "Man sagt zwar „Hals über Kopf verliebt“, gemeint ist aber: ganz plötzlich.",
+    "f3": "sehr wild, mit vielen Purzelbäumen",
+    "w3": "Du liest die Wörter als Bild vom Stürzen.",
+  }

@@ -74,7 +74,10 @@ das Bild verrät keine Lösung.
 ## Sources
 
 Issue #1482, Lernlandkarte Deutsch, KMK-Bildungsstandards. Jede Bedeutung, Redewendung und Übersetzung an DWDS, Duden
-oder einem Wörterbuch der Sprache geprüft. Nur eigene Beispielsätze; keine echten Personen, keine Marken.
+oder einem Wörterbuch der Sprache geprüft. Beispielsätze selbst erfunden (fremdsprachige: siehe unten); keine echten Personen, keine Marken.
+- Fremdsprachige Sätze stehen wörtlich bei Tatoeba (mit deutscher Übersetzung), fremde Wörter in den
+  Übersetzungstafeln von de.wiktionary.org. Neue Sätze nur, wenn du sie so belegen kannst.
+- Jeder Ablenker steht für einen Denkfehler, hat den Bau der Lösung und ungefähr ihre Länge.
 
 ## Adding a chapter or round
 

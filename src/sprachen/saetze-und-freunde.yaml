@@ -35,10 +35,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Deutschen steht das Verb im Aussagesatz an **zweiter Stelle**: „Jeden Tag **trinke** ich Milch.“ Steht etwas
+          Im Deutschen steht das Verb im Aussagesatz an **zweiter Stelle**: „Gestern **spielte** ich Fußball.“ Steht etwas
           anderes vorn als „ich“, rutscht „ich“ hinter das Verb. Wer etwas tut, heißt **Subjekt**. Im Englischen steht es
-          direkt vor dem Verb: „Every day **I drink** milk.“ Im Italienischen steht es, wenn man es nennt, meist auch davor. Im Türkischen steht das Verb am Ende, und „ich“ steckt mit darin: „süt
-          **içerim**“, wörtlich „Milch trinke-ich“. 
+          direkt vor dem Verb: „Yesterday **I played** football.“ Im Türkischen steht das Verb am Ende, und „ich“ steckt
+          mit darin: „Dün futbol **oynadım**“, wörtlich „gestern Fußball spielte-ich“.
 
           Auch einzelne Wörter führen in die Irre.
       - type: definition
@@ -57,6 +57,8 @@ blocks:
           - ["handy", "praktisch", "Handy"]
       - type: text
         text: "**Merke: Übersetze den ganzen Satz nach den Regeln der neuen Sprache, nicht Wort für Wort.**"
+      - type: text
+        text: "Die Sätze in anderen Sprachen stammen von tatoeba.org (Lizenz CC BY 2.0 FR)."
   - type: section
     id: uebung
     title: "Übung"
@@ -89,7 +91,7 @@ blocks:
           texte: { data: sprachen-texte }
         examples:
           accepted:
-            - answer: { "auswahl": ["Mein Onkel ist Koch."] }
+            - answer: { "auswahl": ["Tom ist Koch."] }
               seed: 1
           rejected:
             - answer: { auswahl: [] }
@@ -100,15 +102,15 @@ blocks:
         explanation: "Das Verb „kauft“ steht an zweiter Stelle, danach kommt das Subjekt."
       - type: single-choice
         id: tuerkisch-satz
-        text: Türkisch „Ayşe ekmek alır.“ heißt Wort für Wort „Ayşe Brot kauft“. Wie stehen die Wörter im deutschen Satz?
+        text: Türkisch „Tom ekmek alıyor.“ heißt Wort für Wort „Tom Brot kauft“. Wie stehen die Wörter im deutschen Satz?
         options:
-          - text: Ayşe Brot kauft.
+          - text: Tom Brot kauft.
             correct: false
             info: So steht es im Türkischen. In einem deutschen Aussagesatz steht das Verb an zweiter Stelle.
-          - text: Kauft Ayşe Brot.
+          - text: Kauft Tom Brot.
             correct: false
             info: Mit dem Verb ganz vorn klingt es wie eine Frage.
-          - text: Ayşe kauft Brot.
+          - text: Tom kauft Brot.
             correct: true
             info: "Richtig: Das Verb rückt an die zweite Stelle."
         explanation: Jede Sprache hat ihre eigene Stellung des Verbs.
@@ -119,19 +121,19 @@ blocks:
       - type: open-task
         id: meine-sprache
         task: |
-          Sam schreibt an Max: „**On Saturday I visit my aunt. She is a chef. I will bring her a gift.**“ Max übersetzt:
-          „**Am Samstag ich besuche meine Tante. Sie ist eine Chefin. Ich werde ihr ein Gift bringen.**“ Verbessere Max und
+          Sam schreibt an Max: „**Yesterday I met Julia. She is a chef. I have a gift for you.**“ Max übersetzt:
+          „**Gestern ich traf Julia. Sie ist eine Chefin. Ich habe ein Gift für dich.**“ Verbessere Max und
           erkläre ihm, was schiefging.
 
           Wenn du magst, schreib zusätzlich einen kurzen Satz in einer anderen Sprache, die du kennst, und sag, wo das
           Verb steht. Das ist freiwillig.
         points:
-          - text: "„Am Samstag besuche ich meine Tante“: Das Verb steht an zweiter Stelle, „ich“ kommt danach."
+          - text: "„Gestern traf ich Julia“: Das Verb steht an zweiter Stelle, „ich“ kommt danach."
             source: /sprachen/saetze-und-freunde/#erklaerung
           - text: "„chef“ ist kein Chef: „Sie ist Köchin.“"
             source: /sprachen/saetze-und-freunde/#erklaerung
-          - text: "„gift“ heißt „Geschenk“: „Ich werde ihr ein Geschenk bringen.“"
+          - text: "„gift“ heißt „Geschenk“: „Ich habe ein Geschenk für dich.“"
             source: /sprachen/saetze-und-freunde/#erklaerung
         solution: |
-          „Am Samstag besuche ich meine Tante. Sie ist Köchin. Ich werde ihr ein Geschenk bringen.“ Im Deutschen kommt das
-          Verb an zweiter Stelle. ‚chef‘ ist eine Köchin oder ein Koch, und ‚gift‘ ist ein Geschenk.
+          „Gestern traf ich Julia. Sie ist Köchin. Ich habe ein Geschenk für dich.“ Im Deutschen kommt das Verb an zweiter
+          Stelle. ‚chef‘ ist eine Köchin oder ein Koch, und ‚gift‘ ist ein Geschenk.
