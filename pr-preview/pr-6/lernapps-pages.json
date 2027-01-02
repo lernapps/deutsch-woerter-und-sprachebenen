@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "strand": "deutsch/sprache",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "wortfeld/wortfeld/",
+      "title": "Ein Wortfeld sammeln",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "wortfeld/langsam-schnell/",
+      "title": "Treffende Wörter wählen",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "wortfeld/synonym-gegenwort/",
+      "title": "Synonym, Gegenwort, Oberbegriff",
+      "competencies": [
+        "wortfeld-und-synonyme"
+      ]
+    },
+    {
+      "path": "bedeutungen/zwei-bedeutungen/",
+      "title": "Ein Wort, zwei Bedeutungen",
+      "competencies": [
+        "mehrdeutige-woerter"
+      ]
+    },
+    {
+      "path": "bedeutungen/netz-und-artikel/",
+      "title": "Artikel und Mehrzahl verraten die Bedeutung",
+      "competencies": [
+        "mehrdeutige-woerter"
+      ]
+    },
+    {
+      "path": "redewendungen/woertlich-uebertragen/",
+      "title": "Wörtlich oder übertragen?",
+      "competencies": [
+        "redewendungen"
+      ]
+    },
+    {
+      "path": "redewendungen/sprichwort/",
+      "title": "Redewendung oder Sprichwort?",
+      "competencies": [
+        "redewendungen"
+      ]
+    },
+    {
+      "path": "sprachen/woerter-und-artikel/",
+      "title": "Wörter und Artikel im Vergleich",
+      "competencies": [
+        "sprachen-vergleichen"
+      ]
+    },
+    {
+      "path": "sprachen/saetze-und-freunde/",
+      "title": "Sätze und falsche Freunde",
+      "competencies": [
+        "sprachen-vergleichen"
+      ]
+    },
+    {
+      "path": "muendlich/merkmale/",
+      "title": "Wie man redet, wie man schreibt",
+      "competencies": [
+        "muendlich-und-schriftlich"
+      ]
+    },
+    {
+      "path": "muendlich/regler/",
+      "title": "Stufen dazwischen",
+      "competencies": [
+        "muendlich-und-schriftlich"
+      ]
+    },
+    {
+      "path": "ebenen/drei-ebenen/",
+      "title": "Drei Sprachebenen",
+      "competencies": [
+        "standard-und-bildungssprache"
+      ]
+    },
+    {
+      "path": "ebenen/situation/",
+      "title": "Welche Fassung passt wohin?",
+      "competencies": [
+        "standard-und-bildungssprache"
+      ]
+    }
+  ]
+}
